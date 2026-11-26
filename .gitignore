@@ -1,0 +1,7 @@
+/site/
+/__pycache__/
+/tests/__pycache__/
+/.venv/
+*.swp
+*.swo
+.DS_Store

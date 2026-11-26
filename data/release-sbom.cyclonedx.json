@@ -1,0 +1,6341 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "bom-ref": "pkg:maven/antlr/antlr@2.7.7",
+      "group": "antlr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "88fbda4b912596b9f56e8e12e580cc954bacfb51776ecfddd3e18fc1cf56dc4c"
+        }
+      ],
+      "name": "antlr",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/antlr/antlr@2.7.7",
+      "scope": "excluded",
+      "type": "library",
+      "version": "2.7.7"
+    },
+    {
+      "bom-ref": "pkg:maven/aopalliance/aopalliance@1.0",
+      "group": "aopalliance",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0addec670fedcd3f113c5c8091d783280d23f75e3acb841b61a9cdb079376a08"
+        }
+      ],
+      "name": "aopalliance",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/aopalliance/aopalliance@1.0",
+      "scope": "required",
+      "type": "library",
+      "version": "1.0"
+    },
+    {
+      "bom-ref": "pkg:maven/args4j/args4j@2.37",
+      "group": "args4j",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5a13b0f7ff519183e55b8f453b8faaa23b92ccf0443f1fac515fedf2246bdc18"
+        }
+      ],
+      "name": "args4j",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/args4j/args4j@2.37",
+      "scope": "required",
+      "type": "library",
+      "version": "2.37"
+    },
+    {
+      "bom-ref": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26",
+      "group": "ch.qos.reload4j",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a7e86ae144541d04d24d1b7123d7425415477d50f387bb868e5c955aeaedd96f"
+        }
+      ],
+      "name": "reload4j",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26",
+      "scope": "required",
+      "type": "library",
+      "version": "1.2.26"
+    },
+    {
+      "bom-ref": "pkg:maven/ch.randelshofer/fastdoubleparser@2.0.1",
+      "group": "ch.randelshofer",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4242e2335299026524d331355a6cd75abdc38c8fed4402f25b5c7ce9d7668cc1"
+        }
+      ],
+      "name": "fastdoubleparser",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/ch.randelshofer/fastdoubleparser@2.0.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "2.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.dylibso.chicory/log@1.7.5",
+      "group": "com.dylibso.chicory",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "79e4e505060d48dee4f520daa9591dbb9b9dc2e3073e1a5fcb2018bfd2d5d1f2"
+        }
+      ],
+      "name": "log",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.dylibso.chicory/log@1.7.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.7.5"
+    },
+    {
+      "bom-ref": "pkg:maven/com.dylibso.chicory/runtime@1.7.5",
+      "group": "com.dylibso.chicory",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cdbb2bd4e353eacff78da5dd3454694316eaa6d2950aab3d1517dca41ae4a0b2"
+        }
+      ],
+      "name": "runtime",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.dylibso.chicory/runtime@1.7.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.7.5"
+    },
+    {
+      "bom-ref": "pkg:maven/com.dylibso.chicory/wasi@1.7.5",
+      "group": "com.dylibso.chicory",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "52f68c155b1dc4ff6df9a6b9eb84201029886561e87bc77a858bd14333c1cfbc"
+        }
+      ],
+      "name": "wasi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.dylibso.chicory/wasi@1.7.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.7.5"
+    },
+    {
+      "bom-ref": "pkg:maven/com.dylibso.chicory/wasm@1.7.5",
+      "group": "com.dylibso.chicory",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "16558a66bac04f7e00ea06950f52d87ce2cfff535a54bac2115f2c13e0b3050b"
+        }
+      ],
+      "name": "wasm",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.dylibso.chicory/wasm@1.7.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.7.5"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.ben-manes.caffeine/caffeine@2.9.2",
+      "group": "com.github.ben-manes.caffeine",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ff0245864c6d38c2129981b5f0efc8146057fe4a55497c2345aeded46a2513b9"
+        }
+      ],
+      "name": "caffeine",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.github.ben-manes.caffeine/caffeine@2.9.2",
+      "scope": "required",
+      "type": "library",
+      "version": "2.9.2"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.ben-manes.caffeine/guava@2.9.2",
+      "group": "com.github.ben-manes.caffeine",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6e48965614557ba4d3c55a197e20c38f23a20032ef8aace37e95ed64d2ebc9a6"
+        }
+      ],
+      "name": "guava",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.github.ben-manes.caffeine/guava@2.9.2",
+      "scope": "required",
+      "type": "library",
+      "version": "2.9.2"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jffi@1.4.3",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "402f3c4652ff33ef3c9deb81ee3e9487bd62a91605fe1f2bdf2e2d6f2f4bb4ff"
+        }
+      ],
+      "name": "jffi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jffi@1.4.3",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.4.3"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jffi@1.4.3",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "278915be4feba64d6050aab4bbfb255d5daad494ac442e4826da55d2ac81cfe5"
+        }
+      ],
+      "name": "jffi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jffi@1.4.3",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.4.3"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jnr-a64asm@1.0.0",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "53ae5ea7fa5c284e8279aa348e7b9de4548b0cae10bfd058fa217c791875e4cf"
+        }
+      ],
+      "name": "jnr-a64asm",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jnr-a64asm@1.0.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jnr-constants@0.11.2",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1abad8ddc450d415ee6fc62bfd3c87b9db58e71b8b2e3b04c87570f78f66e526"
+        }
+      ],
+      "name": "jnr-constants",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jnr-constants@0.11.2",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.11.2"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jnr-enxio@0.33.3",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a12d105550cf5615200e5db5b9efbd8e9a625a23e4c18eeb57669623bcd9dcbf"
+        }
+      ],
+      "name": "jnr-enxio",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jnr-enxio@0.33.3",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.33.3"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jnr-ffi@2.3.3",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c7671fa32080def6b4edbce102248f8b38a452f0ea094a233e6e8e4441075e67"
+        }
+      ],
+      "name": "jnr-ffi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jnr-ffi@2.3.3",
+      "scope": "excluded",
+      "type": "library",
+      "version": "2.3.3"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jnr-netdb@1.2.0",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "24f54abd859979b6caabf4918b022c57fc0d3247def4bfe68e5a30172409fc3c"
+        }
+      ],
+      "name": "jnr-netdb",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jnr-netdb@1.2.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.2.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jnr-posix@3.2.4",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "db64bc6168e87215741807114be0a0ceb3037d85132f155d119a0419a102176b"
+        }
+      ],
+      "name": "jnr-posix",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jnr-posix@3.2.4",
+      "scope": "excluded",
+      "type": "library",
+      "version": "3.2.4"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jnr-unixsocket@0.39.5",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "002b1aac41d38de1646e48ae8dd98494d53a0ed01bc832a71c9c8957759f7e22"
+        }
+      ],
+      "name": "jnr-unixsocket",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jnr-unixsocket@0.39.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.39.5"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.jnr/jnr-x86asm@1.0.2",
+      "group": "com.github.jnr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "39f3675b910e6e9b93825f8284bec9f4ad3044cd20a6f7c8ff9e2f8695ebf21e"
+        }
+      ],
+      "name": "jnr-x86asm",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.github.jnr/jnr-x86asm@1.0.2",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.0.2"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.rholder/guava-retrying@2.0.0",
+      "group": "com.github.rholder",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5f6049a70c6c2fb56a5f3a3e1350ce1e853b5c6ccaba01fbf9c6835d72ac9484"
+        }
+      ],
+      "name": "guava-retrying",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.github.rholder/guava-retrying@2.0.0",
+      "scope": "required",
+      "type": "library",
+      "version": "2.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.auto.factory/auto-factory@1.1.0",
+      "group": "com.google.auto.factory",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9b4505cd7a60574d59386672c1d51d6154b803c892677eb909cf4155ebee771f"
+        }
+      ],
+      "name": "auto-factory",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.google.auto.factory/auto-factory@1.1.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.1.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.auto.service/auto-service-annotations@1.1.0",
+      "group": "com.google.auto.service",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cb5667036f75e9682b493b8b47adbe391bcff72b9d3e16c52ae725f514665af2"
+        }
+      ],
+      "name": "auto-service-annotations",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.google.auto.service/auto-service-annotations@1.1.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.1.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.1",
+      "group": "com.google.auto.value",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6c61a11420a5cddf3313888e9d335d5eedfbeb9a8da26591470fbfe61f5bf859"
+        }
+      ],
+      "name": "auto-value-annotations",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.11.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.auto.value/auto-value@1.11.1",
+      "group": "com.google.auto.value",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0c556370ca3d072ba7dec6b37751ccad0e4804b6f3390cc9acb800d821dd9c0a"
+        }
+      ],
+      "name": "auto-value",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.google.auto.value/auto-value@1.11.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.11.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.auto/auto-common@1.2.2",
+      "group": "com.google.auto",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f50b1ce8a41fad31a8a819c052f8ffa362ea0a3dbe9ef8f7c7dc9a36d4738a59"
+        }
+      ],
+      "name": "auto-common",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.google.auto/auto-common@1.2.2",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.2.2"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.1",
+      "group": "com.google.code.findbugs",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c885ce34249682bc0236b4a7d56efcc12048e6135a5baf7a9cde8ad8cda13fcd"
+        }
+      ],
+      "name": "jsr305",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.findbugs/jsr305@3.0.1",
+      "scope": "required",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.code.gson/gson@2.14.0",
+      "group": "com.google.code.gson",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f"
+        }
+      ],
+      "name": "gson",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.gson/gson@2.14.0",
+      "scope": "required",
+      "type": "library",
+      "version": "2.14.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.common.html.types/types@1.0.8",
+      "group": "com.google.common.html.types",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7d81d47117284457c8760f9372a47d6cdf45398d9e9a3dfbfd108fc57937aebe"
+        }
+      ],
+      "name": "types",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.common.html.types/types@1.0.8",
+      "scope": "required",
+      "type": "library",
+      "version": "1.0.8"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.46.0",
+      "group": "com.google.errorprone",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b67be81ff4b956401146e14eaf1526bc435a9480f2546e91eb45b796631a8a99"
+        }
+      ],
+      "name": "error_prone_annotations",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.46.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "2.46.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.flogger/flogger-log4j-backend@0.8",
+      "group": "com.google.flogger",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "922835d7c0dabb6fbd54acdc0c04af2fbea1eacd870e96b799538aae9e3324a6"
+        }
+      ],
+      "name": "flogger-log4j-backend",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.flogger/flogger-log4j-backend@0.8",
+      "scope": "required",
+      "type": "library",
+      "version": "0.8"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.flogger/flogger-system-backend@0.8",
+      "group": "com.google.flogger",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eb4428e483c5332381778d78c6a19da63b4fef3fa7e40f62dadabea0d7600cb4"
+        }
+      ],
+      "name": "flogger-system-backend",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.flogger/flogger-system-backend@0.8",
+      "scope": "required",
+      "type": "library",
+      "version": "0.8"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.flogger/flogger@0.8",
+      "group": "com.google.flogger",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bebe7cd82be6c8d5208d6e960cd4344ea10672132ef06f5d4c71a48ab442b963"
+        }
+      ],
+      "name": "flogger",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.flogger/flogger@0.8",
+      "scope": "required",
+      "type": "library",
+      "version": "0.8"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.flogger/google-extensions@0.8",
+      "group": "com.google.flogger",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0dcaf56444dd96f97713e43619cd3342b4ff8532bda21ffdf7a9eb7eb37e6c5a"
+        }
+      ],
+      "name": "google-extensions",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.flogger/google-extensions@0.8",
+      "scope": "required",
+      "type": "library",
+      "version": "0.8"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.guava/failureaccess@1.0.3",
+      "group": "com.google.guava",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb"
+        }
+      ],
+      "name": "failureaccess",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/failureaccess@1.0.3",
+      "scope": "required",
+      "type": "library",
+      "version": "1.0.3"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.guava/guava@33.5.0-jre",
+      "group": "com.google.guava",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1e301f0c52ac248b0b14fdc3d12283c77252d4d6f48521d572e7d8c4c2cc4ac7"
+        }
+      ],
+      "name": "guava",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/guava@33.5.0-jre",
+      "scope": "required",
+      "type": "library",
+      "version": "33.5.0-jre"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava",
+      "group": "com.google.guava",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+        }
+      ],
+      "name": "listenablefuture",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava",
+      "scope": "excluded",
+      "type": "library",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.inject.extensions/guice-assistedinject@6.0.0",
+      "group": "com.google.inject.extensions",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f4d264534f213af7beb493273f72f02ef9eb4b229d71a0a80f003b7349dee6f9"
+        }
+      ],
+      "name": "guice-assistedinject",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.inject.extensions/guice-assistedinject@6.0.0",
+      "scope": "required",
+      "type": "library",
+      "version": "6.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.inject.extensions/guice-servlet@6.0.0",
+      "group": "com.google.inject.extensions",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0450043d0770b816957856ff9d08209c31f801a31e820e53e45ac29468514002"
+        }
+      ],
+      "name": "guice-servlet",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.inject.extensions/guice-servlet@6.0.0",
+      "scope": "required",
+      "type": "library",
+      "version": "6.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.inject/guice@6.0.0",
+      "group": "com.google.inject",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ff084ab91a2f00745d2535883e4c2e15f40970f93887c2df50504897119cfc3d"
+        }
+      ],
+      "name": "guice",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.inject/guice@6.0.0",
+      "scope": "required",
+      "type": "library",
+      "version": "6.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.j2objc/j2objc-annotations@1.1",
+      "group": "com.google.j2objc",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2994a7eb78f2710bd3d3bfb639b2c94e219cedac0d4d084d516e78c16dddecf6"
+        }
+      ],
+      "name": "j2objc-annotations",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.j2objc/j2objc-annotations@1.1",
+      "scope": "required",
+      "type": "library",
+      "version": "1.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.jsinterop/jsinterop-annotations@1.0.1",
+      "group": "com.google.jsinterop",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b2cc45519d62a1144f8cd932fa0c2c30a944c3ae9f060934587a337d81b391c8"
+        }
+      ],
+      "name": "jsinterop-annotations",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.google.jsinterop/jsinterop-annotations@1.0.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.protobuf/protobuf-java@4.36.2",
+      "group": "com.google.protobuf",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0773e72eaf375e1285df330575bfec5bda5da674d544d0e142a17f89c8f754da"
+        }
+      ],
+      "name": "protobuf-java",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.protobuf/protobuf-java@4.36.2",
+      "scope": "required",
+      "type": "library",
+      "version": "4.36.2"
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.template/soy@2024-02-26",
+      "group": "com.google.template",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "becacbd2df937cd4416e7aa683144946048cfaa479bff54d33b0c8ca60a8fda8"
+        }
+      ],
+      "name": "soy",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.google.template/soy@2024-02-26",
+      "scope": "required",
+      "type": "library",
+      "version": "2024-02-26"
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.javaewah/JavaEWAH@1.2.3",
+      "group": "com.googlecode.javaewah",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d65226949713c4c61a784f41c51167e7b0316f93764398ebba9e4336b3d954c2"
+        }
+      ],
+      "name": "JavaEWAH",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.javaewah/JavaEWAH@1.2.3",
+      "scope": "required",
+      "type": "library",
+      "version": "1.2.3"
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.prolog-cafe/prolog-cafeteria@1.4.4",
+      "group": "com.googlecode.prolog-cafe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5eada879343bd6338ae35657766f54017329e1960990c1cd0beea8596117cf71"
+        }
+      ],
+      "name": "prolog-cafeteria",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.prolog-cafe/prolog-cafeteria@1.4.4",
+      "scope": "required",
+      "type": "library",
+      "version": "1.4.4"
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.prolog-cafe/prolog-compiler@1.4.4",
+      "group": "com.googlecode.prolog-cafe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "530129db72cccfda5fc98560b869851aab0532ff6fb0e9c923df8c795306d382"
+        }
+      ],
+      "name": "prolog-compiler",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.prolog-cafe/prolog-compiler@1.4.4",
+      "scope": "required",
+      "type": "library",
+      "version": "1.4.4"
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.prolog-cafe/prolog-io@1.4.4",
+      "group": "com.googlecode.prolog-cafe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c4036f0c54245a73bfc730eff90943084a4590e026d10c1890973d113edee3fe"
+        }
+      ],
+      "name": "prolog-io",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.prolog-cafe/prolog-io@1.4.4",
+      "scope": "required",
+      "type": "library",
+      "version": "1.4.4"
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.prolog-cafe/prolog-runtime@1.4.4",
+      "group": "com.googlecode.prolog-cafe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "532631e8c3ec8e81c671f28e67003f2cff7082c54d435f538c7a02103431eeff"
+        }
+      ],
+      "name": "prolog-runtime",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.prolog-cafe/prolog-runtime@1.4.4",
+      "scope": "required",
+      "type": "library",
+      "version": "1.4.4"
+    },
+    {
+      "bom-ref": "pkg:maven/com.h2database/h2@2.5.252",
+      "group": "com.h2database",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "90b11dc413da82070ef15fc943282c1408e6ffd34fa68998335fea8603b5ff20"
+        }
+      ],
+      "name": "h2",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.h2database/h2@2.5.252",
+      "scope": "required",
+      "type": "library",
+      "version": "2.5.252"
+    },
+    {
+      "bom-ref": "pkg:maven/com.headius/backport9@1.13",
+      "group": "com.headius",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "89dccb0f38901d9d15280c55d3a435bb7867d93756b17a2bf99f505daf9f9a1f"
+        }
+      ],
+      "name": "backport9",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.headius/backport9@1.13",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/com.headius/invokebinder@1.16",
+      "group": "com.headius",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e57f1f072c30dac4b0fe49b43987eb0b5fb1705b6f045bee10415d457df2c40b"
+        }
+      ],
+      "name": "invokebinder",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.headius/invokebinder@1.16",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.16"
+    },
+    {
+      "bom-ref": "pkg:maven/com.headius/options@1.6",
+      "group": "com.headius",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c4c52c7931c945792d48c6010596195359a35a82d6ac36c645f14705b9a277db"
+        }
+      ],
+      "name": "options",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.headius/options@1.6",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.6"
+    },
+    {
+      "bom-ref": "pkg:maven/com.ibm.icu/icu4j@78.2",
+      "group": "com.ibm.icu",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "70627c3ff4b9077f6c3dc2156fb480821f9c1a041b645373f2a0391aae3552a1"
+        }
+      ],
+      "name": "icu4j",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.ibm.icu/icu4j@78.2",
+      "scope": "required",
+      "type": "library",
+      "version": "78.2"
+    },
+    {
+      "bom-ref": "pkg:maven/com.ryanharter.auto.value/auto-value-gson-extension@1.3.1",
+      "group": "com.ryanharter.auto.value",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "261be84be30a56994e132d718a85efcd579197a2edb9426b84c5722c56955eca"
+        }
+      ],
+      "name": "auto-value-gson-extension",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.ryanharter.auto.value/auto-value-gson-extension@1.3.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.3.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.ryanharter.auto.value/auto-value-gson-factory@1.3.1",
+      "group": "com.ryanharter.auto.value",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5a76c3d401c984999d59868f08df05a15613d1428f7764fed80b722e2a277f6c"
+        }
+      ],
+      "name": "auto-value-gson-factory",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.ryanharter.auto.value/auto-value-gson-factory@1.3.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.3.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.ryanharter.auto.value/auto-value-gson-runtime@1.3.1",
+      "group": "com.ryanharter.auto.value",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "84ee23b7989d4bf19930b5bd3d03c0f2efb9e73bcee3a0208a9d1b2e1979c049"
+        }
+      ],
+      "name": "auto-value-gson-runtime",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.ryanharter.auto.value/auto-value-gson-runtime@1.3.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.3.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.squareup/javapoet@1.13.0",
+      "group": "com.squareup",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4c7517e848a71b36d069d12bb3bf46a70fd4cda3105d822b0ed2e19c00b69291"
+        }
+      ],
+      "name": "javapoet",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/com.squareup/javapoet@1.13.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.13.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.vladsch.flexmark/flexmark-all@0.64.0",
+      "group": "com.vladsch.flexmark",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5e5ae8457f1589e16ea90b1106b2ee165193ae9b3bbc158f126bd5fdd198c5f0"
+        }
+      ],
+      "name": "flexmark-all",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/com.vladsch.flexmark/flexmark-all@0.64.0",
+      "scope": "required",
+      "type": "library",
+      "version": "0.64.0"
+    },
+    {
+      "bom-ref": "pkg:maven/commons-codec/commons-codec@1.20.0",
+      "group": "commons-codec",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6af66595f9f6a7bb58ce66518d6888d40b547c366d2262f06676eee19528ff66"
+        }
+      ],
+      "name": "commons-codec",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/commons-codec/commons-codec@1.20.0",
+      "scope": "required",
+      "type": "library",
+      "version": "1.20.0"
+    },
+    {
+      "bom-ref": "pkg:maven/commons-dbcp/commons-dbcp@1.4",
+      "group": "commons-dbcp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a6e2d83551d0e5b59aa942359f3010d35e79365e6552ad3dbaa6776e4851e4f6"
+        }
+      ],
+      "name": "commons-dbcp",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/commons-dbcp/commons-dbcp@1.4",
+      "scope": "required",
+      "type": "library",
+      "version": "1.4"
+    },
+    {
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.22.0",
+      "group": "commons-io",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758"
+        }
+      ],
+      "name": "commons-io",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/commons-io/commons-io@2.22.0",
+      "scope": "required",
+      "type": "library",
+      "version": "2.22.0"
+    },
+    {
+      "bom-ref": "pkg:maven/commons-net/commons-net@3.13.0",
+      "group": "commons-net",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9e88444afadc9467f0bf3d328f93b9538da35a9be05cdee430766e64fddbd6c5"
+        }
+      ],
+      "name": "commons-net",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/commons-net/commons-net@3.13.0",
+      "scope": "required",
+      "type": "library",
+      "version": "3.13.0"
+    },
+    {
+      "bom-ref": "pkg:maven/commons-pool/commons-pool@1.5.5",
+      "group": "commons-pool",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "31033df4b06efc7e449a657cc335a202e4ec845657c6e77a7684735c5941a3e7"
+        }
+      ],
+      "name": "commons-pool",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/commons-pool/commons-pool@1.5.5",
+      "scope": "required",
+      "type": "library",
+      "version": "1.5.5"
+    },
+    {
+      "bom-ref": "pkg:maven/commons-validator/commons-validator@1.11.0",
+      "group": "commons-validator",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b7e1dcdc60d581de82934f4600e25af9ad9366730af1704ddcbf459e4dcc85e5"
+        }
+      ],
+      "name": "commons-validator",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/commons-validator/commons-validator@1.11.0",
+      "scope": "required",
+      "type": "library",
+      "version": "1.11.0"
+    },
+    {
+      "bom-ref": "pkg:maven/dk.brics/automaton@1.12-1",
+      "group": "dk.brics",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d75c864362cb9fdb741809c2317a4dcfa7433c9043d773269b4a7b1b1c2234f9"
+        }
+      ],
+      "name": "automaton",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/dk.brics/automaton@1.12-1",
+      "scope": "required",
+      "type": "library",
+      "version": "1.12-1"
+    },
+    {
+      "bom-ref": "pkg:maven/eu.medsea.mimeutil/mime-util@2.1.3",
+      "group": "eu.medsea.mimeutil",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7512022ecd4228458a0ab456f9fcddac21f0759f1b07100c3528174eb63bdcaf"
+        }
+      ],
+      "name": "mime-util",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/eu.medsea.mimeutil/mime-util@2.1.3",
+      "scope": "required",
+      "type": "library",
+      "version": "2.1.3"
+    },
+    {
+      "bom-ref": "pkg:maven/io.dropwizard.metrics/metrics-core@4.2.37",
+      "group": "io.dropwizard.metrics",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3c70d19049d10f474ab803706b9c0677bcf5fd9e1afeb4f6c496f62e38b27678"
+        }
+      ],
+      "name": "metrics-core",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/io.dropwizard.metrics/metrics-core@4.2.37",
+      "scope": "required",
+      "type": "library",
+      "version": "4.2.37"
+    },
+    {
+      "bom-ref": "pkg:maven/io.roastedroot/redline-api@0.0.5",
+      "group": "io.roastedroot",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "49352a589ed932fa88f8bb2c25ca5521e636cb63bd22afba2bcff1aec8d36ea6"
+        }
+      ],
+      "name": "redline-api",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/io.roastedroot/redline-api@0.0.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.0.5"
+    },
+    {
+      "bom-ref": "pkg:maven/io.roastedroot/redline-bridge@0.0.5",
+      "group": "io.roastedroot",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2f722732b71f66bac53747d0fbe0f4f333115e933ebffad0e8bd7c5d5beb8768"
+        }
+      ],
+      "name": "redline-bridge",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/io.roastedroot/redline-bridge@0.0.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.0.5"
+    },
+    {
+      "bom-ref": "pkg:maven/io.roastedroot/redline-runner-jffi@0.0.5",
+      "group": "io.roastedroot",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "13299a7e88a68429500b8a4cb7b7b18d7f0268f7a6328505465a886d8336ee31"
+        }
+      ],
+      "name": "redline-runner-jffi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/io.roastedroot/redline-runner-jffi@0.0.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.0.5"
+    },
+    {
+      "bom-ref": "pkg:maven/io.roastedroot/redline@0.0.5",
+      "group": "io.roastedroot",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6f48b5f5db15169619b0d350f79cf46954c8498ef620b76dccea2edb5f44c1f9"
+        }
+      ],
+      "name": "redline",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/io.roastedroot/redline@0.0.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.0.5"
+    },
+    {
+      "bom-ref": "pkg:maven/io.sweers.autotransient/autotransient@1.0.0",
+      "group": "io.sweers.autotransient",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "914ce84508410ee1419514925f93b1855a9f7a7b5b5d02fc07f411d2a45f1bba"
+        }
+      ],
+      "name": "autotransient",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/io.sweers.autotransient/autotransient@1.0.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1",
+      "group": "jakarta.inject",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c"
+        }
+      ],
+      "name": "jakarta.inject-api",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1",
+      "scope": "required",
+      "type": "library",
+      "version": "2.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/javax.inject/javax.inject@1",
+      "group": "javax.inject",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "91c77044a50c481636c32d916fd89c9118a72195390452c81065080f957de7ff"
+        }
+      ],
+      "name": "javax.inject",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/javax.inject/javax.inject@1",
+      "scope": "required",
+      "type": "library",
+      "version": "1"
+    },
+    {
+      "bom-ref": "pkg:maven/javax.servlet/javax.servlet-api@4.0.1",
+      "group": "javax.servlet",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "83a03dd877d3674576f0da7b90755c8524af099ccf0607fc61aa971535ad7c60"
+        }
+      ],
+      "name": "javax.servlet-api",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/javax.servlet/javax.servlet-api@4.0.1",
+      "scope": "required",
+      "type": "library",
+      "version": "4.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/joda-time/joda-time@2.14.0",
+      "group": "joda-time",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1e2da6f9eb65f20a25d9a3186831ed2b3fb14f7a48e1ef8206135ee58cb143d3"
+        }
+      ],
+      "name": "joda-time",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/joda-time/joda-time@2.14.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "2.14.0"
+    },
+    {
+      "bom-ref": "pkg:maven/me.qmx.jitescript/jitescript@0.4.1",
+      "group": "me.qmx.jitescript",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "035d4afc5a27202c3e3f38c32506e3657697a4d6d97463eb25affe1cbf45efd5"
+        }
+      ],
+      "name": "jitescript",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/me.qmx.jitescript/jitescript@0.4.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.4.1"
+    },
+    {
+      "bom-ref": "pkg:maven/net.sourceforge.nekohtml/nekohtml@1.9.10",
+      "group": "net.sourceforge.nekohtml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f44f6f6b355dfb083cdbd5b33c9d7920fef0c77281095df30a2b18ba5eb60d69"
+        }
+      ],
+      "name": "nekohtml",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/net.sourceforge.nekohtml/nekohtml@1.9.10",
+      "scope": "required",
+      "type": "library",
+      "version": "1.9.10"
+    },
+    {
+      "bom-ref": "pkg:maven/org.antlr/ST4@4.0.8",
+      "group": "org.antlr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "58caabc40c9f74b0b5993fd868e0f64a50c0759094e6a251aaafad98edfc7a3b"
+        }
+      ],
+      "name": "ST4",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.antlr/ST4@4.0.8",
+      "scope": "excluded",
+      "type": "library",
+      "version": "4.0.8"
+    },
+    {
+      "bom-ref": "pkg:maven/org.antlr/antlr-runtime@3.5.2",
+      "group": "org.antlr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ce3fc8ecb10f39e9a3cddcbb2ce350d272d9cd3d0b1e18e6fe73c3b9389c8734"
+        }
+      ],
+      "name": "antlr-runtime",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.antlr/antlr-runtime@3.5.2",
+      "scope": "required",
+      "type": "library",
+      "version": "3.5.2"
+    },
+    {
+      "bom-ref": "pkg:maven/org.antlr/antlr@3.5.2",
+      "group": "org.antlr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5ac36c2acfb0a0f3d37dafe20b5b570f2643e2d000c648d44503c2738be643df"
+        }
+      ],
+      "name": "antlr",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.antlr/antlr@3.5.2",
+      "scope": "excluded",
+      "type": "library",
+      "version": "3.5.2"
+    },
+    {
+      "bom-ref": "pkg:maven/org.antlr/stringtemplate@4.0.2",
+      "group": "org.antlr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8056d5586e1b18d3def6347b5d020a85722d850bb9f4d7a9aafe4f842c651ef9"
+        }
+      ],
+      "name": "stringtemplate",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.antlr/stringtemplate@4.0.2",
+      "scope": "excluded",
+      "type": "library",
+      "version": "4.0.2"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-compress@1.28.0",
+      "group": "org.apache.commons",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca"
+        }
+      ],
+      "name": "commons-compress",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-compress@1.28.0",
+      "scope": "required",
+      "type": "library",
+      "version": "1.28.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.20.0",
+      "group": "org.apache.commons",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4"
+        }
+      ],
+      "name": "commons-lang3",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.20.0",
+      "scope": "required",
+      "type": "library",
+      "version": "3.20.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-text@1.15.0",
+      "group": "org.apache.commons",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "58d2da30f058512a1e7f914e39241deca4dff5c27a085b4ed2faa9e7208067f6"
+        }
+      ],
+      "name": "commons-text",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-text@1.15.0",
+      "scope": "required",
+      "type": "library",
+      "version": "1.15.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.httpcomponents/httpclient@4.5.14",
+      "group": "org.apache.httpcomponents",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c8bc7e1c51a6d4ce72f40d2ebbabf1c4b68bfe76e732104b04381b493478e9d6"
+        }
+      ],
+      "name": "httpclient",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.httpcomponents/httpclient@4.5.14",
+      "scope": "required",
+      "type": "library",
+      "version": "4.5.14"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.httpcomponents/httpcore@4.4.16",
+      "group": "org.apache.httpcomponents",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6c9b3dd142a09dc468e23ad39aad6f75a0f2b85125104469f026e52a474e464f"
+        }
+      ],
+      "name": "httpcore",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.httpcomponents/httpcore@4.4.16",
+      "scope": "required",
+      "type": "library",
+      "version": "4.4.16"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.james/apache-mime4j-core@0.8.10",
+      "group": "org.apache.james",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7941ef3a99a999f4960734e272434fa47d67df980babf5ce8fe426bfcaa26c94"
+        }
+      ],
+      "name": "apache-mime4j-core",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.james/apache-mime4j-core@0.8.10",
+      "scope": "required",
+      "type": "library",
+      "version": "0.8.10"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.james/apache-mime4j-dom@0.8.10",
+      "group": "org.apache.james",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1dc362d8e6511d53237c0cfd39c8fce5eb947538338421b85541d3beffb40efb"
+        }
+      ],
+      "name": "apache-mime4j-dom",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.james/apache-mime4j-dom@0.8.10",
+      "scope": "required",
+      "type": "library",
+      "version": "0.8.10"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.lucene/lucene-analysis-common@10.5.1",
+      "group": "org.apache.lucene",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f710afd91a820987a48f3a215e076715b9237b324cf5458281109ef0d2a17b73"
+        }
+      ],
+      "name": "lucene-analysis-common",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.lucene/lucene-analysis-common@10.5.1",
+      "scope": "required",
+      "type": "library",
+      "version": "10.5.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.lucene/lucene-backward-codecs@10.5.1",
+      "group": "org.apache.lucene",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0cfe4d9d2af63cf90ddbc974d49337c6747158413587ee35bf4b8d4e288b6389"
+        }
+      ],
+      "name": "lucene-backward-codecs",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.lucene/lucene-backward-codecs@10.5.1",
+      "scope": "required",
+      "type": "library",
+      "version": "10.5.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.lucene/lucene-core@10.5.1",
+      "group": "org.apache.lucene",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2b4912cc792f462e8e7b350f7c958f538ee7ec42da4cf4b65902fb9d546bba53"
+        }
+      ],
+      "name": "lucene-core",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.lucene/lucene-core@10.5.1",
+      "scope": "required",
+      "type": "library",
+      "version": "10.5.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.lucene/lucene-misc@10.5.1",
+      "group": "org.apache.lucene",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "75065a4afbd5bb3bc9230d9ee772368c769cdf4e1a4c33071bd9b0832c00c0ae"
+        }
+      ],
+      "name": "lucene-misc",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.lucene/lucene-misc@10.5.1",
+      "scope": "required",
+      "type": "library",
+      "version": "10.5.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.lucene/lucene-queryparser@10.5.1",
+      "group": "org.apache.lucene",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "75eddb74abccaf1f3ea5cb1ca2ceff29afb7f564892b50914404720f03d458c4"
+        }
+      ],
+      "name": "lucene-queryparser",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.lucene/lucene-queryparser@10.5.1",
+      "scope": "required",
+      "type": "library",
+      "version": "10.5.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.mina/mina-core@2.2.9",
+      "group": "org.apache.mina",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "09b4b5e416834e5281dd0dfccac1a10413d6f42c89f133b1c43641e34f33e840"
+        }
+      ],
+      "name": "mina-core",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.mina/mina-core@2.2.9",
+      "scope": "required",
+      "type": "library",
+      "version": "2.2.9"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.sshd/sshd-contrib@2.20.0",
+      "group": "org.apache.sshd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f2ff18d632df7b695c561a083d6abc7775d5772cdd012b55ad8856353d19bdf2"
+        }
+      ],
+      "name": "sshd-contrib",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.sshd/sshd-contrib@2.20.0",
+      "scope": "required",
+      "type": "library",
+      "version": "2.20.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.sshd/sshd-mina@2.20.0",
+      "group": "org.apache.sshd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "78a8de5cbd1004f5110fac491ba7842706b4e5c43fc91f638a483f95965b23c7"
+        }
+      ],
+      "name": "sshd-mina",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.sshd/sshd-mina@2.20.0",
+      "scope": "required",
+      "type": "library",
+      "version": "2.20.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.sshd/sshd-osgi@2.20.0",
+      "group": "org.apache.sshd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "87d569c6b9bdfd27008c11c7966abb42022952e77034f47ba5ab6acf17ba3f62"
+        }
+      ],
+      "name": "sshd-osgi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.sshd/sshd-osgi@2.20.0",
+      "scope": "required",
+      "type": "library",
+      "version": "2.20.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.sshd/sshd-sftp@2.20.0",
+      "group": "org.apache.sshd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "70ce2e0e35b1106c4371471fb93313e67e0ceab8f127bc09432e115f67a5089e"
+        }
+      ],
+      "name": "sshd-sftp",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.apache.sshd/sshd-sftp@2.20.0",
+      "scope": "required",
+      "type": "library",
+      "version": "2.20.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.asciidoctor/asciidoctorj-api@3.0.1",
+      "group": "org.asciidoctor",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6b5d6dc7fc43c5620751dfb880f70822db313067dfa1005f80abd3a29686d8af"
+        }
+      ],
+      "name": "asciidoctorj-api",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.asciidoctor/asciidoctorj-api@3.0.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.asciidoctor/asciidoctorj@3.0.1",
+      "group": "org.asciidoctor",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dca289ed528a5bf2de2429211d831199e205c423e2f31e54394e11a7cecb579c"
+        }
+      ],
+      "name": "asciidoctorj",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.asciidoctor/asciidoctorj@3.0.1",
+      "scope": "excluded",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bouncycastle/bcpg-jdk18on@1.86",
+      "group": "org.bouncycastle",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a52ea45b2063f6d41b8ca94409f255a1f4604922f7451c18a7cfd3a3c5b85ab"
+        }
+      ],
+      "name": "bcpg-jdk18on",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcpg-jdk18on@1.86",
+      "scope": "required",
+      "type": "library",
+      "version": "1.86"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.86",
+      "group": "org.bouncycastle",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8d8b41a4b149bdae8d331f059a578870954d1e3ff29f8269a9eb3ee19a7e4ef7"
+        }
+      ],
+      "name": "bcpkix-jdk18on",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.86",
+      "scope": "required",
+      "type": "library",
+      "version": "1.86"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86",
+      "group": "org.bouncycastle",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2af190b300cbb0b35e248ccf5f4a06b6072030aeb3da7a98ec73abe5b4cb371f"
+        }
+      ],
+      "name": "bcprov-jdk18on",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86",
+      "scope": "required",
+      "type": "library",
+      "version": "1.86"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.86",
+      "group": "org.bouncycastle",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1c268e15f785aafb1e4670d8d6e5f856f69475e96c162dadcd1ff9b350e9139f"
+        }
+      ],
+      "name": "bcutil-jdk18on",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.86",
+      "scope": "required",
+      "type": "library",
+      "version": "1.86"
+    },
+    {
+      "bom-ref": "pkg:maven/org.checkerframework/checker-compat-qual@2.5.3",
+      "group": "org.checkerframework",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d76b9afea61c7c082908023f0cbc1427fab9abd2df915c8b8a3e7a509bccbc6d"
+        }
+      ],
+      "name": "checker-compat-qual",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.checkerframework/checker-compat-qual@2.5.3",
+      "scope": "excluded",
+      "type": "library",
+      "version": "2.5.3"
+    },
+    {
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.10.0",
+      "group": "org.checkerframework",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a4dc882ca6aac496d33381e5e5eb0604c45483b004bc3eac9368f1bb17cb2512"
+        }
+      ],
+      "name": "checker-qual",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.checkerframework/checker-qual@3.10.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "3.10.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.commonmark/commonmark-ext-autolink@0.24.0",
+      "group": "org.commonmark",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "013ba4f3ba4850a1de35935d1501587c518f764331d279805da33473e79f5f33"
+        }
+      ],
+      "name": "commonmark-ext-autolink",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.commonmark/commonmark-ext-autolink@0.24.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.24.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.commonmark/commonmark-ext-gfm-strikethrough@0.24.0",
+      "group": "org.commonmark",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7385cb637f04dc4cbda4ddca9c2fcd2af7ac536a50e4c8d2c77f4748bb14bf41"
+        }
+      ],
+      "name": "commonmark-ext-gfm-strikethrough",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.commonmark/commonmark-ext-gfm-strikethrough@0.24.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.24.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.commonmark/commonmark-ext-gfm-tables@0.24.0",
+      "group": "org.commonmark",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b54dc332f931e6d07c2766144c087b08f3693677e368151a67020b4e95bb4b99"
+        }
+      ],
+      "name": "commonmark-ext-gfm-tables",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.commonmark/commonmark-ext-gfm-tables@0.24.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.24.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.commonmark/commonmark-ext-yaml-front-matter@0.24.0",
+      "group": "org.commonmark",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a845baba681ccbf385695fbaa6d58eb40d5ecc68f3edb968c42f074f630e8fec"
+        }
+      ],
+      "name": "commonmark-ext-yaml-front-matter",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.commonmark/commonmark-ext-yaml-front-matter@0.24.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.24.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.commonmark/commonmark@0.24.0",
+      "group": "org.commonmark",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "679338e0b7fc15c02d275d598654b01a149893bc28a87992e90123c8d06af25b"
+        }
+      ],
+      "name": "commonmark",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.commonmark/commonmark@0.24.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.24.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.crac/crac@1.5.0",
+      "group": "org.crac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f4426e1641c8f0fa2f025a4cd7c40c285abaf265930e6717adfcaef03d034850"
+        }
+      ],
+      "name": "crac",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.crac/crac@1.5.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.5.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-nested@12.1.13",
+      "group": "org.eclipse.jetty.ee8",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8b8f01f07ea260336a1b1be4f1fc395f1583e3c9375cce0bfd89ac05502a0661"
+        }
+      ],
+      "name": "jetty-ee8-nested",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-nested@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-security@12.1.13",
+      "group": "org.eclipse.jetty.ee8",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9edec53a81ca35aa5e5e56ff1f6b6c11a0869aff6877ca1948b876f5901ac061"
+        }
+      ],
+      "name": "jetty-ee8-security",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-security@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-servlet@12.1.13",
+      "group": "org.eclipse.jetty.ee8",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "084695e621ad2204744e13f66a7dfc3187a38ada535a3ddf1f609dbf3cb214a0"
+        }
+      ],
+      "name": "jetty-ee8-servlet",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-servlet@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty.toolchain/jetty-servlet-api@4.0.9",
+      "group": "org.eclipse.jetty.toolchain",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "89916c0360ad8be8b0b6bab41d9f0d5d03b742abb5e13aeeac06817c14fdf037"
+        }
+      ],
+      "name": "jetty-servlet-api",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty.toolchain/jetty-servlet-api@4.0.9",
+      "scope": "required",
+      "type": "library",
+      "version": "4.0.9"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-http@12.1.13",
+      "group": "org.eclipse.jetty",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3bb84bfdd0992453986a8f7422dbf55cf779a0a780ff8a68041bb6119fb997fd"
+        }
+      ],
+      "name": "jetty-http",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-http@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-io@12.1.13",
+      "group": "org.eclipse.jetty",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "946338a5db4e906ba0698dcdae350394736062cf915b5f16ebf787bcee7fffae"
+        }
+      ],
+      "name": "jetty-io",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-io@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-jmx@12.1.13",
+      "group": "org.eclipse.jetty",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "67d3b531f95ad1bbda3593daea199ad27bedf7060c42b76c5c19094ead8b0492"
+        }
+      ],
+      "name": "jetty-jmx",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-jmx@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-security@12.1.13",
+      "group": "org.eclipse.jetty",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "64b15214158097af40db345a31bb71cfe0d4a6c7c19cb59cd4c0a97245999ee8"
+        }
+      ],
+      "name": "jetty-security",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-security@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-server@12.1.13",
+      "group": "org.eclipse.jetty",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "978265f1ac637c504b537f5d56e07d4a47e7c4bb0752d9dd66b79f5be754abfa"
+        }
+      ],
+      "name": "jetty-server",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-server@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-session@12.1.13",
+      "group": "org.eclipse.jetty",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "30ebd5d63895f97aad0d626a567b40552d4c2bd9978adedc46e7a23b4652f595"
+        }
+      ],
+      "name": "jetty-session",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-session@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-util-ajax@12.1.13",
+      "group": "org.eclipse.jetty",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fc0c7c1f6986461305a8a8c80733a4a4859c90f857fcaaf58f3ed3bae84e8a86"
+        }
+      ],
+      "name": "jetty-util-ajax",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-util-ajax@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-util@12.1.13",
+      "group": "org.eclipse.jetty",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3e408e60fe71a337979004fc4e47bfd3c08a931cf33b46b6a5dc4dbdd088c2fd"
+        }
+      ],
+      "name": "jetty-util",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-util@12.1.13",
+      "scope": "required",
+      "type": "library",
+      "version": "12.1.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jruby.jcodings/jcodings@1.0.64",
+      "group": "org.jruby.jcodings",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0b4d0b0c1e2f1bdf17f4c30ecf5261bf62763af6f18b0fd1e743226c994ccf96"
+        }
+      ],
+      "name": "jcodings",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.jruby.jcodings/jcodings@1.0.64",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.0.64"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jruby.joni/joni@2.2.7",
+      "group": "org.jruby.joni",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6054ab5bbf2dcc633fe62a359f1b39518e591fa76c90f9d50c7abb987d1f6774"
+        }
+      ],
+      "name": "joni",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.jruby.joni/joni@2.2.7",
+      "scope": "excluded",
+      "type": "library",
+      "version": "2.2.7"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jruby/dirgra@0.5",
+      "group": "org.jruby",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2956f1c36d8d2bcbdbc3d070a4e6f59b323e280e2c829bbb3e3203dc7ea005fa"
+        }
+      ],
+      "name": "dirgra",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.jruby/dirgra@0.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.5"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jruby/jruby-base@10.1.2.0",
+      "group": "org.jruby",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8ffad0b8422e6964ac0b28a966dadba82845c8b107124969f515f345b4db8404"
+        }
+      ],
+      "name": "jruby-base",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.jruby/jruby-base@10.1.2.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "10.1.2.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jruby/jruby-prism@2.0.4",
+      "group": "org.jruby",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b95b33a3b6e3e6c6c843a2fc35a11185782a84001480073dbaf563f8b6415e52"
+        }
+      ],
+      "name": "jruby-prism",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.jruby/jruby-prism@2.0.4",
+      "scope": "excluded",
+      "type": "library",
+      "version": "2.0.4"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jruby/jruby-stdlib@10.1.2.0",
+      "group": "org.jruby",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "93c5bfec7f3c24d40ccdc432d64dea7063a6604f61832a77600e83d3cd40fbba"
+        }
+      ],
+      "name": "jruby-stdlib",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.jruby/jruby-stdlib@10.1.2.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "10.1.2.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jruby/jruby@10.1.2.0",
+      "group": "org.jruby",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aa409cb9af32c8b3de2ffc9538abe784aff6c179857af3d0d6346fc4b0e645b0"
+        }
+      ],
+      "name": "jruby",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.jruby/jruby@10.1.2.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "10.1.2.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jruby/jzlib@1.1.5",
+      "group": "org.jruby",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "97e2d8359168c484113c38837fdd74453577e6ed8575bb35eb65bc117a90b97f"
+        }
+      ],
+      "name": "jzlib",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.jruby/jzlib@1.1.5",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.1.5"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jsoup/jsoup@1.23.2",
+      "group": "org.jsoup",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e9d8c856856680427f096d156f02a414289985c930998fcb519ce5be39b42003"
+        }
+      ],
+      "name": "jsoup",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.jsoup/jsoup@1.23.2",
+      "scope": "required",
+      "type": "library",
+      "version": "1.23.2"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jspecify/jspecify@1.0.0",
+      "group": "org.jspecify",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+        }
+      ],
+      "name": "jspecify",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.jspecify/jspecify@1.0.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.nibor.autolink/autolink@0.11.0",
+      "group": "org.nibor.autolink",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "39c6588948ab31b98ab1fea4a6abab37243f387cb48cb50ae599410effb70038"
+        }
+      ],
+      "name": "autolink",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.nibor.autolink/autolink@0.11.0",
+      "scope": "required",
+      "type": "library",
+      "version": "0.11.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.openid4java/openid4java@1.0.0",
+      "group": "org.openid4java",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "477702693a55ac4070a38171e7d52f1bb86de97b040eaff59f7ee3edf42edb2a"
+        }
+      ],
+      "name": "openid4java",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.openid4java/openid4java@1.0.0",
+      "scope": "required",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm-analysis@9.10.1",
+      "group": "org.ow2.asm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc"
+        }
+      ],
+      "name": "asm-analysis",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm-analysis@9.10.1",
+      "scope": "required",
+      "type": "library",
+      "version": "9.10.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm-commons@9.10.1",
+      "group": "org.ow2.asm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895"
+        }
+      ],
+      "name": "asm-commons",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm-commons@9.10.1",
+      "scope": "required",
+      "type": "library",
+      "version": "9.10.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm-tree@9.10.1",
+      "group": "org.ow2.asm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b"
+        }
+      ],
+      "name": "asm-tree",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm-tree@9.10.1",
+      "scope": "required",
+      "type": "library",
+      "version": "9.10.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm-util@9.10.1",
+      "group": "org.ow2.asm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c"
+        }
+      ],
+      "name": "asm-util",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm-util@9.10.1",
+      "scope": "required",
+      "type": "library",
+      "version": "9.10.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm@9.10.1",
+      "group": "org.ow2.asm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb"
+        }
+      ],
+      "name": "asm",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm@9.10.1",
+      "scope": "required",
+      "type": "library",
+      "version": "9.10.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.roaringbitmap/RoaringBitmap@0.9.44",
+      "group": "org.roaringbitmap",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9c5ffbbed50cacb3bcff67aaa0e51f8d2ebb83157bc3932d2ae0cac9844a5afa"
+        }
+      ],
+      "name": "RoaringBitmap",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.roaringbitmap/RoaringBitmap@0.9.44",
+      "scope": "required",
+      "type": "library",
+      "version": "0.9.44"
+    },
+    {
+      "bom-ref": "pkg:maven/org.roaringbitmap/shims@0.9.44",
+      "group": "org.roaringbitmap",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a9242e7144043cd50901e5473b4176f4ff04a40397599acf783959effb06d19e"
+        }
+      ],
+      "name": "shims",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.roaringbitmap/shims@0.9.44",
+      "scope": "required",
+      "type": "library",
+      "version": "0.9.44"
+    },
+    {
+      "bom-ref": "pkg:maven/org.ruby-lang/prism-parser-api@0.0.4",
+      "group": "org.ruby-lang",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "32fe119a8165b389b5a1c535dc870f034ef198cab74fc6cb006d91ae29fb21ec"
+        }
+      ],
+      "name": "prism-parser-api",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.ruby-lang/prism-parser-api@0.0.4",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.0.4"
+    },
+    {
+      "bom-ref": "pkg:maven/org.ruby-lang/prism-parser-wasm@0.0.4",
+      "group": "org.ruby-lang",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a9c5fe745b38e69009dc3f126756ff8ad8ba12658b942b49317c79702b5e251b"
+        }
+      ],
+      "name": "prism-parser-wasm",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "compile-only"
+        }
+      ],
+      "purl": "pkg:maven/org.ruby-lang/prism-parser-wasm@0.0.4",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.0.4"
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/jcl-over-slf4j@2.0.20",
+      "group": "org.slf4j",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "32f95628a4baa60ea8a5b052c8cb6e51d07b0fee3e6092414070874f69daf710"
+        }
+      ],
+      "name": "jcl-over-slf4j",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/jcl-over-slf4j@2.0.20",
+      "scope": "required",
+      "type": "library",
+      "version": "2.0.20"
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.20",
+      "group": "org.slf4j",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
+        }
+      ],
+      "name": "slf4j-api",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.20",
+      "scope": "required",
+      "type": "library",
+      "version": "2.0.20"
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-reload4j@2.0.20",
+      "group": "org.slf4j",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "194277130731fe0ef2a7237759f31a71dc62c116aa4fce26effeb371576ee85b"
+        }
+      ],
+      "name": "slf4j-reload4j",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-reload4j@2.0.20",
+      "scope": "required",
+      "type": "library",
+      "version": "2.0.20"
+    },
+    {
+      "bom-ref": "pkg:maven/org.tukaani/xz@1.12",
+      "group": "org.tukaani",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3e158a87bd73d8afb4b6e8239c013b7d049c48563f45860ce99cd2e448cf4a6b"
+        }
+      ],
+      "name": "xz",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/org.tukaani/xz@1.12",
+      "scope": "required",
+      "type": "library",
+      "version": "1.12"
+    },
+    {
+      "bom-ref": "pkg:maven/xerces/xercesImpl@2.12.2",
+      "group": "xerces",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6fc991829af1708d15aea50c66f0beadcd2cfeb6968e0b2f55c1b0909883fe16"
+        }
+      ],
+      "name": "xercesImpl",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "third-party-maven"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        }
+      ],
+      "purl": "pkg:maven/xerces/xercesImpl@2.12.2",
+      "scope": "required",
+      "type": "library",
+      "version": "2.12.2"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_auth_libauth.jar",
+      "name": "com_google_gerrit_auth_libauth",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/auth:auth"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_common_libannotations.jar",
+      "name": "com_google_gerrit_common_libannotations",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/common:annotations"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_common_libserver.jar",
+      "name": "com_google_gerrit_common_libserver",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/common:server"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_common_libversion.jar",
+      "name": "com_google_gerrit_common_libversion",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/common:version"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_entities_converter_libconverters.jar",
+      "name": "com_google_gerrit_entities_converter_libconverters",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/entities/converter:converters"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_entities_converter_libproto_converter.jar",
+      "name": "com_google_gerrit_entities_converter_libproto_converter",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/entities/converter:proto_converter"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_entities_libentities.jar",
+      "name": "com_google_gerrit_entities_libentities",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/entities:entities"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_exceptions_libexceptions.jar",
+      "name": "com_google_gerrit_exceptions_libexceptions",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/exceptions:exceptions"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_extensions_libapi.jar",
+      "name": "com_google_gerrit_extensions_libapi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/extensions:api"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_git_libgit.jar",
+      "name": "com_google_gerrit_git_libgit",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/git:git"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_gpg_libgpg.jar",
+      "name": "com_google_gerrit_gpg_libgpg",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/gpg:gpg"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_httpd_auth_oauth_liboauth.jar",
+      "name": "com_google_gerrit_httpd_auth_oauth_liboauth",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/httpd/auth/oauth:oauth"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_httpd_auth_openid_libopenid.jar",
+      "name": "com_google_gerrit_httpd_auth_openid_libopenid",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/httpd/auth/openid:openid"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_httpd_auth_restapi_librestapi.jar",
+      "name": "com_google_gerrit_httpd_auth_restapi_librestapi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/httpd/auth/restapi:restapi"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_httpd_init_libinit.jar",
+      "name": "com_google_gerrit_httpd_init_libinit",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/httpd/init:init"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_httpd_libhttpd.jar",
+      "name": "com_google_gerrit_httpd_libhttpd",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/httpd:httpd"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_index_libindex.jar",
+      "name": "com_google_gerrit_index_libindex",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/index:index"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_index_libquery_exception.jar",
+      "name": "com_google_gerrit_index_libquery_exception",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/index:query_exception"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_index_project_libproject.jar",
+      "name": "com_google_gerrit_index_project_libproject",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/index/project:project"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_jgit_libjgit.jar",
+      "name": "com_google_gerrit_jgit_libjgit",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "jgit"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/jgit:jgit"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_json_libjson.jar",
+      "name": "com_google_gerrit_json_libjson",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/json:json"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_launcher_liblauncher.jar",
+      "name": "com_google_gerrit_launcher_liblauncher",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/launcher:launcher"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_lifecycle_liblifecycle.jar",
+      "name": "com_google_gerrit_lifecycle_liblifecycle",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/lifecycle:lifecycle"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_lucene_liblucene.jar",
+      "name": "com_google_gerrit_lucene_liblucene",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/lucene:lucene"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_lucene_libquery_builder.jar",
+      "name": "com_google_gerrit_lucene_libquery_builder",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/lucene:query_builder"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_mail_libmail.jar",
+      "name": "com_google_gerrit_mail_libmail",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/mail:mail"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_metrics_dropwizard_libdropwizard.jar",
+      "name": "com_google_gerrit_metrics_dropwizard_libdropwizard",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/metrics/dropwizard:dropwizard"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_metrics_libmetrics.jar",
+      "name": "com_google_gerrit_metrics_libmetrics",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/metrics:metrics"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_pgm_init_api_libapi.jar",
+      "name": "com_google_gerrit_pgm_init_api_libapi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/pgm/init/api:api"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_pgm_init_libinit.jar",
+      "name": "com_google_gerrit_pgm_init_libinit",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/pgm/init:init"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_pgm_util_libutil.jar",
+      "name": "com_google_gerrit_pgm_util_libutil",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/pgm/util:util"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_prettify_libserver.jar",
+      "name": "com_google_gerrit_prettify_libserver",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/prettify:server"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_proto_libproto.jar",
+      "name": "com_google_gerrit_proto_libproto",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/proto:proto"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_api_libapi.jar",
+      "name": "com_google_gerrit_server_api_libapi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/api:api"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_audit_libaudit.jar",
+      "name": "com_google_gerrit_server_audit_libaudit",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/audit:audit"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_cache_h2_libh2.jar",
+      "name": "com_google_gerrit_server_cache_h2_libh2",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/cache/h2:h2"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_cache_mem_libmem.jar",
+      "name": "com_google_gerrit_server_cache_mem_libmem",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/cache/mem:mem"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_cache_serialize_entities_libentities.jar",
+      "name": "com_google_gerrit_server_cache_serialize_entities_libentities",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/cache/serialize/entities:entities"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_cache_serialize_libserialize.jar",
+      "name": "com_google_gerrit_server_cache_serialize_libserialize",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/cache/serialize:serialize"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_cancellation_libcancellation.jar",
+      "name": "com_google_gerrit_server_cancellation_libcancellation",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/cancellation:cancellation"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_data_libdata.jar",
+      "name": "com_google_gerrit_server_data_libdata",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/data:data"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_flow_libflow.jar",
+      "name": "com_google_gerrit_server_flow_libflow",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/flow:flow"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_git_receive_libreceive.jar",
+      "name": "com_google_gerrit_server_git_receive_libreceive",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/git/receive:receive"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_git_receive_libref_cache.jar",
+      "name": "com_google_gerrit_server_git_receive_libref_cache",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/git/receive:ref_cache"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_ioutil_libioutil.jar",
+      "name": "com_google_gerrit_server_ioutil_libioutil",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/ioutil:ioutil"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_libconstants.jar",
+      "name": "com_google_gerrit_server_libconstants",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server:constants"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_libmodule.jar",
+      "name": "com_google_gerrit_server_libmodule",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server:module"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_libserver.jar",
+      "name": "com_google_gerrit_server_libserver",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server:server"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_logging_liblogging.jar",
+      "name": "com_google_gerrit_server_logging_liblogging",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/logging:logging"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_restapi_librestapi.jar",
+      "name": "com_google_gerrit_server_restapi_librestapi",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/restapi:restapi"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_rules_prolog_libprolog.jar",
+      "name": "com_google_gerrit_server_rules_prolog_libprolog",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/rules/prolog:prolog"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_schema_libschema.jar",
+      "name": "com_google_gerrit_server_schema_libschema",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/schema:schema"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_util_git_libgit.jar",
+      "name": "com_google_gerrit_server_util_git_libgit",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/util/git:git"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_util_time_libtime.jar",
+      "name": "com_google_gerrit_server_util_time_libtime",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/util/time:time"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_server_version_libversion.jar",
+      "name": "com_google_gerrit_server_version_libversion",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/server/version:version"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_sshd_libsshd.jar",
+      "name": "com_google_gerrit_sshd_libsshd",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/sshd:sshd"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_util_cli_libcli.jar",
+      "name": "com_google_gerrit_util_cli_libcli",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/util/cli:cli"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_util_concurrent_libconcurrent.jar",
+      "name": "com_google_gerrit_util_concurrent_libconcurrent",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/util/concurrent:concurrent"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_util_crypto_libcrypto.jar",
+      "name": "com_google_gerrit_util_crypto_libcrypto",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/util/crypto:crypto"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_util_http_libhttp.jar",
+      "name": "com_google_gerrit_util_http_libhttp",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/util/http:http"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_util_logging_liblogging.jar",
+      "name": "com_google_gerrit_util_logging_liblogging",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/util/logging:logging"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/com_google_gerrit_util_ssl_libssl.jar",
+      "name": "com_google_gerrit_util_ssl_libssl",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/util/ssl:ssl"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/gerrit_libprolog-predicates.jar",
+      "name": "gerrit_libprolog-predicates",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/gerrit:prolog-predicates"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/index.jar",
+      "name": "index",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//Documentation:index"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/jgit.jar",
+      "name": "jgit",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "jgit"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@jgit+//org.eclipse.jgit:jgit-stamped"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/libcache.jar",
+      "name": "libcache",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@gitiles+//java/com/google/gitiles/blame/cache:cache"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/libcache_proto-speed.jar",
+      "name": "libcache_proto-speed",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//proto:cache_proto"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/libentities_proto-speed.jar",
+      "name": "libentities_proto-speed",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//proto:entities_proto"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/libgerrit-prolog-common.jar",
+      "name": "libgerrit-prolog-common",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//prolog:gerrit-prolog-common"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/libinsecure_cipher_factory.jar",
+      "name": "libinsecure_cipher_factory",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "jgit"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@jgit+//org.eclipse.jgit:insecure_cipher_factory"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/libjgit-archive.jar",
+      "name": "libjgit-archive",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "jgit"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@jgit+//org.eclipse.jgit.archive:jgit-archive"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/libjgit-servlet-ee8.jar",
+      "name": "libjgit-servlet-ee8",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "jgit"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@jgit+//org.eclipse.jgit.http.server.ee8:jgit-servlet-ee8"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/libquery_parser.jar",
+      "name": "libquery_parser",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//antlr3:query_parser"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/libssh-apache.jar",
+      "name": "libssh-apache",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "jgit"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@jgit+//org.eclipse.jgit.ssh.apache:ssh-apache"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/log4j-config.jar",
+      "name": "log4j-config",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//resources:log4j-config__jar"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/lib/org_apache_commons_net_libnet.jar",
+      "name": "org_apache_commons_net_libnet",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/org/apache/commons/net:net"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/pgm-lib/com_google_gerrit_pgm_http_jetty_libjetty.jar",
+      "name": "com_google_gerrit_pgm_http_jetty_libjetty",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/pgm/http/jetty:jetty"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    },
+    {
+      "bom-ref": "war:WEB-INF/pgm-lib/com_google_gerrit_pgm_libpgm.jar",
+      "name": "com_google_gerrit_pgm_libpgm",
+      "properties": [
+        {
+          "name": "gerrit:sbom:origin",
+          "value": "first-party"
+        },
+        {
+          "name": "gerrit:sbom:inclusion",
+          "value": "shipped"
+        },
+        {
+          "name": "gerrit:sbom:ownerLabel",
+          "value": "@@//java/com/google/gerrit/pgm:pgm"
+        }
+      ],
+      "scope": "required",
+      "type": "library"
+    }
+  ],
+  "dependencies": [
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/antlr/antlr@2.7.7"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/aopalliance/aopalliance@1.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/args4j/args4j@2.37"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/ch.randelshofer/fastdoubleparser@2.0.1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.dylibso.chicory/log@1.7.5"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.dylibso.chicory/wasm@1.7.5"
+      ],
+      "ref": "pkg:maven/com.dylibso.chicory/runtime@1.7.5"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.dylibso.chicory/log@1.7.5",
+        "pkg:maven/com.dylibso.chicory/runtime@1.7.5",
+        "pkg:maven/com.dylibso.chicory/wasm@1.7.5"
+      ],
+      "ref": "pkg:maven/com.dylibso.chicory/wasi@1.7.5"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.dylibso.chicory/wasm@1.7.5"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.46.0",
+        "pkg:maven/org.checkerframework/checker-qual@3.10.0"
+      ],
+      "ref": "pkg:maven/com.github.ben-manes.caffeine/caffeine@2.9.2"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.github.ben-manes.caffeine/caffeine@2.9.2",
+        "pkg:maven/com.google.guava/guava@33.5.0-jre"
+      ],
+      "ref": "pkg:maven/com.github.ben-manes.caffeine/guava@2.9.2"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.github.jnr/jffi@1.4.3"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.github.jnr/jffi@1.4.3"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.github.jnr/jnr-a64asm@1.0.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.github.jnr/jnr-constants@0.11.2"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.github.jnr/jnr-constants@0.11.2"
+      ],
+      "ref": "pkg:maven/com.github.jnr/jnr-enxio@0.33.3"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.github.jnr/jffi@1.4.3",
+        "pkg:maven/com.github.jnr/jnr-a64asm@1.0.0",
+        "pkg:maven/com.github.jnr/jnr-x86asm@1.0.2",
+        "pkg:maven/org.ow2.asm/asm-analysis@9.10.1",
+        "pkg:maven/org.ow2.asm/asm-commons@9.10.1",
+        "pkg:maven/org.ow2.asm/asm-tree@9.10.1",
+        "pkg:maven/org.ow2.asm/asm-util@9.10.1",
+        "pkg:maven/org.ow2.asm/asm@9.10.1"
+      ],
+      "ref": "pkg:maven/com.github.jnr/jnr-ffi@2.3.3"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.github.jnr/jnr-netdb@1.2.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.github.jnr/jnr-constants@0.11.2"
+      ],
+      "ref": "pkg:maven/com.github.jnr/jnr-posix@3.2.4"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.github.jnr/jnr-constants@0.11.2",
+        "pkg:maven/com.github.jnr/jnr-enxio@0.33.3",
+        "pkg:maven/com.github.jnr/jnr-posix@3.2.4"
+      ],
+      "ref": "pkg:maven/com.github.jnr/jnr-unixsocket@0.39.5"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.github.jnr/jnr-x86asm@1.0.2"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.1",
+        "pkg:maven/com.google.guava/guava@33.5.0-jre"
+      ],
+      "ref": "pkg:maven/com.github.rholder/guava-retrying@2.0.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.auto.service/auto-service-annotations@1.1.0",
+        "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.1",
+        "pkg:maven/com.google.auto/auto-common@1.2.2",
+        "pkg:maven/com.google.guava/guava@33.5.0-jre",
+        "pkg:maven/com.squareup/javapoet@1.13.0"
+      ],
+      "ref": "pkg:maven/com.google.auto.factory/auto-factory@1.1.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.auto.service/auto-service-annotations@1.1.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.auto.value/auto-value@1.11.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.guava/guava@33.5.0-jre"
+      ],
+      "ref": "pkg:maven/com.google.auto/auto-common@1.2.2"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.46.0"
+      ],
+      "ref": "pkg:maven/com.google.code.gson/gson@2.14.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.1",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.46.0",
+        "pkg:maven/com.google.guava/guava@33.5.0-jre",
+        "pkg:maven/com.google.jsinterop/jsinterop-annotations@1.0.1",
+        "pkg:maven/com.google.protobuf/protobuf-java@4.36.2"
+      ],
+      "ref": "pkg:maven/com.google.common.html.types/types@1.0.8"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.46.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.flogger/flogger-system-backend@0.8",
+        "pkg:maven/com.google.flogger/flogger@0.8"
+      ],
+      "ref": "pkg:maven/com.google.flogger/flogger-log4j-backend@0.8"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.flogger/flogger@0.8",
+        "pkg:maven/org.checkerframework/checker-compat-qual@2.5.3"
+      ],
+      "ref": "pkg:maven/com.google.flogger/flogger-system-backend@0.8"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.checkerframework/checker-compat-qual@2.5.3"
+      ],
+      "ref": "pkg:maven/com.google.flogger/flogger@0.8"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.flogger/flogger-system-backend@0.8",
+        "pkg:maven/com.google.flogger/flogger@0.8"
+      ],
+      "ref": "pkg:maven/com.google.flogger/google-extensions@0.8"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.guava/failureaccess@1.0.3"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.46.0",
+        "pkg:maven/com.google.guava/failureaccess@1.0.3",
+        "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava",
+        "pkg:maven/com.google.j2objc/j2objc-annotations@1.1",
+        "pkg:maven/org.jspecify/jspecify@1.0.0"
+      ],
+      "ref": "pkg:maven/com.google.guava/guava@33.5.0-jre"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.46.0"
+      ],
+      "ref": "pkg:maven/com.google.inject.extensions/guice-assistedinject@6.0.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.inject.extensions/guice-servlet@6.0.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/aopalliance/aopalliance@1.0",
+        "pkg:maven/com.google.guava/guava@33.5.0-jre",
+        "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1",
+        "pkg:maven/javax.inject/javax.inject@1"
+      ],
+      "ref": "pkg:maven/com.google.inject/guice@6.0.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.j2objc/j2objc-annotations@1.1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.jsinterop/jsinterop-annotations@1.0.1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.google.protobuf/protobuf-java@4.36.2"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/args4j/args4j@2.37",
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.1",
+        "pkg:maven/com.google.code.gson/gson@2.14.0",
+        "pkg:maven/com.google.common.html.types/types@1.0.8",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.46.0",
+        "pkg:maven/com.google.flogger/flogger-system-backend@0.8",
+        "pkg:maven/com.google.flogger/flogger@0.8",
+        "pkg:maven/com.google.flogger/google-extensions@0.8",
+        "pkg:maven/com.google.guava/guava@33.5.0-jre",
+        "pkg:maven/com.google.protobuf/protobuf-java@4.36.2",
+        "pkg:maven/com.ibm.icu/icu4j@78.2",
+        "pkg:maven/org.ow2.asm/asm-analysis@9.10.1",
+        "pkg:maven/org.ow2.asm/asm-commons@9.10.1",
+        "pkg:maven/org.ow2.asm/asm-util@9.10.1",
+        "pkg:maven/org.ow2.asm/asm@9.10.1"
+      ],
+      "ref": "pkg:maven/com.google.template/soy@2024-02-26"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.googlecode.javaewah/JavaEWAH@1.2.3"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.googlecode.prolog-cafe/prolog-cafeteria@1.4.4"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.googlecode.prolog-cafe/prolog-compiler@1.4.4"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.googlecode.prolog-cafe/prolog-io@1.4.4"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.googlecode.prolog-cafe/prolog-runtime@1.4.4"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.h2database/h2@2.5.252"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.headius/backport9@1.13"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.headius/invokebinder@1.16"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.headius/options@1.6"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.ibm.icu/icu4j@78.2"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.1",
+        "pkg:maven/com.google.auto.value/auto-value@1.11.1",
+        "pkg:maven/com.google.code.gson/gson@2.14.0",
+        "pkg:maven/com.ryanharter.auto.value/auto-value-gson-runtime@1.3.1",
+        "pkg:maven/com.squareup/javapoet@1.13.0"
+      ],
+      "ref": "pkg:maven/com.ryanharter.auto.value/auto-value-gson-extension@1.3.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.1",
+        "pkg:maven/com.google.code.gson/gson@2.14.0",
+        "pkg:maven/com.ryanharter.auto.value/auto-value-gson-extension@1.3.1",
+        "pkg:maven/com.squareup/javapoet@1.13.0"
+      ],
+      "ref": "pkg:maven/com.ryanharter.auto.value/auto-value-gson-factory@1.3.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.google.code.gson/gson@2.14.0",
+        "pkg:maven/io.sweers.autotransient/autotransient@1.0.0"
+      ],
+      "ref": "pkg:maven/com.ryanharter.auto.value/auto-value-gson-runtime@1.3.1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.squareup/javapoet@1.13.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/com.vladsch.flexmark/flexmark-all@0.64.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/commons-codec/commons-codec@1.20.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/commons-pool/commons-pool@1.5.5"
+      ],
+      "ref": "pkg:maven/commons-dbcp/commons-dbcp@1.4"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/commons-io/commons-io@2.22.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/commons-io/commons-io@2.22.0"
+      ],
+      "ref": "pkg:maven/commons-net/commons-net@3.13.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/commons-pool/commons-pool@1.5.5"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/commons-validator/commons-validator@1.11.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/dk.brics/automaton@1.12-1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/eu.medsea.mimeutil/mime-util@2.1.3"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/io.dropwizard.metrics/metrics-core@4.2.37"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.dylibso.chicory/runtime@1.7.5",
+        "pkg:maven/com.dylibso.chicory/wasm@1.7.5"
+      ],
+      "ref": "pkg:maven/io.roastedroot/redline-api@0.0.5"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.dylibso.chicory/log@1.7.5",
+        "pkg:maven/com.dylibso.chicory/runtime@1.7.5",
+        "pkg:maven/com.dylibso.chicory/wasi@1.7.5",
+        "pkg:maven/com.dylibso.chicory/wasm@1.7.5"
+      ],
+      "ref": "pkg:maven/io.roastedroot/redline-bridge@0.0.5"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.dylibso.chicory/runtime@1.7.5",
+        "pkg:maven/com.dylibso.chicory/wasm@1.7.5",
+        "pkg:maven/io.roastedroot/redline-api@0.0.5",
+        "pkg:maven/io.roastedroot/redline-bridge@0.0.5"
+      ],
+      "ref": "pkg:maven/io.roastedroot/redline-runner-jffi@0.0.5"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.dylibso.chicory/runtime@1.7.5",
+        "pkg:maven/io.roastedroot/redline-api@0.0.5",
+        "pkg:maven/io.roastedroot/redline-runner-jffi@0.0.5"
+      ],
+      "ref": "pkg:maven/io.roastedroot/redline@0.0.5"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/io.sweers.autotransient/autotransient@1.0.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/javax.inject/javax.inject@1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/javax.servlet/javax.servlet-api@4.0.1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/joda-time/joda-time@2.14.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/me.qmx.jitescript/jitescript@0.4.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/xerces/xercesImpl@2.12.2"
+      ],
+      "ref": "pkg:maven/net.sourceforge.nekohtml/nekohtml@1.9.10"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.antlr/antlr-runtime@3.5.2"
+      ],
+      "ref": "pkg:maven/org.antlr/ST4@4.0.8"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.antlr/antlr-runtime@3.5.2"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.antlr/ST4@4.0.8",
+        "pkg:maven/org.antlr/antlr-runtime@3.5.2"
+      ],
+      "ref": "pkg:maven/org.antlr/antlr@3.5.2"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.antlr/antlr-runtime@3.5.2"
+      ],
+      "ref": "pkg:maven/org.antlr/stringtemplate@4.0.2"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/commons-codec/commons-codec@1.20.0",
+        "pkg:maven/commons-io/commons-io@2.22.0",
+        "pkg:maven/org.apache.commons/commons-lang3@3.20.0"
+      ],
+      "ref": "pkg:maven/org.apache.commons/commons-compress@1.28.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.20.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.apache.commons/commons-lang3@3.20.0"
+      ],
+      "ref": "pkg:maven/org.apache.commons/commons-text@1.15.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/commons-codec/commons-codec@1.20.0",
+        "pkg:maven/org.apache.httpcomponents/httpcore@4.4.16"
+      ],
+      "ref": "pkg:maven/org.apache.httpcomponents/httpclient@4.5.14"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.apache.httpcomponents/httpcore@4.4.16"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/commons-io/commons-io@2.22.0"
+      ],
+      "ref": "pkg:maven/org.apache.james/apache-mime4j-core@0.8.10"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/commons-io/commons-io@2.22.0",
+        "pkg:maven/org.apache.james/apache-mime4j-core@0.8.10"
+      ],
+      "ref": "pkg:maven/org.apache.james/apache-mime4j-dom@0.8.10"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.apache.lucene/lucene-core@10.5.1"
+      ],
+      "ref": "pkg:maven/org.apache.lucene/lucene-analysis-common@10.5.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.apache.lucene/lucene-core@10.5.1"
+      ],
+      "ref": "pkg:maven/org.apache.lucene/lucene-backward-codecs@10.5.1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.apache.lucene/lucene-core@10.5.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.apache.lucene/lucene-core@10.5.1"
+      ],
+      "ref": "pkg:maven/org.apache.lucene/lucene-misc@10.5.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.apache.lucene/lucene-core@10.5.1"
+      ],
+      "ref": "pkg:maven/org.apache.lucene/lucene-queryparser@10.5.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.apache.mina/mina-core@2.2.9"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.apache.sshd/sshd-sftp@2.20.0",
+        "pkg:maven/org.slf4j/jcl-over-slf4j@2.0.20",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.apache.sshd/sshd-contrib@2.20.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.apache.mina/mina-core@2.2.9",
+        "pkg:maven/org.slf4j/jcl-over-slf4j@2.0.20",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.apache.sshd/sshd-mina@2.20.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.slf4j/jcl-over-slf4j@2.0.20",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.apache.sshd/sshd-osgi@2.20.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.slf4j/jcl-over-slf4j@2.0.20",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.apache.sshd/sshd-sftp@2.20.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.asciidoctor/asciidoctorj-api@3.0.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.asciidoctor/asciidoctorj-api@3.0.1",
+        "pkg:maven/org.jruby/jruby@10.1.2.0"
+      ],
+      "ref": "pkg:maven/org.asciidoctor/asciidoctorj@3.0.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86",
+        "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.86"
+      ],
+      "ref": "pkg:maven/org.bouncycastle/bcpg-jdk18on@1.86"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.86"
+      ],
+      "ref": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.86"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86"
+      ],
+      "ref": "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.86"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.checkerframework/checker-compat-qual@2.5.3"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.checkerframework/checker-qual@3.10.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.commonmark/commonmark@0.24.0",
+        "pkg:maven/org.nibor.autolink/autolink@0.11.0"
+      ],
+      "ref": "pkg:maven/org.commonmark/commonmark-ext-autolink@0.24.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.commonmark/commonmark@0.24.0"
+      ],
+      "ref": "pkg:maven/org.commonmark/commonmark-ext-gfm-strikethrough@0.24.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.commonmark/commonmark@0.24.0"
+      ],
+      "ref": "pkg:maven/org.commonmark/commonmark-ext-gfm-tables@0.24.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.commonmark/commonmark@0.24.0"
+      ],
+      "ref": "pkg:maven/org.commonmark/commonmark-ext-yaml-front-matter@0.24.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.commonmark/commonmark@0.24.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.crac/crac@1.5.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty.toolchain/jetty-servlet-api@4.0.9",
+        "pkg:maven/org.eclipse.jetty/jetty-http@12.1.13",
+        "pkg:maven/org.eclipse.jetty/jetty-security@12.1.13",
+        "pkg:maven/org.eclipse.jetty/jetty-server@12.1.13",
+        "pkg:maven/org.eclipse.jetty/jetty-session@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-nested@12.1.13"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-nested@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-security@12.1.13"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-nested@12.1.13",
+        "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-security@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-servlet@12.1.13"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.eclipse.jetty.toolchain/jetty-servlet-api@4.0.9"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty/jetty-io@12.1.13",
+        "pkg:maven/org.eclipse.jetty/jetty-util@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty/jetty-http@12.1.13"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty/jetty-util@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty/jetty-io@12.1.13"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty/jetty-util@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty/jetty-jmx@12.1.13"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty/jetty-server@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty/jetty-security@12.1.13"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty/jetty-http@12.1.13",
+        "pkg:maven/org.eclipse.jetty/jetty-io@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty/jetty-server@12.1.13"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty/jetty-server@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty/jetty-session@12.1.13"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.eclipse.jetty/jetty-util@12.1.13",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty/jetty-util-ajax@12.1.13"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.eclipse.jetty/jetty-util@12.1.13"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.jruby.jcodings/jcodings@1.0.64"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.jruby.jcodings/jcodings@1.0.64"
+      ],
+      "ref": "pkg:maven/org.jruby.joni/joni@2.2.7"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.jruby/dirgra@0.5"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/ch.randelshofer/fastdoubleparser@2.0.1",
+        "pkg:maven/com.github.jnr/jffi@1.4.3",
+        "pkg:maven/com.github.jnr/jnr-constants@0.11.2",
+        "pkg:maven/com.github.jnr/jnr-enxio@0.33.3",
+        "pkg:maven/com.github.jnr/jnr-ffi@2.3.3",
+        "pkg:maven/com.github.jnr/jnr-netdb@1.2.0",
+        "pkg:maven/com.github.jnr/jnr-posix@3.2.4",
+        "pkg:maven/com.github.jnr/jnr-unixsocket@0.39.5",
+        "pkg:maven/com.headius/backport9@1.13",
+        "pkg:maven/com.headius/invokebinder@1.16",
+        "pkg:maven/com.headius/options@1.6",
+        "pkg:maven/joda-time/joda-time@2.14.0",
+        "pkg:maven/me.qmx.jitescript/jitescript@0.4.1",
+        "pkg:maven/org.crac/crac@1.5.0",
+        "pkg:maven/org.jruby.jcodings/jcodings@1.0.64",
+        "pkg:maven/org.jruby.joni/joni@2.2.7",
+        "pkg:maven/org.jruby/dirgra@0.5",
+        "pkg:maven/org.jruby/jruby-prism@2.0.4",
+        "pkg:maven/org.jruby/jzlib@1.1.5",
+        "pkg:maven/org.ow2.asm/asm-commons@9.10.1",
+        "pkg:maven/org.ow2.asm/asm-util@9.10.1",
+        "pkg:maven/org.ow2.asm/asm@9.10.1"
+      ],
+      "ref": "pkg:maven/org.jruby/jruby-base@10.1.2.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.ruby-lang/prism-parser-api@0.0.4",
+        "pkg:maven/org.ruby-lang/prism-parser-wasm@0.0.4"
+      ],
+      "ref": "pkg:maven/org.jruby/jruby-prism@2.0.4"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.jruby/jruby-stdlib@10.1.2.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.jruby/jruby-base@10.1.2.0",
+        "pkg:maven/org.jruby/jruby-stdlib@10.1.2.0"
+      ],
+      "ref": "pkg:maven/org.jruby/jruby@10.1.2.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.jruby/jzlib@1.1.5"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.jsoup/jsoup@1.23.2"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.jspecify/jspecify@1.0.0"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.nibor.autolink/autolink@0.11.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/net.sourceforge.nekohtml/nekohtml@1.9.10",
+        "pkg:maven/org.apache.httpcomponents/httpclient@4.5.14",
+        "pkg:maven/xerces/xercesImpl@2.12.2"
+      ],
+      "ref": "pkg:maven/org.openid4java/openid4java@1.0.0"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm-tree@9.10.1"
+      ],
+      "ref": "pkg:maven/org.ow2.asm/asm-analysis@9.10.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm-tree@9.10.1",
+        "pkg:maven/org.ow2.asm/asm@9.10.1"
+      ],
+      "ref": "pkg:maven/org.ow2.asm/asm-commons@9.10.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm@9.10.1"
+      ],
+      "ref": "pkg:maven/org.ow2.asm/asm-tree@9.10.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm-analysis@9.10.1",
+        "pkg:maven/org.ow2.asm/asm-tree@9.10.1",
+        "pkg:maven/org.ow2.asm/asm@9.10.1"
+      ],
+      "ref": "pkg:maven/org.ow2.asm/asm-util@9.10.1"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.ow2.asm/asm@9.10.1"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.roaringbitmap/shims@0.9.44"
+      ],
+      "ref": "pkg:maven/org.roaringbitmap/RoaringBitmap@0.9.44"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.roaringbitmap/shims@0.9.44"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.ruby-lang/prism-parser-api@0.0.4"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/com.dylibso.chicory/log@1.7.5",
+        "pkg:maven/com.dylibso.chicory/runtime@1.7.5",
+        "pkg:maven/com.dylibso.chicory/wasi@1.7.5",
+        "pkg:maven/com.dylibso.chicory/wasm@1.7.5",
+        "pkg:maven/io.roastedroot/redline@0.0.5",
+        "pkg:maven/org.ruby-lang/prism-parser-api@0.0.4"
+      ],
+      "ref": "pkg:maven/org.ruby-lang/prism-parser-wasm@0.0.4"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.slf4j/jcl-over-slf4j@2.0.20"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+    },
+    {
+      "dependsOn": [
+        "pkg:maven/ch.qos.reload4j/reload4j@1.2.26",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20"
+      ],
+      "ref": "pkg:maven/org.slf4j/slf4j-reload4j@2.0.20"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/org.tukaani/xz@1.12"
+    },
+    {
+      "dependsOn": [],
+      "ref": "pkg:maven/xerces/xercesImpl@2.12.2"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "bom-ref": "pkg:maven/com.google.gerrit/gerrit-war@v3.15.0-459-gf76387eedd",
+      "group": "com.google.gerrit",
+      "name": "gerrit-war",
+      "purl": "pkg:maven/com.google.gerrit/gerrit-war@v3.15.0-459-gf76387eedd",
+      "type": "application",
+      "version": "v3.15.0-459-gf76387eedd"
+    },
+    "properties": [
+      {
+        "name": "gerrit:sbom:scope",
+        "value": "war-contents-and-compile-deps"
+      },
+      {
+        "name": "gerrit:sbom:source",
+        "value": "@@//:release"
+      },
+      {
+        "name": "gerrit:sbom:graphFingerprint",
+        "value": "356bc57440b9d9d76edcd0b1f2dc97c647091121c967280a4b9cd23df6c66ae7"
+      },
+      {
+        "name": "gerrit:sbom:inclusion:compile-only",
+        "value": "62"
+      },
+      {
+        "name": "gerrit:sbom:inclusion:shipped",
+        "value": "169"
+      }
+    ],
+    "timestamp": "1970-01-01T00:00:00Z",
+    "tools": {
+      "components": [
+        {
+          "name": "gerrit-sbom-from-graph",
+          "type": "application",
+          "version": "1.0.0"
+        }
+      ]
+    }
+  },
+  "serialNumber": "urn:uuid:7bc9aa43-5cc1-5f5c-9c93-427cb1f2bb29",
+  "specVersion": "1.7",
+  "version": 1
+}

@@ -1,0 +1,4160 @@
+{
+  "collected_at": "2026-11-26T08:04:39+00:00",
+  "fingerprint": "2b14305b041f2f432b2859c0067e7a6a262afa299c9ff9fd464396a60f71d6d9",
+  "input_hashes": {
+    "jgit-core-maven.txt": "4e24edf02f2f70d33b516338eebb5669b4103514dd13f153544bbf0da5ac5269",
+    "maven-lock.json": "b6fff5cbe7c2ec48a1d5e1aff3c5500233812da710072cac1a8a0e8af3cf7f8c",
+    "release-maven-graph.json": "542a01470d957b774030e99039dd912bf886d42a44ee13cfccb262d89cce4c1a",
+    "release-sbom.cyclonedx.json": "e3b8822f9345b81828da905dff2406ad4ab9ec18cc4ad4ef38e7c2ec3761b964",
+    "release-war-labels.tsv": "783bed35c7369ec91e2b7eb39f6f742800a0ed31008b5d880d69cb7b668c7ea4"
+  },
+  "jgit_core": [
+    "com.googlecode.javaewah:JavaEWAH:1.2.3",
+    "commons-codec:commons-codec:1.20.0",
+    "org.slf4j:slf4j-api:2.0.20"
+  ],
+  "nodes": [
+    {
+      "artifact": "antlr",
+      "classifier": "",
+      "coordinate": "antlr:antlr:2.7.7",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "antlr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:antlr_antlr",
+      "scope": "build-only",
+      "sha256": "88fbda4b912596b9f56e8e12e580cc954bacfb51776ecfddd3e18fc1cf56dc4c",
+      "version": "2.7.7"
+    },
+    {
+      "artifact": "aopalliance",
+      "classifier": "",
+      "coordinate": "aopalliance:aopalliance:1.0",
+      "dependencies": [],
+      "dependents": [
+        "com.google.inject:guice:6.0.0:classes"
+      ],
+      "extension": "jar",
+      "group": "aopalliance",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:aopalliance_aopalliance",
+      "scope": "shipped",
+      "sha256": "0addec670fedcd3f113c5c8091d783280d23f75e3acb841b61a9cdb079376a08",
+      "version": "1.0"
+    },
+    {
+      "artifact": "args4j",
+      "classifier": "",
+      "coordinate": "args4j:args4j:2.37",
+      "dependencies": [],
+      "dependents": [
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "args4j",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:args4j_args4j",
+      "scope": "shipped",
+      "sha256": "5a13b0f7ff519183e55b8f453b8faaa23b92ccf0443f1fac515fedf2246bdc18",
+      "version": "2.37"
+    },
+    {
+      "artifact": "reload4j",
+      "classifier": "",
+      "coordinate": "ch.qos.reload4j:reload4j:1.2.26",
+      "dependencies": [],
+      "dependents": [
+        "org.slf4j:slf4j-reload4j:2.0.20"
+      ],
+      "extension": "jar",
+      "group": "ch.qos.reload4j",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:ch_qos_reload4j_reload4j",
+      "scope": "shipped",
+      "sha256": "a7e86ae144541d04d24d1b7123d7425415477d50f387bb868e5c955aeaedd96f",
+      "version": "1.2.26"
+    },
+    {
+      "artifact": "fastdoubleparser",
+      "classifier": "",
+      "coordinate": "ch.randelshofer:fastdoubleparser:2.0.1",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "ch.randelshofer",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:ch_randelshofer_fastdoubleparser",
+      "scope": "build-only",
+      "sha256": "4242e2335299026524d331355a6cd75abdc38c8fed4402f25b5c7ce9d7668cc1",
+      "version": "2.0.1"
+    },
+    {
+      "artifact": "log",
+      "classifier": "",
+      "coordinate": "com.dylibso.chicory:log:1.7.5",
+      "dependencies": [],
+      "dependents": [
+        "com.dylibso.chicory:wasi:1.7.5",
+        "io.roastedroot:redline-bridge:0.0.5",
+        "org.ruby-lang:prism-parser-wasm:0.0.4"
+      ],
+      "extension": "jar",
+      "group": "com.dylibso.chicory",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_dylibso_chicory_log",
+      "scope": "build-only",
+      "sha256": "79e4e505060d48dee4f520daa9591dbb9b9dc2e3073e1a5fcb2018bfd2d5d1f2",
+      "version": "1.7.5"
+    },
+    {
+      "artifact": "runtime",
+      "classifier": "",
+      "coordinate": "com.dylibso.chicory:runtime:1.7.5",
+      "dependencies": [
+        "com.dylibso.chicory:wasm:1.7.5"
+      ],
+      "dependents": [
+        "com.dylibso.chicory:wasi:1.7.5",
+        "io.roastedroot:redline-api:0.0.5",
+        "io.roastedroot:redline-bridge:0.0.5",
+        "io.roastedroot:redline-runner-jffi:0.0.5",
+        "io.roastedroot:redline:0.0.5",
+        "org.ruby-lang:prism-parser-wasm:0.0.4"
+      ],
+      "extension": "jar",
+      "group": "com.dylibso.chicory",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_dylibso_chicory_runtime",
+      "scope": "build-only",
+      "sha256": "cdbb2bd4e353eacff78da5dd3454694316eaa6d2950aab3d1517dca41ae4a0b2",
+      "version": "1.7.5"
+    },
+    {
+      "artifact": "wasi",
+      "classifier": "",
+      "coordinate": "com.dylibso.chicory:wasi:1.7.5",
+      "dependencies": [
+        "com.dylibso.chicory:log:1.7.5",
+        "com.dylibso.chicory:runtime:1.7.5",
+        "com.dylibso.chicory:wasm:1.7.5"
+      ],
+      "dependents": [
+        "io.roastedroot:redline-bridge:0.0.5",
+        "org.ruby-lang:prism-parser-wasm:0.0.4"
+      ],
+      "extension": "jar",
+      "group": "com.dylibso.chicory",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_dylibso_chicory_wasi",
+      "scope": "build-only",
+      "sha256": "52f68c155b1dc4ff6df9a6b9eb84201029886561e87bc77a858bd14333c1cfbc",
+      "version": "1.7.5"
+    },
+    {
+      "artifact": "wasm",
+      "classifier": "",
+      "coordinate": "com.dylibso.chicory:wasm:1.7.5",
+      "dependencies": [],
+      "dependents": [
+        "com.dylibso.chicory:runtime:1.7.5",
+        "com.dylibso.chicory:wasi:1.7.5",
+        "io.roastedroot:redline-api:0.0.5",
+        "io.roastedroot:redline-bridge:0.0.5",
+        "io.roastedroot:redline-runner-jffi:0.0.5",
+        "org.ruby-lang:prism-parser-wasm:0.0.4"
+      ],
+      "extension": "jar",
+      "group": "com.dylibso.chicory",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_dylibso_chicory_wasm",
+      "scope": "build-only",
+      "sha256": "16558a66bac04f7e00ea06950f52d87ce2cfff535a54bac2115f2c13e0b3050b",
+      "version": "1.7.5"
+    },
+    {
+      "artifact": "caffeine",
+      "classifier": "",
+      "coordinate": "com.github.ben-manes.caffeine:caffeine:2.9.2",
+      "dependencies": [
+        "com.google.errorprone:error_prone_annotations:2.46.0",
+        "org.checkerframework:checker-qual:3.10.0"
+      ],
+      "dependents": [
+        "com.github.ben-manes.caffeine:guava:2.9.2"
+      ],
+      "extension": "jar",
+      "group": "com.github.ben-manes.caffeine",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_ben_manes_caffeine_caffeine",
+      "scope": "shipped",
+      "sha256": "ff0245864c6d38c2129981b5f0efc8146057fe4a55497c2345aeded46a2513b9",
+      "version": "2.9.2"
+    },
+    {
+      "artifact": "guava",
+      "classifier": "",
+      "coordinate": "com.github.ben-manes.caffeine:guava:2.9.2",
+      "dependencies": [
+        "com.github.ben-manes.caffeine:caffeine:2.9.2",
+        "com.google.guava:guava:33.5.0-jre"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.github.ben-manes.caffeine",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_ben_manes_caffeine_guava",
+      "scope": "shipped",
+      "sha256": "6e48965614557ba4d3c55a197e20c38f23a20032ef8aace37e95ed64d2ebc9a6",
+      "version": "2.9.2"
+    },
+    {
+      "artifact": "jffi",
+      "classifier": "",
+      "coordinate": "com.github.jnr:jffi:1.4.3",
+      "dependencies": [],
+      "dependents": [
+        "com.github.jnr:jnr-ffi:2.3.3",
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jffi",
+      "scope": "build-only",
+      "sha256": "402f3c4652ff33ef3c9deb81ee3e9487bd62a91605fe1f2bdf2e2d6f2f4bb4ff",
+      "version": "1.4.3"
+    },
+    {
+      "artifact": "jffi",
+      "classifier": "native",
+      "coordinate": "com.github.jnr:jffi:1.4.3:native",
+      "dependencies": [],
+      "dependents": [
+        "com.github.jnr:jnr-ffi:2.3.3",
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jffi_native",
+      "scope": "build-only",
+      "sha256": "278915be4feba64d6050aab4bbfb255d5daad494ac442e4826da55d2ac81cfe5",
+      "version": "1.4.3"
+    },
+    {
+      "artifact": "jnr-a64asm",
+      "classifier": "",
+      "coordinate": "com.github.jnr:jnr-a64asm:1.0.0",
+      "dependencies": [],
+      "dependents": [
+        "com.github.jnr:jnr-ffi:2.3.3"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jnr_a64asm",
+      "scope": "build-only",
+      "sha256": "53ae5ea7fa5c284e8279aa348e7b9de4548b0cae10bfd058fa217c791875e4cf",
+      "version": "1.0.0"
+    },
+    {
+      "artifact": "jnr-constants",
+      "classifier": "",
+      "coordinate": "com.github.jnr:jnr-constants:0.11.2",
+      "dependencies": [],
+      "dependents": [
+        "com.github.jnr:jnr-enxio:0.33.3",
+        "com.github.jnr:jnr-posix:3.2.4",
+        "com.github.jnr:jnr-unixsocket:0.39.5",
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jnr_constants",
+      "scope": "build-only",
+      "sha256": "1abad8ddc450d415ee6fc62bfd3c87b9db58e71b8b2e3b04c87570f78f66e526",
+      "version": "0.11.2"
+    },
+    {
+      "artifact": "jnr-enxio",
+      "classifier": "",
+      "coordinate": "com.github.jnr:jnr-enxio:0.33.3",
+      "dependencies": [
+        "com.github.jnr:jnr-constants:0.11.2"
+      ],
+      "dependents": [
+        "com.github.jnr:jnr-unixsocket:0.39.5",
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jnr_enxio",
+      "scope": "build-only",
+      "sha256": "a12d105550cf5615200e5db5b9efbd8e9a625a23e4c18eeb57669623bcd9dcbf",
+      "version": "0.33.3"
+    },
+    {
+      "artifact": "jnr-ffi",
+      "classifier": "",
+      "coordinate": "com.github.jnr:jnr-ffi:2.3.3",
+      "dependencies": [
+        "com.github.jnr:jffi:1.4.3",
+        "com.github.jnr:jffi:1.4.3:native",
+        "com.github.jnr:jnr-a64asm:1.0.0",
+        "com.github.jnr:jnr-x86asm:1.0.2",
+        "org.ow2.asm:asm-analysis:9.10.1",
+        "org.ow2.asm:asm-commons:9.10.1",
+        "org.ow2.asm:asm-tree:9.10.1",
+        "org.ow2.asm:asm-util:9.10.1",
+        "org.ow2.asm:asm:9.10.1"
+      ],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jnr_ffi",
+      "scope": "build-only",
+      "sha256": "c7671fa32080def6b4edbce102248f8b38a452f0ea094a233e6e8e4441075e67",
+      "version": "2.3.3"
+    },
+    {
+      "artifact": "jnr-netdb",
+      "classifier": "",
+      "coordinate": "com.github.jnr:jnr-netdb:1.2.0",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jnr_netdb",
+      "scope": "build-only",
+      "sha256": "24f54abd859979b6caabf4918b022c57fc0d3247def4bfe68e5a30172409fc3c",
+      "version": "1.2.0"
+    },
+    {
+      "artifact": "jnr-posix",
+      "classifier": "",
+      "coordinate": "com.github.jnr:jnr-posix:3.2.4",
+      "dependencies": [
+        "com.github.jnr:jnr-constants:0.11.2"
+      ],
+      "dependents": [
+        "com.github.jnr:jnr-unixsocket:0.39.5",
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jnr_posix",
+      "scope": "build-only",
+      "sha256": "db64bc6168e87215741807114be0a0ceb3037d85132f155d119a0419a102176b",
+      "version": "3.2.4"
+    },
+    {
+      "artifact": "jnr-unixsocket",
+      "classifier": "",
+      "coordinate": "com.github.jnr:jnr-unixsocket:0.39.5",
+      "dependencies": [
+        "com.github.jnr:jnr-constants:0.11.2",
+        "com.github.jnr:jnr-enxio:0.33.3",
+        "com.github.jnr:jnr-posix:3.2.4"
+      ],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jnr_unixsocket",
+      "scope": "build-only",
+      "sha256": "002b1aac41d38de1646e48ae8dd98494d53a0ed01bc832a71c9c8957759f7e22",
+      "version": "0.39.5"
+    },
+    {
+      "artifact": "jnr-x86asm",
+      "classifier": "",
+      "coordinate": "com.github.jnr:jnr-x86asm:1.0.2",
+      "dependencies": [],
+      "dependents": [
+        "com.github.jnr:jnr-ffi:2.3.3"
+      ],
+      "extension": "jar",
+      "group": "com.github.jnr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_jnr_jnr_x86asm",
+      "scope": "build-only",
+      "sha256": "39f3675b910e6e9b93825f8284bec9f4ad3044cd20a6f7c8ff9e2f8695ebf21e",
+      "version": "1.0.2"
+    },
+    {
+      "artifact": "guava-retrying",
+      "classifier": "",
+      "coordinate": "com.github.rholder:guava-retrying:2.0.0",
+      "dependencies": [
+        "com.google.code.findbugs:jsr305:3.0.1",
+        "com.google.guava:guava:33.5.0-jre"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.github.rholder",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_github_rholder_guava_retrying",
+      "scope": "shipped",
+      "sha256": "5f6049a70c6c2fb56a5f3a3e1350ce1e853b5c6ccaba01fbf9c6835d72ac9484",
+      "version": "2.0.0"
+    },
+    {
+      "artifact": "auto-factory",
+      "classifier": "",
+      "coordinate": "com.google.auto.factory:auto-factory:1.1.0",
+      "dependencies": [
+        "com.google.auto.service:auto-service-annotations:1.1.0",
+        "com.google.auto.value:auto-value-annotations:1.11.1",
+        "com.google.auto:auto-common:1.2.2",
+        "com.google.guava:guava:33.5.0-jre",
+        "com.squareup:javapoet:1.13.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.google.auto.factory",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_auto_factory_auto_factory",
+      "scope": "build-only",
+      "sha256": "9b4505cd7a60574d59386672c1d51d6154b803c892677eb909cf4155ebee771f",
+      "version": "1.1.0"
+    },
+    {
+      "artifact": "auto-service-annotations",
+      "classifier": "",
+      "coordinate": "com.google.auto.service:auto-service-annotations:1.1.0",
+      "dependencies": [],
+      "dependents": [
+        "com.google.auto.factory:auto-factory:1.1.0"
+      ],
+      "extension": "jar",
+      "group": "com.google.auto.service",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_auto_service_auto_service_annotations",
+      "scope": "build-only",
+      "sha256": "cb5667036f75e9682b493b8b47adbe391bcff72b9d3e16c52ae725f514665af2",
+      "version": "1.1.0"
+    },
+    {
+      "artifact": "auto-value-annotations",
+      "classifier": "",
+      "coordinate": "com.google.auto.value:auto-value-annotations:1.11.1",
+      "dependencies": [],
+      "dependents": [
+        "com.google.auto.factory:auto-factory:1.1.0",
+        "com.ryanharter.auto.value:auto-value-gson-extension:1.3.1",
+        "com.ryanharter.auto.value:auto-value-gson-factory:1.3.1"
+      ],
+      "extension": "jar",
+      "group": "com.google.auto.value",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_auto_value_auto_value_annotations",
+      "scope": "build-only",
+      "sha256": "6c61a11420a5cddf3313888e9d335d5eedfbeb9a8da26591470fbfe61f5bf859",
+      "version": "1.11.1"
+    },
+    {
+      "artifact": "auto-value",
+      "classifier": "",
+      "coordinate": "com.google.auto.value:auto-value:1.11.1",
+      "dependencies": [],
+      "dependents": [
+        "com.ryanharter.auto.value:auto-value-gson-extension:1.3.1"
+      ],
+      "extension": "jar",
+      "group": "com.google.auto.value",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_auto_value_auto_value",
+      "scope": "build-only",
+      "sha256": "0c556370ca3d072ba7dec6b37751ccad0e4804b6f3390cc9acb800d821dd9c0a",
+      "version": "1.11.1"
+    },
+    {
+      "artifact": "auto-common",
+      "classifier": "",
+      "coordinate": "com.google.auto:auto-common:1.2.2",
+      "dependencies": [
+        "com.google.guava:guava:33.5.0-jre"
+      ],
+      "dependents": [
+        "com.google.auto.factory:auto-factory:1.1.0"
+      ],
+      "extension": "jar",
+      "group": "com.google.auto",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_auto_auto_common",
+      "scope": "build-only",
+      "sha256": "f50b1ce8a41fad31a8a819c052f8ffa362ea0a3dbe9ef8f7c7dc9a36d4738a59",
+      "version": "1.2.2"
+    },
+    {
+      "artifact": "jsr305",
+      "classifier": "",
+      "coordinate": "com.google.code.findbugs:jsr305:3.0.1",
+      "dependencies": [],
+      "dependents": [
+        "com.github.rholder:guava-retrying:2.0.0",
+        "com.google.common.html.types:types:1.0.8",
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "com.google.code.findbugs",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_code_findbugs_jsr305",
+      "scope": "shipped",
+      "sha256": "c885ce34249682bc0236b4a7d56efcc12048e6135a5baf7a9cde8ad8cda13fcd",
+      "version": "3.0.1"
+    },
+    {
+      "artifact": "gson",
+      "classifier": "",
+      "coordinate": "com.google.code.gson:gson:2.14.0",
+      "dependencies": [
+        "com.google.errorprone:error_prone_annotations:2.46.0"
+      ],
+      "dependents": [
+        "com.google.template:soy:2024-02-26",
+        "com.ryanharter.auto.value:auto-value-gson-extension:1.3.1",
+        "com.ryanharter.auto.value:auto-value-gson-factory:1.3.1",
+        "com.ryanharter.auto.value:auto-value-gson-runtime:1.3.1"
+      ],
+      "extension": "jar",
+      "group": "com.google.code.gson",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_code_gson_gson",
+      "scope": "shipped",
+      "sha256": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f",
+      "version": "2.14.0"
+    },
+    {
+      "artifact": "types",
+      "classifier": "",
+      "coordinate": "com.google.common.html.types:types:1.0.8",
+      "dependencies": [
+        "com.google.code.findbugs:jsr305:3.0.1",
+        "com.google.errorprone:error_prone_annotations:2.46.0",
+        "com.google.guava:guava:33.5.0-jre",
+        "com.google.jsinterop:jsinterop-annotations:1.0.1",
+        "com.google.protobuf:protobuf-java:4.36.2"
+      ],
+      "dependents": [
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "com.google.common.html.types",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_common_html_types_types",
+      "scope": "shipped",
+      "sha256": "7d81d47117284457c8760f9372a47d6cdf45398d9e9a3dfbfd108fc57937aebe",
+      "version": "1.0.8"
+    },
+    {
+      "artifact": "error_prone_annotations",
+      "classifier": "",
+      "coordinate": "com.google.errorprone:error_prone_annotations:2.46.0",
+      "dependencies": [],
+      "dependents": [
+        "com.github.ben-manes.caffeine:caffeine:2.9.2",
+        "com.google.code.gson:gson:2.14.0",
+        "com.google.common.html.types:types:1.0.8",
+        "com.google.guava:guava:33.5.0-jre",
+        "com.google.inject.extensions:guice-assistedinject:6.0.0",
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "com.google.errorprone",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_errorprone_error_prone_annotations",
+      "scope": "build-only",
+      "sha256": "b67be81ff4b956401146e14eaf1526bc435a9480f2546e91eb45b796631a8a99",
+      "version": "2.46.0"
+    },
+    {
+      "artifact": "flogger-log4j-backend",
+      "classifier": "",
+      "coordinate": "com.google.flogger:flogger-log4j-backend:0.8",
+      "dependencies": [
+        "com.google.flogger:flogger-system-backend:0.8",
+        "com.google.flogger:flogger:0.8"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.google.flogger",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_flogger_flogger_log4j_backend",
+      "scope": "shipped",
+      "sha256": "922835d7c0dabb6fbd54acdc0c04af2fbea1eacd870e96b799538aae9e3324a6",
+      "version": "0.8"
+    },
+    {
+      "artifact": "flogger-system-backend",
+      "classifier": "",
+      "coordinate": "com.google.flogger:flogger-system-backend:0.8",
+      "dependencies": [
+        "com.google.flogger:flogger:0.8",
+        "org.checkerframework:checker-compat-qual:2.5.3"
+      ],
+      "dependents": [
+        "com.google.flogger:flogger-log4j-backend:0.8",
+        "com.google.flogger:google-extensions:0.8",
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "com.google.flogger",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_flogger_flogger_system_backend",
+      "scope": "shipped",
+      "sha256": "eb4428e483c5332381778d78c6a19da63b4fef3fa7e40f62dadabea0d7600cb4",
+      "version": "0.8"
+    },
+    {
+      "artifact": "flogger",
+      "classifier": "",
+      "coordinate": "com.google.flogger:flogger:0.8",
+      "dependencies": [
+        "org.checkerframework:checker-compat-qual:2.5.3"
+      ],
+      "dependents": [
+        "com.google.flogger:flogger-log4j-backend:0.8",
+        "com.google.flogger:flogger-system-backend:0.8",
+        "com.google.flogger:google-extensions:0.8",
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "com.google.flogger",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_flogger_flogger",
+      "scope": "shipped",
+      "sha256": "bebe7cd82be6c8d5208d6e960cd4344ea10672132ef06f5d4c71a48ab442b963",
+      "version": "0.8"
+    },
+    {
+      "artifact": "google-extensions",
+      "classifier": "",
+      "coordinate": "com.google.flogger:google-extensions:0.8",
+      "dependencies": [
+        "com.google.flogger:flogger-system-backend:0.8",
+        "com.google.flogger:flogger:0.8"
+      ],
+      "dependents": [
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "com.google.flogger",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_flogger_google_extensions",
+      "scope": "shipped",
+      "sha256": "0dcaf56444dd96f97713e43619cd3342b4ff8532bda21ffdf7a9eb7eb37e6c5a",
+      "version": "0.8"
+    },
+    {
+      "artifact": "failureaccess",
+      "classifier": "",
+      "coordinate": "com.google.guava:failureaccess:1.0.3",
+      "dependencies": [],
+      "dependents": [
+        "com.google.guava:guava:33.5.0-jre"
+      ],
+      "extension": "jar",
+      "group": "com.google.guava",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_guava_failureaccess",
+      "scope": "shipped",
+      "sha256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb",
+      "version": "1.0.3"
+    },
+    {
+      "artifact": "guava",
+      "classifier": "",
+      "coordinate": "com.google.guava:guava:33.5.0-jre",
+      "dependencies": [
+        "com.google.errorprone:error_prone_annotations:2.46.0",
+        "com.google.guava:failureaccess:1.0.3",
+        "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+        "com.google.j2objc:j2objc-annotations:1.1",
+        "org.jspecify:jspecify:1.0.0"
+      ],
+      "dependents": [
+        "com.github.ben-manes.caffeine:guava:2.9.2",
+        "com.github.rholder:guava-retrying:2.0.0",
+        "com.google.auto.factory:auto-factory:1.1.0",
+        "com.google.auto:auto-common:1.2.2",
+        "com.google.common.html.types:types:1.0.8",
+        "com.google.inject:guice:6.0.0:classes",
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "com.google.guava",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_guava_guava",
+      "scope": "shipped",
+      "sha256": "1e301f0c52ac248b0b14fdc3d12283c77252d4d6f48521d572e7d8c4c2cc4ac7",
+      "version": "33.5.0-jre"
+    },
+    {
+      "artifact": "listenablefuture",
+      "classifier": "",
+      "coordinate": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+      "dependencies": [],
+      "dependents": [
+        "com.google.guava:guava:33.5.0-jre"
+      ],
+      "extension": "jar",
+      "group": "com.google.guava",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_guava_listenablefuture",
+      "scope": "build-only",
+      "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava"
+    },
+    {
+      "artifact": "guice-assistedinject",
+      "classifier": "",
+      "coordinate": "com.google.inject.extensions:guice-assistedinject:6.0.0",
+      "dependencies": [
+        "com.google.errorprone:error_prone_annotations:2.46.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.google.inject.extensions",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_inject_extensions_guice_assistedinject",
+      "scope": "shipped",
+      "sha256": "f4d264534f213af7beb493273f72f02ef9eb4b229d71a0a80f003b7349dee6f9",
+      "version": "6.0.0"
+    },
+    {
+      "artifact": "guice-servlet",
+      "classifier": "",
+      "coordinate": "com.google.inject.extensions:guice-servlet:6.0.0",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.google.inject.extensions",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_inject_extensions_guice_servlet",
+      "scope": "shipped",
+      "sha256": "0450043d0770b816957856ff9d08209c31f801a31e820e53e45ac29468514002",
+      "version": "6.0.0"
+    },
+    {
+      "artifact": "guice",
+      "classifier": "classes",
+      "coordinate": "com.google.inject:guice:6.0.0:classes",
+      "dependencies": [
+        "aopalliance:aopalliance:1.0",
+        "com.google.guava:guava:33.5.0-jre",
+        "jakarta.inject:jakarta.inject-api:2.0.1",
+        "javax.inject:javax.inject:1"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.google.inject",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_inject_guice_classes",
+      "scope": "shipped",
+      "sha256": "ff084ab91a2f00745d2535883e4c2e15f40970f93887c2df50504897119cfc3d",
+      "version": "6.0.0"
+    },
+    {
+      "artifact": "j2objc-annotations",
+      "classifier": "",
+      "coordinate": "com.google.j2objc:j2objc-annotations:1.1",
+      "dependencies": [],
+      "dependents": [
+        "com.google.guava:guava:33.5.0-jre"
+      ],
+      "extension": "jar",
+      "group": "com.google.j2objc",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_j2objc_j2objc_annotations",
+      "scope": "shipped",
+      "sha256": "2994a7eb78f2710bd3d3bfb639b2c94e219cedac0d4d084d516e78c16dddecf6",
+      "version": "1.1"
+    },
+    {
+      "artifact": "jsinterop-annotations",
+      "classifier": "",
+      "coordinate": "com.google.jsinterop:jsinterop-annotations:1.0.1",
+      "dependencies": [],
+      "dependents": [
+        "com.google.common.html.types:types:1.0.8"
+      ],
+      "extension": "jar",
+      "group": "com.google.jsinterop",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_jsinterop_jsinterop_annotations",
+      "scope": "build-only",
+      "sha256": "b2cc45519d62a1144f8cd932fa0c2c30a944c3ae9f060934587a337d81b391c8",
+      "version": "1.0.1"
+    },
+    {
+      "artifact": "protobuf-java",
+      "classifier": "",
+      "coordinate": "com.google.protobuf:protobuf-java:4.36.2",
+      "dependencies": [],
+      "dependents": [
+        "com.google.common.html.types:types:1.0.8",
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "com.google.protobuf",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_protobuf_protobuf_java",
+      "scope": "shipped",
+      "sha256": "0773e72eaf375e1285df330575bfec5bda5da674d544d0e142a17f89c8f754da",
+      "version": "4.36.2"
+    },
+    {
+      "artifact": "soy",
+      "classifier": "",
+      "coordinate": "com.google.template:soy:2024-02-26",
+      "dependencies": [
+        "args4j:args4j:2.37",
+        "com.google.code.findbugs:jsr305:3.0.1",
+        "com.google.code.gson:gson:2.14.0",
+        "com.google.common.html.types:types:1.0.8",
+        "com.google.errorprone:error_prone_annotations:2.46.0",
+        "com.google.flogger:flogger-system-backend:0.8",
+        "com.google.flogger:flogger:0.8",
+        "com.google.flogger:google-extensions:0.8",
+        "com.google.guava:guava:33.5.0-jre",
+        "com.google.protobuf:protobuf-java:4.36.2",
+        "com.ibm.icu:icu4j:78.2",
+        "org.ow2.asm:asm-analysis:9.10.1",
+        "org.ow2.asm:asm-commons:9.10.1",
+        "org.ow2.asm:asm-util:9.10.1",
+        "org.ow2.asm:asm:9.10.1"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.google.template",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_google_template_soy",
+      "scope": "shipped",
+      "sha256": "becacbd2df937cd4416e7aa683144946048cfaa479bff54d33b0c8ca60a8fda8",
+      "version": "2024-02-26"
+    },
+    {
+      "artifact": "JavaEWAH",
+      "classifier": "",
+      "coordinate": "com.googlecode.javaewah:JavaEWAH:1.2.3",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.googlecode.javaewah",
+      "jgit_core": true,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_googlecode_javaewah_JavaEWAH",
+      "scope": "shipped",
+      "sha256": "d65226949713c4c61a784f41c51167e7b0316f93764398ebba9e4336b3d954c2",
+      "version": "1.2.3"
+    },
+    {
+      "artifact": "prolog-cafeteria",
+      "classifier": "",
+      "coordinate": "com.googlecode.prolog-cafe:prolog-cafeteria:1.4.4",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.googlecode.prolog-cafe",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_googlecode_prolog_cafe_prolog_cafeteria",
+      "scope": "shipped",
+      "sha256": "5eada879343bd6338ae35657766f54017329e1960990c1cd0beea8596117cf71",
+      "version": "1.4.4"
+    },
+    {
+      "artifact": "prolog-compiler",
+      "classifier": "",
+      "coordinate": "com.googlecode.prolog-cafe:prolog-compiler:1.4.4",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.googlecode.prolog-cafe",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_googlecode_prolog_cafe_prolog_compiler",
+      "scope": "shipped",
+      "sha256": "530129db72cccfda5fc98560b869851aab0532ff6fb0e9c923df8c795306d382",
+      "version": "1.4.4"
+    },
+    {
+      "artifact": "prolog-io",
+      "classifier": "",
+      "coordinate": "com.googlecode.prolog-cafe:prolog-io:1.4.4",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.googlecode.prolog-cafe",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_googlecode_prolog_cafe_prolog_io",
+      "scope": "shipped",
+      "sha256": "c4036f0c54245a73bfc730eff90943084a4590e026d10c1890973d113edee3fe",
+      "version": "1.4.4"
+    },
+    {
+      "artifact": "prolog-runtime",
+      "classifier": "",
+      "coordinate": "com.googlecode.prolog-cafe:prolog-runtime:1.4.4",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.googlecode.prolog-cafe",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_googlecode_prolog_cafe_prolog_runtime",
+      "scope": "shipped",
+      "sha256": "532631e8c3ec8e81c671f28e67003f2cff7082c54d435f538c7a02103431eeff",
+      "version": "1.4.4"
+    },
+    {
+      "artifact": "h2",
+      "classifier": "",
+      "coordinate": "com.h2database:h2:2.5.252",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.h2database",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_h2database_h2",
+      "scope": "shipped",
+      "sha256": "90b11dc413da82070ef15fc943282c1408e6ffd34fa68998335fea8603b5ff20",
+      "version": "2.5.252"
+    },
+    {
+      "artifact": "backport9",
+      "classifier": "",
+      "coordinate": "com.headius:backport9:1.13",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.headius",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_headius_backport9",
+      "scope": "build-only",
+      "sha256": "89dccb0f38901d9d15280c55d3a435bb7867d93756b17a2bf99f505daf9f9a1f",
+      "version": "1.13"
+    },
+    {
+      "artifact": "invokebinder",
+      "classifier": "",
+      "coordinate": "com.headius:invokebinder:1.16",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.headius",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_headius_invokebinder",
+      "scope": "build-only",
+      "sha256": "e57f1f072c30dac4b0fe49b43987eb0b5fb1705b6f045bee10415d457df2c40b",
+      "version": "1.16"
+    },
+    {
+      "artifact": "options",
+      "classifier": "",
+      "coordinate": "com.headius:options:1.6",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "com.headius",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_headius_options",
+      "scope": "build-only",
+      "sha256": "c4c52c7931c945792d48c6010596195359a35a82d6ac36c645f14705b9a277db",
+      "version": "1.6"
+    },
+    {
+      "artifact": "icu4j",
+      "classifier": "",
+      "coordinate": "com.ibm.icu:icu4j:78.2",
+      "dependencies": [],
+      "dependents": [
+        "com.google.template:soy:2024-02-26"
+      ],
+      "extension": "jar",
+      "group": "com.ibm.icu",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_ibm_icu_icu4j",
+      "scope": "shipped",
+      "sha256": "70627c3ff4b9077f6c3dc2156fb480821f9c1a041b645373f2a0391aae3552a1",
+      "version": "78.2"
+    },
+    {
+      "artifact": "auto-value-gson-extension",
+      "classifier": "",
+      "coordinate": "com.ryanharter.auto.value:auto-value-gson-extension:1.3.1",
+      "dependencies": [
+        "com.google.auto.value:auto-value-annotations:1.11.1",
+        "com.google.auto.value:auto-value:1.11.1",
+        "com.google.code.gson:gson:2.14.0",
+        "com.ryanharter.auto.value:auto-value-gson-runtime:1.3.1",
+        "com.squareup:javapoet:1.13.0"
+      ],
+      "dependents": [
+        "com.ryanharter.auto.value:auto-value-gson-factory:1.3.1"
+      ],
+      "extension": "jar",
+      "group": "com.ryanharter.auto.value",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_ryanharter_auto_value_auto_value_gson_extension",
+      "scope": "build-only",
+      "sha256": "261be84be30a56994e132d718a85efcd579197a2edb9426b84c5722c56955eca",
+      "version": "1.3.1"
+    },
+    {
+      "artifact": "auto-value-gson-factory",
+      "classifier": "",
+      "coordinate": "com.ryanharter.auto.value:auto-value-gson-factory:1.3.1",
+      "dependencies": [
+        "com.google.auto.value:auto-value-annotations:1.11.1",
+        "com.google.code.gson:gson:2.14.0",
+        "com.ryanharter.auto.value:auto-value-gson-extension:1.3.1",
+        "com.squareup:javapoet:1.13.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.ryanharter.auto.value",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_ryanharter_auto_value_auto_value_gson_factory",
+      "scope": "build-only",
+      "sha256": "5a76c3d401c984999d59868f08df05a15613d1428f7764fed80b722e2a277f6c",
+      "version": "1.3.1"
+    },
+    {
+      "artifact": "auto-value-gson-runtime",
+      "classifier": "",
+      "coordinate": "com.ryanharter.auto.value:auto-value-gson-runtime:1.3.1",
+      "dependencies": [
+        "com.google.code.gson:gson:2.14.0",
+        "io.sweers.autotransient:autotransient:1.0.0"
+      ],
+      "dependents": [
+        "com.ryanharter.auto.value:auto-value-gson-extension:1.3.1"
+      ],
+      "extension": "jar",
+      "group": "com.ryanharter.auto.value",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_ryanharter_auto_value_auto_value_gson_runtime",
+      "scope": "build-only",
+      "sha256": "84ee23b7989d4bf19930b5bd3d03c0f2efb9e73bcee3a0208a9d1b2e1979c049",
+      "version": "1.3.1"
+    },
+    {
+      "artifact": "javapoet",
+      "classifier": "",
+      "coordinate": "com.squareup:javapoet:1.13.0",
+      "dependencies": [],
+      "dependents": [
+        "com.google.auto.factory:auto-factory:1.1.0",
+        "com.ryanharter.auto.value:auto-value-gson-extension:1.3.1",
+        "com.ryanharter.auto.value:auto-value-gson-factory:1.3.1"
+      ],
+      "extension": "jar",
+      "group": "com.squareup",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_squareup_javapoet",
+      "scope": "build-only",
+      "sha256": "4c7517e848a71b36d069d12bb3bf46a70fd4cda3105d822b0ed2e19c00b69291",
+      "version": "1.13.0"
+    },
+    {
+      "artifact": "flexmark-all",
+      "classifier": "lib",
+      "coordinate": "com.vladsch.flexmark:flexmark-all:0.64.0:lib",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "com.vladsch.flexmark",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:com_vladsch_flexmark_flexmark_all_lib",
+      "scope": "shipped",
+      "sha256": "5e5ae8457f1589e16ea90b1106b2ee165193ae9b3bbc158f126bd5fdd198c5f0",
+      "version": "0.64.0"
+    },
+    {
+      "artifact": "commons-codec",
+      "classifier": "",
+      "coordinate": "commons-codec:commons-codec:1.20.0",
+      "dependencies": [],
+      "dependents": [
+        "org.apache.commons:commons-compress:1.28.0",
+        "org.apache.httpcomponents:httpclient:4.5.14"
+      ],
+      "extension": "jar",
+      "group": "commons-codec",
+      "jgit_core": true,
+      "label": "@@rules_jvm_external++maven+external_deps//:commons_codec_commons_codec",
+      "scope": "shipped",
+      "sha256": "6af66595f9f6a7bb58ce66518d6888d40b547c366d2262f06676eee19528ff66",
+      "version": "1.20.0"
+    },
+    {
+      "artifact": "commons-dbcp",
+      "classifier": "",
+      "coordinate": "commons-dbcp:commons-dbcp:1.4",
+      "dependencies": [
+        "commons-pool:commons-pool:1.5.5"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "commons-dbcp",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:commons_dbcp_commons_dbcp",
+      "scope": "shipped",
+      "sha256": "a6e2d83551d0e5b59aa942359f3010d35e79365e6552ad3dbaa6776e4851e4f6",
+      "version": "1.4"
+    },
+    {
+      "artifact": "commons-io",
+      "classifier": "",
+      "coordinate": "commons-io:commons-io:2.22.0",
+      "dependencies": [],
+      "dependents": [
+        "commons-net:commons-net:3.13.0",
+        "org.apache.commons:commons-compress:1.28.0",
+        "org.apache.james:apache-mime4j-core:0.8.10",
+        "org.apache.james:apache-mime4j-dom:0.8.10"
+      ],
+      "extension": "jar",
+      "group": "commons-io",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:commons_io_commons_io",
+      "scope": "shipped",
+      "sha256": "2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758",
+      "version": "2.22.0"
+    },
+    {
+      "artifact": "commons-net",
+      "classifier": "",
+      "coordinate": "commons-net:commons-net:3.13.0",
+      "dependencies": [
+        "commons-io:commons-io:2.22.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "commons-net",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:commons_net_commons_net",
+      "scope": "shipped",
+      "sha256": "9e88444afadc9467f0bf3d328f93b9538da35a9be05cdee430766e64fddbd6c5",
+      "version": "3.13.0"
+    },
+    {
+      "artifact": "commons-pool",
+      "classifier": "",
+      "coordinate": "commons-pool:commons-pool:1.5.5",
+      "dependencies": [],
+      "dependents": [
+        "commons-dbcp:commons-dbcp:1.4"
+      ],
+      "extension": "jar",
+      "group": "commons-pool",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:commons_pool_commons_pool",
+      "scope": "shipped",
+      "sha256": "31033df4b06efc7e449a657cc335a202e4ec845657c6e77a7684735c5941a3e7",
+      "version": "1.5.5"
+    },
+    {
+      "artifact": "commons-validator",
+      "classifier": "",
+      "coordinate": "commons-validator:commons-validator:1.11.0",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "commons-validator",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:commons_validator_commons_validator",
+      "scope": "shipped",
+      "sha256": "b7e1dcdc60d581de82934f4600e25af9ad9366730af1704ddcbf459e4dcc85e5",
+      "version": "1.11.0"
+    },
+    {
+      "artifact": "automaton",
+      "classifier": "",
+      "coordinate": "dk.brics:automaton:1.12-1",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "dk.brics",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:dk_brics_automaton",
+      "scope": "shipped",
+      "sha256": "d75c864362cb9fdb741809c2317a4dcfa7433c9043d773269b4a7b1b1c2234f9",
+      "version": "1.12-1"
+    },
+    {
+      "artifact": "mime-util",
+      "classifier": "",
+      "coordinate": "eu.medsea.mimeutil:mime-util:2.1.3",
+      "dependencies": [
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "eu.medsea.mimeutil",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:eu_medsea_mimeutil_mime_util",
+      "scope": "shipped",
+      "sha256": "7512022ecd4228458a0ab456f9fcddac21f0759f1b07100c3528174eb63bdcaf",
+      "version": "2.1.3"
+    },
+    {
+      "artifact": "metrics-core",
+      "classifier": "",
+      "coordinate": "io.dropwizard.metrics:metrics-core:4.2.37",
+      "dependencies": [
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "io.dropwizard.metrics",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:io_dropwizard_metrics_metrics_core",
+      "scope": "shipped",
+      "sha256": "3c70d19049d10f474ab803706b9c0677bcf5fd9e1afeb4f6c496f62e38b27678",
+      "version": "4.2.37"
+    },
+    {
+      "artifact": "redline-api",
+      "classifier": "",
+      "coordinate": "io.roastedroot:redline-api:0.0.5",
+      "dependencies": [
+        "com.dylibso.chicory:runtime:1.7.5",
+        "com.dylibso.chicory:wasm:1.7.5"
+      ],
+      "dependents": [
+        "io.roastedroot:redline-runner-jffi:0.0.5",
+        "io.roastedroot:redline:0.0.5"
+      ],
+      "extension": "jar",
+      "group": "io.roastedroot",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:io_roastedroot_redline_api",
+      "scope": "build-only",
+      "sha256": "49352a589ed932fa88f8bb2c25ca5521e636cb63bd22afba2bcff1aec8d36ea6",
+      "version": "0.0.5"
+    },
+    {
+      "artifact": "redline-bridge",
+      "classifier": "",
+      "coordinate": "io.roastedroot:redline-bridge:0.0.5",
+      "dependencies": [
+        "com.dylibso.chicory:log:1.7.5",
+        "com.dylibso.chicory:runtime:1.7.5",
+        "com.dylibso.chicory:wasi:1.7.5",
+        "com.dylibso.chicory:wasm:1.7.5"
+      ],
+      "dependents": [
+        "io.roastedroot:redline-runner-jffi:0.0.5"
+      ],
+      "extension": "jar",
+      "group": "io.roastedroot",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:io_roastedroot_redline_bridge",
+      "scope": "build-only",
+      "sha256": "2f722732b71f66bac53747d0fbe0f4f333115e933ebffad0e8bd7c5d5beb8768",
+      "version": "0.0.5"
+    },
+    {
+      "artifact": "redline-runner-jffi",
+      "classifier": "",
+      "coordinate": "io.roastedroot:redline-runner-jffi:0.0.5",
+      "dependencies": [
+        "com.dylibso.chicory:runtime:1.7.5",
+        "com.dylibso.chicory:wasm:1.7.5",
+        "io.roastedroot:redline-api:0.0.5",
+        "io.roastedroot:redline-bridge:0.0.5"
+      ],
+      "dependents": [
+        "io.roastedroot:redline:0.0.5"
+      ],
+      "extension": "jar",
+      "group": "io.roastedroot",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:io_roastedroot_redline_runner_jffi",
+      "scope": "build-only",
+      "sha256": "13299a7e88a68429500b8a4cb7b7b18d7f0268f7a6328505465a886d8336ee31",
+      "version": "0.0.5"
+    },
+    {
+      "artifact": "redline",
+      "classifier": "",
+      "coordinate": "io.roastedroot:redline:0.0.5",
+      "dependencies": [
+        "com.dylibso.chicory:runtime:1.7.5",
+        "io.roastedroot:redline-api:0.0.5",
+        "io.roastedroot:redline-runner-jffi:0.0.5"
+      ],
+      "dependents": [
+        "org.ruby-lang:prism-parser-wasm:0.0.4"
+      ],
+      "extension": "jar",
+      "group": "io.roastedroot",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:io_roastedroot_redline",
+      "scope": "build-only",
+      "sha256": "6f48b5f5db15169619b0d350f79cf46954c8498ef620b76dccea2edb5f44c1f9",
+      "version": "0.0.5"
+    },
+    {
+      "artifact": "autotransient",
+      "classifier": "",
+      "coordinate": "io.sweers.autotransient:autotransient:1.0.0",
+      "dependencies": [],
+      "dependents": [
+        "com.ryanharter.auto.value:auto-value-gson-runtime:1.3.1"
+      ],
+      "extension": "jar",
+      "group": "io.sweers.autotransient",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:io_sweers_autotransient_autotransient",
+      "scope": "build-only",
+      "sha256": "914ce84508410ee1419514925f93b1855a9f7a7b5b5d02fc07f411d2a45f1bba",
+      "version": "1.0.0"
+    },
+    {
+      "artifact": "jakarta.inject-api",
+      "classifier": "",
+      "coordinate": "jakarta.inject:jakarta.inject-api:2.0.1",
+      "dependencies": [],
+      "dependents": [
+        "com.google.inject:guice:6.0.0:classes"
+      ],
+      "extension": "jar",
+      "group": "jakarta.inject",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:jakarta_inject_jakarta_inject_api",
+      "scope": "shipped",
+      "sha256": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c",
+      "version": "2.0.1"
+    },
+    {
+      "artifact": "javax.inject",
+      "classifier": "",
+      "coordinate": "javax.inject:javax.inject:1",
+      "dependencies": [],
+      "dependents": [
+        "com.google.inject:guice:6.0.0:classes"
+      ],
+      "extension": "jar",
+      "group": "javax.inject",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:javax_inject_javax_inject",
+      "scope": "shipped",
+      "sha256": "91c77044a50c481636c32d916fd89c9118a72195390452c81065080f957de7ff",
+      "version": "1"
+    },
+    {
+      "artifact": "javax.servlet-api",
+      "classifier": "",
+      "coordinate": "javax.servlet:javax.servlet-api:4.0.1",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "javax.servlet",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:javax_servlet_javax_servlet_api",
+      "scope": "shipped",
+      "sha256": "83a03dd877d3674576f0da7b90755c8524af099ccf0607fc61aa971535ad7c60",
+      "version": "4.0.1"
+    },
+    {
+      "artifact": "joda-time",
+      "classifier": "",
+      "coordinate": "joda-time:joda-time:2.14.0",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "joda-time",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:joda_time_joda_time",
+      "scope": "build-only",
+      "sha256": "1e2da6f9eb65f20a25d9a3186831ed2b3fb14f7a48e1ef8206135ee58cb143d3",
+      "version": "2.14.0"
+    },
+    {
+      "artifact": "jitescript",
+      "classifier": "",
+      "coordinate": "me.qmx.jitescript:jitescript:0.4.1",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "me.qmx.jitescript",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:me_qmx_jitescript_jitescript",
+      "scope": "build-only",
+      "sha256": "035d4afc5a27202c3e3f38c32506e3657697a4d6d97463eb25affe1cbf45efd5",
+      "version": "0.4.1"
+    },
+    {
+      "artifact": "nekohtml",
+      "classifier": "",
+      "coordinate": "net.sourceforge.nekohtml:nekohtml:1.9.10",
+      "dependencies": [
+        "xerces:xercesImpl:2.12.2"
+      ],
+      "dependents": [
+        "org.openid4java:openid4java:1.0.0"
+      ],
+      "extension": "jar",
+      "group": "net.sourceforge.nekohtml",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:net_sourceforge_nekohtml_nekohtml",
+      "scope": "shipped",
+      "sha256": "f44f6f6b355dfb083cdbd5b33c9d7920fef0c77281095df30a2b18ba5eb60d69",
+      "version": "1.9.10"
+    },
+    {
+      "artifact": "ST4",
+      "classifier": "",
+      "coordinate": "org.antlr:ST4:4.0.8",
+      "dependencies": [
+        "org.antlr:antlr-runtime:3.5.2"
+      ],
+      "dependents": [
+        "org.antlr:antlr:3.5.2"
+      ],
+      "extension": "jar",
+      "group": "org.antlr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_antlr_ST4",
+      "scope": "build-only",
+      "sha256": "58caabc40c9f74b0b5993fd868e0f64a50c0759094e6a251aaafad98edfc7a3b",
+      "version": "4.0.8"
+    },
+    {
+      "artifact": "antlr-runtime",
+      "classifier": "",
+      "coordinate": "org.antlr:antlr-runtime:3.5.2",
+      "dependencies": [],
+      "dependents": [
+        "org.antlr:ST4:4.0.8",
+        "org.antlr:antlr:3.5.2",
+        "org.antlr:stringtemplate:4.0.2"
+      ],
+      "extension": "jar",
+      "group": "org.antlr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_antlr_antlr_runtime",
+      "scope": "shipped",
+      "sha256": "ce3fc8ecb10f39e9a3cddcbb2ce350d272d9cd3d0b1e18e6fe73c3b9389c8734",
+      "version": "3.5.2"
+    },
+    {
+      "artifact": "antlr",
+      "classifier": "",
+      "coordinate": "org.antlr:antlr:3.5.2",
+      "dependencies": [
+        "org.antlr:ST4:4.0.8",
+        "org.antlr:antlr-runtime:3.5.2"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.antlr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_antlr_antlr",
+      "scope": "build-only",
+      "sha256": "5ac36c2acfb0a0f3d37dafe20b5b570f2643e2d000c648d44503c2738be643df",
+      "version": "3.5.2"
+    },
+    {
+      "artifact": "stringtemplate",
+      "classifier": "",
+      "coordinate": "org.antlr:stringtemplate:4.0.2",
+      "dependencies": [
+        "org.antlr:antlr-runtime:3.5.2"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.antlr",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_antlr_stringtemplate",
+      "scope": "build-only",
+      "sha256": "8056d5586e1b18d3def6347b5d020a85722d850bb9f4d7a9aafe4f842c651ef9",
+      "version": "4.0.2"
+    },
+    {
+      "artifact": "commons-compress",
+      "classifier": "",
+      "coordinate": "org.apache.commons:commons-compress:1.28.0",
+      "dependencies": [
+        "commons-codec:commons-codec:1.20.0",
+        "commons-io:commons-io:2.22.0",
+        "org.apache.commons:commons-lang3:3.20.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.commons",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_commons_commons_compress",
+      "scope": "shipped",
+      "sha256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca",
+      "version": "1.28.0"
+    },
+    {
+      "artifact": "commons-lang3",
+      "classifier": "",
+      "coordinate": "org.apache.commons:commons-lang3:3.20.0",
+      "dependencies": [],
+      "dependents": [
+        "org.apache.commons:commons-compress:1.28.0",
+        "org.apache.commons:commons-text:1.15.0"
+      ],
+      "extension": "jar",
+      "group": "org.apache.commons",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_commons_commons_lang3",
+      "scope": "shipped",
+      "sha256": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4",
+      "version": "3.20.0"
+    },
+    {
+      "artifact": "commons-text",
+      "classifier": "",
+      "coordinate": "org.apache.commons:commons-text:1.15.0",
+      "dependencies": [
+        "org.apache.commons:commons-lang3:3.20.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.commons",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_commons_commons_text",
+      "scope": "shipped",
+      "sha256": "58d2da30f058512a1e7f914e39241deca4dff5c27a085b4ed2faa9e7208067f6",
+      "version": "1.15.0"
+    },
+    {
+      "artifact": "httpclient",
+      "classifier": "",
+      "coordinate": "org.apache.httpcomponents:httpclient:4.5.14",
+      "dependencies": [
+        "commons-codec:commons-codec:1.20.0",
+        "org.apache.httpcomponents:httpcore:4.4.16"
+      ],
+      "dependents": [
+        "org.openid4java:openid4java:1.0.0"
+      ],
+      "extension": "jar",
+      "group": "org.apache.httpcomponents",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_httpcomponents_httpclient",
+      "scope": "shipped",
+      "sha256": "c8bc7e1c51a6d4ce72f40d2ebbabf1c4b68bfe76e732104b04381b493478e9d6",
+      "version": "4.5.14"
+    },
+    {
+      "artifact": "httpcore",
+      "classifier": "",
+      "coordinate": "org.apache.httpcomponents:httpcore:4.4.16",
+      "dependencies": [],
+      "dependents": [
+        "org.apache.httpcomponents:httpclient:4.5.14"
+      ],
+      "extension": "jar",
+      "group": "org.apache.httpcomponents",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_httpcomponents_httpcore",
+      "scope": "shipped",
+      "sha256": "6c9b3dd142a09dc468e23ad39aad6f75a0f2b85125104469f026e52a474e464f",
+      "version": "4.4.16"
+    },
+    {
+      "artifact": "apache-mime4j-core",
+      "classifier": "",
+      "coordinate": "org.apache.james:apache-mime4j-core:0.8.10",
+      "dependencies": [
+        "commons-io:commons-io:2.22.0"
+      ],
+      "dependents": [
+        "org.apache.james:apache-mime4j-dom:0.8.10"
+      ],
+      "extension": "jar",
+      "group": "org.apache.james",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_james_apache_mime4j_core",
+      "scope": "shipped",
+      "sha256": "7941ef3a99a999f4960734e272434fa47d67df980babf5ce8fe426bfcaa26c94",
+      "version": "0.8.10"
+    },
+    {
+      "artifact": "apache-mime4j-dom",
+      "classifier": "",
+      "coordinate": "org.apache.james:apache-mime4j-dom:0.8.10",
+      "dependencies": [
+        "commons-io:commons-io:2.22.0",
+        "org.apache.james:apache-mime4j-core:0.8.10"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.james",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_james_apache_mime4j_dom",
+      "scope": "shipped",
+      "sha256": "1dc362d8e6511d53237c0cfd39c8fce5eb947538338421b85541d3beffb40efb",
+      "version": "0.8.10"
+    },
+    {
+      "artifact": "lucene-analysis-common",
+      "classifier": "",
+      "coordinate": "org.apache.lucene:lucene-analysis-common:10.5.1",
+      "dependencies": [
+        "org.apache.lucene:lucene-core:10.5.1"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.lucene",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_lucene_lucene_analysis_common",
+      "scope": "shipped",
+      "sha256": "f710afd91a820987a48f3a215e076715b9237b324cf5458281109ef0d2a17b73",
+      "version": "10.5.1"
+    },
+    {
+      "artifact": "lucene-backward-codecs",
+      "classifier": "",
+      "coordinate": "org.apache.lucene:lucene-backward-codecs:10.5.1",
+      "dependencies": [
+        "org.apache.lucene:lucene-core:10.5.1"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.lucene",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_lucene_lucene_backward_codecs",
+      "scope": "shipped",
+      "sha256": "0cfe4d9d2af63cf90ddbc974d49337c6747158413587ee35bf4b8d4e288b6389",
+      "version": "10.5.1"
+    },
+    {
+      "artifact": "lucene-core",
+      "classifier": "",
+      "coordinate": "org.apache.lucene:lucene-core:10.5.1",
+      "dependencies": [],
+      "dependents": [
+        "org.apache.lucene:lucene-analysis-common:10.5.1",
+        "org.apache.lucene:lucene-backward-codecs:10.5.1",
+        "org.apache.lucene:lucene-misc:10.5.1",
+        "org.apache.lucene:lucene-queryparser:10.5.1"
+      ],
+      "extension": "jar",
+      "group": "org.apache.lucene",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_lucene_lucene_core",
+      "scope": "shipped",
+      "sha256": "2b4912cc792f462e8e7b350f7c958f538ee7ec42da4cf4b65902fb9d546bba53",
+      "version": "10.5.1"
+    },
+    {
+      "artifact": "lucene-misc",
+      "classifier": "",
+      "coordinate": "org.apache.lucene:lucene-misc:10.5.1",
+      "dependencies": [
+        "org.apache.lucene:lucene-core:10.5.1"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.lucene",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_lucene_lucene_misc",
+      "scope": "shipped",
+      "sha256": "75065a4afbd5bb3bc9230d9ee772368c769cdf4e1a4c33071bd9b0832c00c0ae",
+      "version": "10.5.1"
+    },
+    {
+      "artifact": "lucene-queryparser",
+      "classifier": "",
+      "coordinate": "org.apache.lucene:lucene-queryparser:10.5.1",
+      "dependencies": [
+        "org.apache.lucene:lucene-core:10.5.1"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.lucene",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_lucene_lucene_queryparser",
+      "scope": "shipped",
+      "sha256": "75eddb74abccaf1f3ea5cb1ca2ceff29afb7f564892b50914404720f03d458c4",
+      "version": "10.5.1"
+    },
+    {
+      "artifact": "mina-core",
+      "classifier": "",
+      "coordinate": "org.apache.mina:mina-core:2.2.9",
+      "dependencies": [
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.apache.sshd:sshd-mina:2.20.0"
+      ],
+      "extension": "jar",
+      "group": "org.apache.mina",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_mina_mina_core",
+      "scope": "shipped",
+      "sha256": "09b4b5e416834e5281dd0dfccac1a10413d6f42c89f133b1c43641e34f33e840",
+      "version": "2.2.9"
+    },
+    {
+      "artifact": "sshd-contrib",
+      "classifier": "",
+      "coordinate": "org.apache.sshd:sshd-contrib:2.20.0",
+      "dependencies": [
+        "org.apache.sshd:sshd-sftp:2.20.0",
+        "org.slf4j:jcl-over-slf4j:2.0.20",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.sshd",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_sshd_sshd_contrib",
+      "scope": "shipped",
+      "sha256": "f2ff18d632df7b695c561a083d6abc7775d5772cdd012b55ad8856353d19bdf2",
+      "version": "2.20.0"
+    },
+    {
+      "artifact": "sshd-mina",
+      "classifier": "",
+      "coordinate": "org.apache.sshd:sshd-mina:2.20.0",
+      "dependencies": [
+        "org.apache.mina:mina-core:2.2.9",
+        "org.slf4j:jcl-over-slf4j:2.0.20",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.sshd",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_sshd_sshd_mina",
+      "scope": "shipped",
+      "sha256": "78a8de5cbd1004f5110fac491ba7842706b4e5c43fc91f638a483f95965b23c7",
+      "version": "2.20.0"
+    },
+    {
+      "artifact": "sshd-osgi",
+      "classifier": "",
+      "coordinate": "org.apache.sshd:sshd-osgi:2.20.0",
+      "dependencies": [
+        "org.slf4j:jcl-over-slf4j:2.0.20",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.apache.sshd",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_sshd_sshd_osgi",
+      "scope": "shipped",
+      "sha256": "87d569c6b9bdfd27008c11c7966abb42022952e77034f47ba5ab6acf17ba3f62",
+      "version": "2.20.0"
+    },
+    {
+      "artifact": "sshd-sftp",
+      "classifier": "",
+      "coordinate": "org.apache.sshd:sshd-sftp:2.20.0",
+      "dependencies": [
+        "org.slf4j:jcl-over-slf4j:2.0.20",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.apache.sshd:sshd-contrib:2.20.0"
+      ],
+      "extension": "jar",
+      "group": "org.apache.sshd",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_apache_sshd_sshd_sftp",
+      "scope": "shipped",
+      "sha256": "70ce2e0e35b1106c4371471fb93313e67e0ceab8f127bc09432e115f67a5089e",
+      "version": "2.20.0"
+    },
+    {
+      "artifact": "asciidoctorj-api",
+      "classifier": "",
+      "coordinate": "org.asciidoctor:asciidoctorj-api:3.0.1",
+      "dependencies": [],
+      "dependents": [
+        "org.asciidoctor:asciidoctorj:3.0.1"
+      ],
+      "extension": "jar",
+      "group": "org.asciidoctor",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_asciidoctor_asciidoctorj_api",
+      "scope": "build-only",
+      "sha256": "6b5d6dc7fc43c5620751dfb880f70822db313067dfa1005f80abd3a29686d8af",
+      "version": "3.0.1"
+    },
+    {
+      "artifact": "asciidoctorj",
+      "classifier": "",
+      "coordinate": "org.asciidoctor:asciidoctorj:3.0.1",
+      "dependencies": [
+        "org.asciidoctor:asciidoctorj-api:3.0.1",
+        "org.jruby:jruby:10.1.2.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.asciidoctor",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_asciidoctor_asciidoctorj",
+      "scope": "build-only",
+      "sha256": "dca289ed528a5bf2de2429211d831199e205c423e2f31e54394e11a7cecb579c",
+      "version": "3.0.1"
+    },
+    {
+      "artifact": "bcpg-jdk18on",
+      "classifier": "",
+      "coordinate": "org.bouncycastle:bcpg-jdk18on:1.86",
+      "dependencies": [
+        "org.bouncycastle:bcprov-jdk18on:1.86",
+        "org.bouncycastle:bcutil-jdk18on:1.86"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.bouncycastle",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_bouncycastle_bcpg_jdk18on",
+      "scope": "shipped",
+      "sha256": "8a52ea45b2063f6d41b8ca94409f255a1f4604922f7451c18a7cfd3a3c5b85ab",
+      "version": "1.86"
+    },
+    {
+      "artifact": "bcpkix-jdk18on",
+      "classifier": "",
+      "coordinate": "org.bouncycastle:bcpkix-jdk18on:1.86",
+      "dependencies": [
+        "org.bouncycastle:bcutil-jdk18on:1.86"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.bouncycastle",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_bouncycastle_bcpkix_jdk18on",
+      "scope": "shipped",
+      "sha256": "8d8b41a4b149bdae8d331f059a578870954d1e3ff29f8269a9eb3ee19a7e4ef7",
+      "version": "1.86"
+    },
+    {
+      "artifact": "bcprov-jdk18on",
+      "classifier": "",
+      "coordinate": "org.bouncycastle:bcprov-jdk18on:1.86",
+      "dependencies": [],
+      "dependents": [
+        "org.bouncycastle:bcpg-jdk18on:1.86",
+        "org.bouncycastle:bcutil-jdk18on:1.86"
+      ],
+      "extension": "jar",
+      "group": "org.bouncycastle",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_bouncycastle_bcprov_jdk18on",
+      "scope": "shipped",
+      "sha256": "2af190b300cbb0b35e248ccf5f4a06b6072030aeb3da7a98ec73abe5b4cb371f",
+      "version": "1.86"
+    },
+    {
+      "artifact": "bcutil-jdk18on",
+      "classifier": "",
+      "coordinate": "org.bouncycastle:bcutil-jdk18on:1.86",
+      "dependencies": [
+        "org.bouncycastle:bcprov-jdk18on:1.86"
+      ],
+      "dependents": [
+        "org.bouncycastle:bcpg-jdk18on:1.86",
+        "org.bouncycastle:bcpkix-jdk18on:1.86"
+      ],
+      "extension": "jar",
+      "group": "org.bouncycastle",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_bouncycastle_bcutil_jdk18on",
+      "scope": "shipped",
+      "sha256": "1c268e15f785aafb1e4670d8d6e5f856f69475e96c162dadcd1ff9b350e9139f",
+      "version": "1.86"
+    },
+    {
+      "artifact": "checker-compat-qual",
+      "classifier": "",
+      "coordinate": "org.checkerframework:checker-compat-qual:2.5.3",
+      "dependencies": [],
+      "dependents": [
+        "com.google.flogger:flogger-system-backend:0.8",
+        "com.google.flogger:flogger:0.8"
+      ],
+      "extension": "jar",
+      "group": "org.checkerframework",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_checkerframework_checker_compat_qual",
+      "scope": "build-only",
+      "sha256": "d76b9afea61c7c082908023f0cbc1427fab9abd2df915c8b8a3e7a509bccbc6d",
+      "version": "2.5.3"
+    },
+    {
+      "artifact": "checker-qual",
+      "classifier": "",
+      "coordinate": "org.checkerframework:checker-qual:3.10.0",
+      "dependencies": [],
+      "dependents": [
+        "com.github.ben-manes.caffeine:caffeine:2.9.2"
+      ],
+      "extension": "jar",
+      "group": "org.checkerframework",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_checkerframework_checker_qual",
+      "scope": "build-only",
+      "sha256": "a4dc882ca6aac496d33381e5e5eb0604c45483b004bc3eac9368f1bb17cb2512",
+      "version": "3.10.0"
+    },
+    {
+      "artifact": "commonmark-ext-autolink",
+      "classifier": "",
+      "coordinate": "org.commonmark:commonmark-ext-autolink:0.24.0",
+      "dependencies": [
+        "org.commonmark:commonmark:0.24.0",
+        "org.nibor.autolink:autolink:0.11.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.commonmark",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_commonmark_commonmark_ext_autolink",
+      "scope": "build-only",
+      "sha256": "013ba4f3ba4850a1de35935d1501587c518f764331d279805da33473e79f5f33",
+      "version": "0.24.0"
+    },
+    {
+      "artifact": "commonmark-ext-gfm-strikethrough",
+      "classifier": "",
+      "coordinate": "org.commonmark:commonmark-ext-gfm-strikethrough:0.24.0",
+      "dependencies": [
+        "org.commonmark:commonmark:0.24.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.commonmark",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_commonmark_commonmark_ext_gfm_strikethrough",
+      "scope": "build-only",
+      "sha256": "7385cb637f04dc4cbda4ddca9c2fcd2af7ac536a50e4c8d2c77f4748bb14bf41",
+      "version": "0.24.0"
+    },
+    {
+      "artifact": "commonmark-ext-gfm-tables",
+      "classifier": "",
+      "coordinate": "org.commonmark:commonmark-ext-gfm-tables:0.24.0",
+      "dependencies": [
+        "org.commonmark:commonmark:0.24.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.commonmark",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_commonmark_commonmark_ext_gfm_tables",
+      "scope": "build-only",
+      "sha256": "b54dc332f931e6d07c2766144c087b08f3693677e368151a67020b4e95bb4b99",
+      "version": "0.24.0"
+    },
+    {
+      "artifact": "commonmark-ext-yaml-front-matter",
+      "classifier": "",
+      "coordinate": "org.commonmark:commonmark-ext-yaml-front-matter:0.24.0",
+      "dependencies": [
+        "org.commonmark:commonmark:0.24.0"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.commonmark",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_commonmark_commonmark_ext_yaml_front_matter",
+      "scope": "build-only",
+      "sha256": "a845baba681ccbf385695fbaa6d58eb40d5ecc68f3edb968c42f074f630e8fec",
+      "version": "0.24.0"
+    },
+    {
+      "artifact": "commonmark",
+      "classifier": "",
+      "coordinate": "org.commonmark:commonmark:0.24.0",
+      "dependencies": [],
+      "dependents": [
+        "org.commonmark:commonmark-ext-autolink:0.24.0",
+        "org.commonmark:commonmark-ext-gfm-strikethrough:0.24.0",
+        "org.commonmark:commonmark-ext-gfm-tables:0.24.0",
+        "org.commonmark:commonmark-ext-yaml-front-matter:0.24.0"
+      ],
+      "extension": "jar",
+      "group": "org.commonmark",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_commonmark_commonmark",
+      "scope": "build-only",
+      "sha256": "679338e0b7fc15c02d275d598654b01a149893bc28a87992e90123c8d06af25b",
+      "version": "0.24.0"
+    },
+    {
+      "artifact": "crac",
+      "classifier": "",
+      "coordinate": "org.crac:crac:1.5.0",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.crac",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_crac_crac",
+      "scope": "build-only",
+      "sha256": "f4426e1641c8f0fa2f025a4cd7c40c285abaf265930e6717adfcaef03d034850",
+      "version": "1.5.0"
+    },
+    {
+      "artifact": "jetty-ee8-nested",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty.ee8:jetty-ee8-nested:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty.toolchain:jetty-servlet-api:4.0.9",
+        "org.eclipse.jetty:jetty-http:12.1.13",
+        "org.eclipse.jetty:jetty-security:12.1.13",
+        "org.eclipse.jetty:jetty-server:12.1.13",
+        "org.eclipse.jetty:jetty-session:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.eclipse.jetty.ee8:jetty-ee8-security:12.1.13",
+        "org.eclipse.jetty.ee8:jetty-ee8-servlet:12.1.13"
+      ],
+      "extension": "jar",
+      "group": "org.eclipse.jetty.ee8",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_ee8_jetty_ee8_nested",
+      "scope": "shipped",
+      "sha256": "8b8f01f07ea260336a1b1be4f1fc395f1583e3c9375cce0bfd89ac05502a0661",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-ee8-security",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty.ee8:jetty-ee8-security:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty.ee8:jetty-ee8-nested:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.eclipse.jetty.ee8:jetty-ee8-servlet:12.1.13"
+      ],
+      "extension": "jar",
+      "group": "org.eclipse.jetty.ee8",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_ee8_jetty_ee8_security",
+      "scope": "shipped",
+      "sha256": "9edec53a81ca35aa5e5e56ff1f6b6c11a0869aff6877ca1948b876f5901ac061",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-ee8-servlet",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty.ee8:jetty-ee8-servlet:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty.ee8:jetty-ee8-nested:12.1.13",
+        "org.eclipse.jetty.ee8:jetty-ee8-security:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.eclipse.jetty.ee8",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_ee8_jetty_ee8_servlet",
+      "scope": "shipped",
+      "sha256": "084695e621ad2204744e13f66a7dfc3187a38ada535a3ddf1f609dbf3cb214a0",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-servlet-api",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty.toolchain:jetty-servlet-api:4.0.9",
+      "dependencies": [],
+      "dependents": [
+        "org.eclipse.jetty.ee8:jetty-ee8-nested:12.1.13"
+      ],
+      "extension": "jar",
+      "group": "org.eclipse.jetty.toolchain",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_toolchain_jetty_servlet_api",
+      "scope": "shipped",
+      "sha256": "89916c0360ad8be8b0b6bab41d9f0d5d03b742abb5e13aeeac06817c14fdf037",
+      "version": "4.0.9"
+    },
+    {
+      "artifact": "jetty-http",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty:jetty-http:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty:jetty-io:12.1.13",
+        "org.eclipse.jetty:jetty-util:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.eclipse.jetty.ee8:jetty-ee8-nested:12.1.13",
+        "org.eclipse.jetty:jetty-server:12.1.13"
+      ],
+      "extension": "jar",
+      "group": "org.eclipse.jetty",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_jetty_http",
+      "scope": "shipped",
+      "sha256": "3bb84bfdd0992453986a8f7422dbf55cf779a0a780ff8a68041bb6119fb997fd",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-io",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty:jetty-io:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty:jetty-util:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.eclipse.jetty:jetty-http:12.1.13",
+        "org.eclipse.jetty:jetty-server:12.1.13"
+      ],
+      "extension": "jar",
+      "group": "org.eclipse.jetty",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_jetty_io",
+      "scope": "shipped",
+      "sha256": "946338a5db4e906ba0698dcdae350394736062cf915b5f16ebf787bcee7fffae",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-jmx",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty:jetty-jmx:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty:jetty-util:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.eclipse.jetty",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_jetty_jmx",
+      "scope": "shipped",
+      "sha256": "67d3b531f95ad1bbda3593daea199ad27bedf7060c42b76c5c19094ead8b0492",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-security",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty:jetty-security:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty:jetty-server:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.eclipse.jetty.ee8:jetty-ee8-nested:12.1.13"
+      ],
+      "extension": "jar",
+      "group": "org.eclipse.jetty",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_jetty_security",
+      "scope": "shipped",
+      "sha256": "64b15214158097af40db345a31bb71cfe0d4a6c7c19cb59cd4c0a97245999ee8",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-server",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty:jetty-server:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty:jetty-http:12.1.13",
+        "org.eclipse.jetty:jetty-io:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.eclipse.jetty.ee8:jetty-ee8-nested:12.1.13",
+        "org.eclipse.jetty:jetty-security:12.1.13",
+        "org.eclipse.jetty:jetty-session:12.1.13"
+      ],
+      "extension": "jar",
+      "group": "org.eclipse.jetty",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_jetty_server",
+      "scope": "shipped",
+      "sha256": "978265f1ac637c504b537f5d56e07d4a47e7c4bb0752d9dd66b79f5be754abfa",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-session",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty:jetty-session:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty:jetty-server:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.eclipse.jetty.ee8:jetty-ee8-nested:12.1.13"
+      ],
+      "extension": "jar",
+      "group": "org.eclipse.jetty",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_jetty_session",
+      "scope": "shipped",
+      "sha256": "30ebd5d63895f97aad0d626a567b40552d4c2bd9978adedc46e7a23b4652f595",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-util-ajax",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty:jetty-util-ajax:12.1.13",
+      "dependencies": [
+        "org.eclipse.jetty:jetty-util:12.1.13",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.eclipse.jetty",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_jetty_util_ajax",
+      "scope": "shipped",
+      "sha256": "fc0c7c1f6986461305a8a8c80733a4a4859c90f857fcaaf58f3ed3bae84e8a86",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jetty-util",
+      "classifier": "",
+      "coordinate": "org.eclipse.jetty:jetty-util:12.1.13",
+      "dependencies": [
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.eclipse.jetty:jetty-http:12.1.13",
+        "org.eclipse.jetty:jetty-io:12.1.13",
+        "org.eclipse.jetty:jetty-jmx:12.1.13",
+        "org.eclipse.jetty:jetty-util-ajax:12.1.13"
+      ],
+      "extension": "jar",
+      "group": "org.eclipse.jetty",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_eclipse_jetty_jetty_util",
+      "scope": "shipped",
+      "sha256": "3e408e60fe71a337979004fc4e47bfd3c08a931cf33b46b6a5dc4dbdd088c2fd",
+      "version": "12.1.13"
+    },
+    {
+      "artifact": "jcodings",
+      "classifier": "",
+      "coordinate": "org.jruby.jcodings:jcodings:1.0.64",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby.joni:joni:2.2.7",
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.jruby.jcodings",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jruby_jcodings_jcodings",
+      "scope": "build-only",
+      "sha256": "0b4d0b0c1e2f1bdf17f4c30ecf5261bf62763af6f18b0fd1e743226c994ccf96",
+      "version": "1.0.64"
+    },
+    {
+      "artifact": "joni",
+      "classifier": "",
+      "coordinate": "org.jruby.joni:joni:2.2.7",
+      "dependencies": [
+        "org.jruby.jcodings:jcodings:1.0.64"
+      ],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.jruby.joni",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jruby_joni_joni",
+      "scope": "build-only",
+      "sha256": "6054ab5bbf2dcc633fe62a359f1b39518e591fa76c90f9d50c7abb987d1f6774",
+      "version": "2.2.7"
+    },
+    {
+      "artifact": "dirgra",
+      "classifier": "",
+      "coordinate": "org.jruby:dirgra:0.5",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.jruby",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jruby_dirgra",
+      "scope": "build-only",
+      "sha256": "2956f1c36d8d2bcbdbc3d070a4e6f59b323e280e2c829bbb3e3203dc7ea005fa",
+      "version": "0.5"
+    },
+    {
+      "artifact": "jruby-base",
+      "classifier": "",
+      "coordinate": "org.jruby:jruby-base:10.1.2.0",
+      "dependencies": [
+        "ch.randelshofer:fastdoubleparser:2.0.1",
+        "com.github.jnr:jffi:1.4.3",
+        "com.github.jnr:jffi:1.4.3:native",
+        "com.github.jnr:jnr-constants:0.11.2",
+        "com.github.jnr:jnr-enxio:0.33.3",
+        "com.github.jnr:jnr-ffi:2.3.3",
+        "com.github.jnr:jnr-netdb:1.2.0",
+        "com.github.jnr:jnr-posix:3.2.4",
+        "com.github.jnr:jnr-unixsocket:0.39.5",
+        "com.headius:backport9:1.13",
+        "com.headius:invokebinder:1.16",
+        "com.headius:options:1.6",
+        "joda-time:joda-time:2.14.0",
+        "me.qmx.jitescript:jitescript:0.4.1",
+        "org.crac:crac:1.5.0",
+        "org.jruby.jcodings:jcodings:1.0.64",
+        "org.jruby.joni:joni:2.2.7",
+        "org.jruby:dirgra:0.5",
+        "org.jruby:jruby-prism:2.0.4",
+        "org.jruby:jzlib:1.1.5",
+        "org.ow2.asm:asm-commons:9.10.1",
+        "org.ow2.asm:asm-util:9.10.1",
+        "org.ow2.asm:asm:9.10.1"
+      ],
+      "dependents": [
+        "org.jruby:jruby:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.jruby",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jruby_jruby_base",
+      "scope": "build-only",
+      "sha256": "8ffad0b8422e6964ac0b28a966dadba82845c8b107124969f515f345b4db8404",
+      "version": "10.1.2.0"
+    },
+    {
+      "artifact": "jruby-prism",
+      "classifier": "",
+      "coordinate": "org.jruby:jruby-prism:2.0.4",
+      "dependencies": [
+        "org.ruby-lang:prism-parser-api:0.0.4",
+        "org.ruby-lang:prism-parser-wasm:0.0.4"
+      ],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.jruby",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jruby_jruby_prism",
+      "scope": "build-only",
+      "sha256": "b95b33a3b6e3e6c6c843a2fc35a11185782a84001480073dbaf563f8b6415e52",
+      "version": "2.0.4"
+    },
+    {
+      "artifact": "jruby-stdlib",
+      "classifier": "",
+      "coordinate": "org.jruby:jruby-stdlib:10.1.2.0",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.jruby",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jruby_jruby_stdlib",
+      "scope": "build-only",
+      "sha256": "93c5bfec7f3c24d40ccdc432d64dea7063a6604f61832a77600e83d3cd40fbba",
+      "version": "10.1.2.0"
+    },
+    {
+      "artifact": "jruby",
+      "classifier": "",
+      "coordinate": "org.jruby:jruby:10.1.2.0",
+      "dependencies": [
+        "org.jruby:jruby-base:10.1.2.0",
+        "org.jruby:jruby-stdlib:10.1.2.0"
+      ],
+      "dependents": [
+        "org.asciidoctor:asciidoctorj:3.0.1"
+      ],
+      "extension": "jar",
+      "group": "org.jruby",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jruby_jruby",
+      "scope": "build-only",
+      "sha256": "aa409cb9af32c8b3de2ffc9538abe784aff6c179857af3d0d6346fc4b0e645b0",
+      "version": "10.1.2.0"
+    },
+    {
+      "artifact": "jzlib",
+      "classifier": "",
+      "coordinate": "org.jruby:jzlib:1.1.5",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.jruby",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jruby_jzlib",
+      "scope": "build-only",
+      "sha256": "97e2d8359168c484113c38837fdd74453577e6ed8575bb35eb65bc117a90b97f",
+      "version": "1.1.5"
+    },
+    {
+      "artifact": "jsoup",
+      "classifier": "",
+      "coordinate": "org.jsoup:jsoup:1.23.2",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.jsoup",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jsoup_jsoup",
+      "scope": "shipped",
+      "sha256": "e9d8c856856680427f096d156f02a414289985c930998fcb519ce5be39b42003",
+      "version": "1.23.2"
+    },
+    {
+      "artifact": "jspecify",
+      "classifier": "",
+      "coordinate": "org.jspecify:jspecify:1.0.0",
+      "dependencies": [],
+      "dependents": [
+        "com.google.guava:guava:33.5.0-jre"
+      ],
+      "extension": "jar",
+      "group": "org.jspecify",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_jspecify_jspecify",
+      "scope": "build-only",
+      "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab",
+      "version": "1.0.0"
+    },
+    {
+      "artifact": "autolink",
+      "classifier": "",
+      "coordinate": "org.nibor.autolink:autolink:0.11.0",
+      "dependencies": [],
+      "dependents": [
+        "org.commonmark:commonmark-ext-autolink:0.24.0"
+      ],
+      "extension": "jar",
+      "group": "org.nibor.autolink",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_nibor_autolink_autolink",
+      "scope": "shipped",
+      "sha256": "39c6588948ab31b98ab1fea4a6abab37243f387cb48cb50ae599410effb70038",
+      "version": "0.11.0"
+    },
+    {
+      "artifact": "openid4java",
+      "classifier": "",
+      "coordinate": "org.openid4java:openid4java:1.0.0",
+      "dependencies": [
+        "net.sourceforge.nekohtml:nekohtml:1.9.10",
+        "org.apache.httpcomponents:httpclient:4.5.14",
+        "xerces:xercesImpl:2.12.2"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.openid4java",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_openid4java_openid4java",
+      "scope": "shipped",
+      "sha256": "477702693a55ac4070a38171e7d52f1bb86de97b040eaff59f7ee3edf42edb2a",
+      "version": "1.0.0"
+    },
+    {
+      "artifact": "asm-analysis",
+      "classifier": "",
+      "coordinate": "org.ow2.asm:asm-analysis:9.10.1",
+      "dependencies": [
+        "org.ow2.asm:asm-tree:9.10.1"
+      ],
+      "dependents": [
+        "com.github.jnr:jnr-ffi:2.3.3",
+        "com.google.template:soy:2024-02-26",
+        "org.ow2.asm:asm-util:9.10.1"
+      ],
+      "extension": "jar",
+      "group": "org.ow2.asm",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_ow2_asm_asm_analysis",
+      "scope": "shipped",
+      "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+      "version": "9.10.1"
+    },
+    {
+      "artifact": "asm-commons",
+      "classifier": "",
+      "coordinate": "org.ow2.asm:asm-commons:9.10.1",
+      "dependencies": [
+        "org.ow2.asm:asm-tree:9.10.1",
+        "org.ow2.asm:asm:9.10.1"
+      ],
+      "dependents": [
+        "com.github.jnr:jnr-ffi:2.3.3",
+        "com.google.template:soy:2024-02-26",
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.ow2.asm",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_ow2_asm_asm_commons",
+      "scope": "shipped",
+      "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+      "version": "9.10.1"
+    },
+    {
+      "artifact": "asm-tree",
+      "classifier": "",
+      "coordinate": "org.ow2.asm:asm-tree:9.10.1",
+      "dependencies": [
+        "org.ow2.asm:asm:9.10.1"
+      ],
+      "dependents": [
+        "com.github.jnr:jnr-ffi:2.3.3",
+        "org.ow2.asm:asm-analysis:9.10.1",
+        "org.ow2.asm:asm-commons:9.10.1",
+        "org.ow2.asm:asm-util:9.10.1"
+      ],
+      "extension": "jar",
+      "group": "org.ow2.asm",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_ow2_asm_asm_tree",
+      "scope": "shipped",
+      "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+      "version": "9.10.1"
+    },
+    {
+      "artifact": "asm-util",
+      "classifier": "",
+      "coordinate": "org.ow2.asm:asm-util:9.10.1",
+      "dependencies": [
+        "org.ow2.asm:asm-analysis:9.10.1",
+        "org.ow2.asm:asm-tree:9.10.1",
+        "org.ow2.asm:asm:9.10.1"
+      ],
+      "dependents": [
+        "com.github.jnr:jnr-ffi:2.3.3",
+        "com.google.template:soy:2024-02-26",
+        "org.jruby:jruby-base:10.1.2.0"
+      ],
+      "extension": "jar",
+      "group": "org.ow2.asm",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_ow2_asm_asm_util",
+      "scope": "shipped",
+      "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+      "version": "9.10.1"
+    },
+    {
+      "artifact": "asm",
+      "classifier": "",
+      "coordinate": "org.ow2.asm:asm:9.10.1",
+      "dependencies": [],
+      "dependents": [
+        "com.github.jnr:jnr-ffi:2.3.3",
+        "com.google.template:soy:2024-02-26",
+        "org.jruby:jruby-base:10.1.2.0",
+        "org.ow2.asm:asm-commons:9.10.1",
+        "org.ow2.asm:asm-tree:9.10.1",
+        "org.ow2.asm:asm-util:9.10.1"
+      ],
+      "extension": "jar",
+      "group": "org.ow2.asm",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_ow2_asm_asm",
+      "scope": "shipped",
+      "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+      "version": "9.10.1"
+    },
+    {
+      "artifact": "RoaringBitmap",
+      "classifier": "",
+      "coordinate": "org.roaringbitmap:RoaringBitmap:0.9.44",
+      "dependencies": [
+        "org.roaringbitmap:shims:0.9.44"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.roaringbitmap",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_roaringbitmap_RoaringBitmap",
+      "scope": "shipped",
+      "sha256": "9c5ffbbed50cacb3bcff67aaa0e51f8d2ebb83157bc3932d2ae0cac9844a5afa",
+      "version": "0.9.44"
+    },
+    {
+      "artifact": "shims",
+      "classifier": "",
+      "coordinate": "org.roaringbitmap:shims:0.9.44",
+      "dependencies": [],
+      "dependents": [
+        "org.roaringbitmap:RoaringBitmap:0.9.44"
+      ],
+      "extension": "jar",
+      "group": "org.roaringbitmap",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_roaringbitmap_shims",
+      "scope": "shipped",
+      "sha256": "a9242e7144043cd50901e5473b4176f4ff04a40397599acf783959effb06d19e",
+      "version": "0.9.44"
+    },
+    {
+      "artifact": "prism-parser-api",
+      "classifier": "",
+      "coordinate": "org.ruby-lang:prism-parser-api:0.0.4",
+      "dependencies": [],
+      "dependents": [
+        "org.jruby:jruby-prism:2.0.4",
+        "org.ruby-lang:prism-parser-wasm:0.0.4"
+      ],
+      "extension": "jar",
+      "group": "org.ruby-lang",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_ruby_lang_prism_parser_api",
+      "scope": "build-only",
+      "sha256": "32fe119a8165b389b5a1c535dc870f034ef198cab74fc6cb006d91ae29fb21ec",
+      "version": "0.0.4"
+    },
+    {
+      "artifact": "prism-parser-wasm",
+      "classifier": "",
+      "coordinate": "org.ruby-lang:prism-parser-wasm:0.0.4",
+      "dependencies": [
+        "com.dylibso.chicory:log:1.7.5",
+        "com.dylibso.chicory:runtime:1.7.5",
+        "com.dylibso.chicory:wasi:1.7.5",
+        "com.dylibso.chicory:wasm:1.7.5",
+        "io.roastedroot:redline:0.0.5",
+        "org.ruby-lang:prism-parser-api:0.0.4"
+      ],
+      "dependents": [
+        "org.jruby:jruby-prism:2.0.4"
+      ],
+      "extension": "jar",
+      "group": "org.ruby-lang",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_ruby_lang_prism_parser_wasm",
+      "scope": "build-only",
+      "sha256": "a9c5fe745b38e69009dc3f126756ff8ad8ba12658b942b49317c79702b5e251b",
+      "version": "0.0.4"
+    },
+    {
+      "artifact": "jcl-over-slf4j",
+      "classifier": "",
+      "coordinate": "org.slf4j:jcl-over-slf4j:2.0.20",
+      "dependencies": [
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [
+        "org.apache.sshd:sshd-contrib:2.20.0",
+        "org.apache.sshd:sshd-mina:2.20.0",
+        "org.apache.sshd:sshd-osgi:2.20.0",
+        "org.apache.sshd:sshd-sftp:2.20.0"
+      ],
+      "extension": "jar",
+      "group": "org.slf4j",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_slf4j_jcl_over_slf4j",
+      "scope": "shipped",
+      "sha256": "32f95628a4baa60ea8a5b052c8cb6e51d07b0fee3e6092414070874f69daf710",
+      "version": "2.0.20"
+    },
+    {
+      "artifact": "slf4j-api",
+      "classifier": "",
+      "coordinate": "org.slf4j:slf4j-api:2.0.20",
+      "dependencies": [],
+      "dependents": [
+        "eu.medsea.mimeutil:mime-util:2.1.3",
+        "io.dropwizard.metrics:metrics-core:4.2.37",
+        "org.apache.mina:mina-core:2.2.9",
+        "org.apache.sshd:sshd-contrib:2.20.0",
+        "org.apache.sshd:sshd-mina:2.20.0",
+        "org.apache.sshd:sshd-osgi:2.20.0",
+        "org.apache.sshd:sshd-sftp:2.20.0",
+        "org.eclipse.jetty.ee8:jetty-ee8-nested:12.1.13",
+        "org.eclipse.jetty.ee8:jetty-ee8-security:12.1.13",
+        "org.eclipse.jetty.ee8:jetty-ee8-servlet:12.1.13",
+        "org.eclipse.jetty:jetty-http:12.1.13",
+        "org.eclipse.jetty:jetty-io:12.1.13",
+        "org.eclipse.jetty:jetty-jmx:12.1.13",
+        "org.eclipse.jetty:jetty-security:12.1.13",
+        "org.eclipse.jetty:jetty-server:12.1.13",
+        "org.eclipse.jetty:jetty-session:12.1.13",
+        "org.eclipse.jetty:jetty-util-ajax:12.1.13",
+        "org.eclipse.jetty:jetty-util:12.1.13",
+        "org.slf4j:jcl-over-slf4j:2.0.20",
+        "org.slf4j:slf4j-reload4j:2.0.20"
+      ],
+      "extension": "jar",
+      "group": "org.slf4j",
+      "jgit_core": true,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_slf4j_slf4j_api",
+      "scope": "shipped",
+      "sha256": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439",
+      "version": "2.0.20"
+    },
+    {
+      "artifact": "slf4j-reload4j",
+      "classifier": "",
+      "coordinate": "org.slf4j:slf4j-reload4j:2.0.20",
+      "dependencies": [
+        "ch.qos.reload4j:reload4j:1.2.26",
+        "org.slf4j:slf4j-api:2.0.20"
+      ],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.slf4j",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_slf4j_slf4j_reload4j",
+      "scope": "shipped",
+      "sha256": "194277130731fe0ef2a7237759f31a71dc62c116aa4fce26effeb371576ee85b",
+      "version": "2.0.20"
+    },
+    {
+      "artifact": "xz",
+      "classifier": "",
+      "coordinate": "org.tukaani:xz:1.12",
+      "dependencies": [],
+      "dependents": [],
+      "extension": "jar",
+      "group": "org.tukaani",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:org_tukaani_xz",
+      "scope": "shipped",
+      "sha256": "3e158a87bd73d8afb4b6e8239c013b7d049c48563f45860ce99cd2e448cf4a6b",
+      "version": "1.12"
+    },
+    {
+      "artifact": "xercesImpl",
+      "classifier": "",
+      "coordinate": "xerces:xercesImpl:2.12.2",
+      "dependencies": [],
+      "dependents": [
+        "net.sourceforge.nekohtml:nekohtml:1.9.10",
+        "org.openid4java:openid4java:1.0.0"
+      ],
+      "extension": "jar",
+      "group": "xerces",
+      "jgit_core": false,
+      "label": "@@rules_jvm_external++maven+external_deps//:xerces_xercesImpl",
+      "scope": "shipped",
+      "sha256": "6fc991829af1708d15aea50c66f0beadcd2cfeb6968e0b2f55c1b0909883fe16",
+      "version": "2.12.2"
+    }
+  ],
+  "resolved": [
+    {
+      "key": "antlr:antlr",
+      "version": "2.7.7"
+    },
+    {
+      "key": "aopalliance:aopalliance",
+      "version": "1.0"
+    },
+    {
+      "key": "args4j:args4j",
+      "version": "2.37"
+    },
+    {
+      "key": "ch.qos.reload4j:reload4j",
+      "version": "1.2.26"
+    },
+    {
+      "key": "ch.randelshofer:fastdoubleparser",
+      "version": "2.0.1"
+    },
+    {
+      "key": "com.dylibso.chicory:log",
+      "version": "1.7.5"
+    },
+    {
+      "key": "com.dylibso.chicory:runtime",
+      "version": "1.7.5"
+    },
+    {
+      "key": "com.dylibso.chicory:wasi",
+      "version": "1.7.5"
+    },
+    {
+      "key": "com.dylibso.chicory:wasm",
+      "version": "1.7.5"
+    },
+    {
+      "key": "com.github.ben-manes.caffeine:caffeine",
+      "version": "2.9.2"
+    },
+    {
+      "key": "com.github.ben-manes.caffeine:guava",
+      "version": "2.9.2"
+    },
+    {
+      "key": "com.github.jnr:jffi",
+      "version": "1.4.3"
+    },
+    {
+      "key": "com.github.jnr:jnr-a64asm",
+      "version": "1.0.0"
+    },
+    {
+      "key": "com.github.jnr:jnr-constants",
+      "version": "0.11.2"
+    },
+    {
+      "key": "com.github.jnr:jnr-enxio",
+      "version": "0.33.3"
+    },
+    {
+      "key": "com.github.jnr:jnr-ffi",
+      "version": "2.3.3"
+    },
+    {
+      "key": "com.github.jnr:jnr-netdb",
+      "version": "1.2.0"
+    },
+    {
+      "key": "com.github.jnr:jnr-posix",
+      "version": "3.2.4"
+    },
+    {
+      "key": "com.github.jnr:jnr-unixsocket",
+      "version": "0.39.5"
+    },
+    {
+      "key": "com.github.jnr:jnr-x86asm",
+      "version": "1.0.2"
+    },
+    {
+      "key": "com.github.rholder:guava-retrying",
+      "version": "2.0.0"
+    },
+    {
+      "key": "com.google.auto.factory:auto-factory",
+      "version": "1.1.0"
+    },
+    {
+      "key": "com.google.auto.service:auto-service-annotations",
+      "version": "1.1.0"
+    },
+    {
+      "key": "com.google.auto.value:auto-value",
+      "version": "1.11.1"
+    },
+    {
+      "key": "com.google.auto.value:auto-value-annotations",
+      "version": "1.11.1"
+    },
+    {
+      "key": "com.google.auto:auto-common",
+      "version": "1.2.2"
+    },
+    {
+      "key": "com.google.code.findbugs:jsr305",
+      "version": "3.0.1"
+    },
+    {
+      "key": "com.google.code.gson:gson",
+      "version": "2.14.0"
+    },
+    {
+      "key": "com.google.common.html.types:types",
+      "version": "1.0.8"
+    },
+    {
+      "key": "com.google.errorprone:error_prone_annotations",
+      "version": "2.46.0"
+    },
+    {
+      "key": "com.google.flogger:flogger",
+      "version": "0.8"
+    },
+    {
+      "key": "com.google.flogger:flogger-log4j-backend",
+      "version": "0.8"
+    },
+    {
+      "key": "com.google.flogger:flogger-system-backend",
+      "version": "0.8"
+    },
+    {
+      "key": "com.google.flogger:google-extensions",
+      "version": "0.8"
+    },
+    {
+      "key": "com.google.guava:failureaccess",
+      "version": "1.0.3"
+    },
+    {
+      "key": "com.google.guava:guava",
+      "version": "33.5.0-jre"
+    },
+    {
+      "key": "com.google.guava:guava-testlib",
+      "version": "33.5.0-jre"
+    },
+    {
+      "key": "com.google.guava:listenablefuture",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava"
+    },
+    {
+      "key": "com.google.inject.extensions:guice-assistedinject",
+      "version": "6.0.0"
+    },
+    {
+      "key": "com.google.inject.extensions:guice-servlet",
+      "version": "6.0.0"
+    },
+    {
+      "key": "com.google.inject:guice",
+      "version": "6.0.0"
+    },
+    {
+      "key": "com.google.j2objc:j2objc-annotations",
+      "version": "1.1"
+    },
+    {
+      "key": "com.google.jimfs:jimfs",
+      "version": "1.2"
+    },
+    {
+      "key": "com.google.jsinterop:jsinterop-annotations",
+      "version": "1.0.1"
+    },
+    {
+      "key": "com.google.protobuf:protobuf-java",
+      "version": "4.36.2"
+    },
+    {
+      "key": "com.google.template:soy",
+      "version": "2024-02-26"
+    },
+    {
+      "key": "com.google.truth.extensions:truth-java8-extension",
+      "version": "1.4.4"
+    },
+    {
+      "key": "com.google.truth.extensions:truth-liteproto-extension",
+      "version": "1.4.4"
+    },
+    {
+      "key": "com.google.truth.extensions:truth-proto-extension",
+      "version": "1.4.4"
+    },
+    {
+      "key": "com.google.truth:truth",
+      "version": "1.4.4"
+    },
+    {
+      "key": "com.googlecode.javaewah:JavaEWAH",
+      "version": "1.2.3"
+    },
+    {
+      "key": "com.googlecode.prolog-cafe:prolog-cafeteria",
+      "version": "1.4.4"
+    },
+    {
+      "key": "com.googlecode.prolog-cafe:prolog-compiler",
+      "version": "1.4.4"
+    },
+    {
+      "key": "com.googlecode.prolog-cafe:prolog-io",
+      "version": "1.4.4"
+    },
+    {
+      "key": "com.googlecode.prolog-cafe:prolog-runtime",
+      "version": "1.4.4"
+    },
+    {
+      "key": "com.h2database:h2",
+      "version": "2.5.252"
+    },
+    {
+      "key": "com.headius:backport9",
+      "version": "1.13"
+    },
+    {
+      "key": "com.headius:invokebinder",
+      "version": "1.16"
+    },
+    {
+      "key": "com.headius:options",
+      "version": "1.6"
+    },
+    {
+      "key": "com.ibm.icu:icu4j",
+      "version": "78.2"
+    },
+    {
+      "key": "com.icegreen:greenmail",
+      "version": "1.5.5"
+    },
+    {
+      "key": "com.ryanharter.auto.value:auto-value-gson-extension",
+      "version": "1.3.1"
+    },
+    {
+      "key": "com.ryanharter.auto.value:auto-value-gson-factory",
+      "version": "1.3.1"
+    },
+    {
+      "key": "com.ryanharter.auto.value:auto-value-gson-runtime",
+      "version": "1.3.1"
+    },
+    {
+      "key": "com.squareup:javapoet",
+      "version": "1.13.0"
+    },
+    {
+      "key": "com.sun.mail:javax.mail",
+      "version": "1.6.0"
+    },
+    {
+      "key": "com.vladsch.flexmark:flexmark-all",
+      "version": "0.64.0"
+    },
+    {
+      "key": "commons-codec:commons-codec",
+      "version": "1.20.0"
+    },
+    {
+      "key": "commons-dbcp:commons-dbcp",
+      "version": "1.4"
+    },
+    {
+      "key": "commons-io:commons-io",
+      "version": "2.22.0"
+    },
+    {
+      "key": "commons-net:commons-net",
+      "version": "3.13.0"
+    },
+    {
+      "key": "commons-pool:commons-pool",
+      "version": "1.5.5"
+    },
+    {
+      "key": "commons-validator:commons-validator",
+      "version": "1.11.0"
+    },
+    {
+      "key": "dk.brics:automaton",
+      "version": "1.12-1"
+    },
+    {
+      "key": "eu.medsea.mimeutil:mime-util",
+      "version": "2.1.3"
+    },
+    {
+      "key": "io.dropwizard.metrics:metrics-core",
+      "version": "4.2.37"
+    },
+    {
+      "key": "io.github.java-diff-utils:java-diff-utils",
+      "version": "4.16"
+    },
+    {
+      "key": "io.roastedroot:redline",
+      "version": "0.0.5"
+    },
+    {
+      "key": "io.roastedroot:redline-api",
+      "version": "0.0.5"
+    },
+    {
+      "key": "io.roastedroot:redline-bridge",
+      "version": "0.0.5"
+    },
+    {
+      "key": "io.roastedroot:redline-runner-jffi",
+      "version": "0.0.5"
+    },
+    {
+      "key": "io.sweers.autotransient:autotransient",
+      "version": "1.0.0"
+    },
+    {
+      "key": "jakarta.inject:jakarta.inject-api",
+      "version": "2.0.1"
+    },
+    {
+      "key": "jakarta.servlet:jakarta.servlet-api",
+      "version": "6.1.0"
+    },
+    {
+      "key": "javax.activation:activation",
+      "version": "1.1.1"
+    },
+    {
+      "key": "javax.inject:javax.inject",
+      "version": "1"
+    },
+    {
+      "key": "javax.servlet:javax.servlet-api",
+      "version": "4.0.1"
+    },
+    {
+      "key": "joda-time:joda-time",
+      "version": "2.14.0"
+    },
+    {
+      "key": "junit:junit",
+      "version": "4.13.2"
+    },
+    {
+      "key": "me.qmx.jitescript:jitescript",
+      "version": "0.4.1"
+    },
+    {
+      "key": "net.bytebuddy:byte-buddy",
+      "version": "1.18.14"
+    },
+    {
+      "key": "net.bytebuddy:byte-buddy-agent",
+      "version": "1.18.14"
+    },
+    {
+      "key": "net.java.dev.jna:jna",
+      "version": "5.19.1"
+    },
+    {
+      "key": "net.java.dev.jna:jna-platform",
+      "version": "5.19.1"
+    },
+    {
+      "key": "net.minidev:json-smart",
+      "version": "1.1.1"
+    },
+    {
+      "key": "net.sf.jopt-simple:jopt-simple",
+      "version": "5.0.4"
+    },
+    {
+      "key": "net.sourceforge.nekohtml:nekohtml",
+      "version": "1.9.10"
+    },
+    {
+      "key": "org.antlr:ST4",
+      "version": "4.0.8"
+    },
+    {
+      "key": "org.antlr:antlr",
+      "version": "3.5.2"
+    },
+    {
+      "key": "org.antlr:antlr-runtime",
+      "version": "3.5.2"
+    },
+    {
+      "key": "org.antlr:stringtemplate",
+      "version": "4.0.2"
+    },
+    {
+      "key": "org.apache.ant:ant",
+      "version": "1.10.15"
+    },
+    {
+      "key": "org.apache.ant:ant-launcher",
+      "version": "1.10.15"
+    },
+    {
+      "key": "org.apache.commons:commons-compress",
+      "version": "1.28.0"
+    },
+    {
+      "key": "org.apache.commons:commons-lang3",
+      "version": "3.20.0"
+    },
+    {
+      "key": "org.apache.commons:commons-math3",
+      "version": "3.6.1"
+    },
+    {
+      "key": "org.apache.commons:commons-text",
+      "version": "1.15.0"
+    },
+    {
+      "key": "org.apache.httpcomponents:fluent-hc",
+      "version": "4.5.14"
+    },
+    {
+      "key": "org.apache.httpcomponents:httpclient",
+      "version": "4.5.14"
+    },
+    {
+      "key": "org.apache.httpcomponents:httpcore",
+      "version": "4.4.16"
+    },
+    {
+      "key": "org.apache.james:apache-mime4j-core",
+      "version": "0.8.10"
+    },
+    {
+      "key": "org.apache.james:apache-mime4j-dom",
+      "version": "0.8.10"
+    },
+    {
+      "key": "org.apache.lucene:lucene-analysis-common",
+      "version": "10.5.1"
+    },
+    {
+      "key": "org.apache.lucene:lucene-backward-codecs",
+      "version": "10.5.1"
+    },
+    {
+      "key": "org.apache.lucene:lucene-core",
+      "version": "10.5.1"
+    },
+    {
+      "key": "org.apache.lucene:lucene-misc",
+      "version": "10.5.1"
+    },
+    {
+      "key": "org.apache.lucene:lucene-queryparser",
+      "version": "10.5.1"
+    },
+    {
+      "key": "org.apache.mina:mina-core",
+      "version": "2.2.9"
+    },
+    {
+      "key": "org.apache.sshd:sshd-contrib",
+      "version": "2.20.0"
+    },
+    {
+      "key": "org.apache.sshd:sshd-mina",
+      "version": "2.20.0"
+    },
+    {
+      "key": "org.apache.sshd:sshd-osgi",
+      "version": "2.20.0"
+    },
+    {
+      "key": "org.apache.sshd:sshd-sftp",
+      "version": "2.20.0"
+    },
+    {
+      "key": "org.asciidoctor:asciidoctorj",
+      "version": "3.0.1"
+    },
+    {
+      "key": "org.asciidoctor:asciidoctorj-api",
+      "version": "3.0.1"
+    },
+    {
+      "key": "org.assertj:assertj-core",
+      "version": "3.27.7"
+    },
+    {
+      "key": "org.bouncycastle:bcpg-jdk18on",
+      "version": "1.86"
+    },
+    {
+      "key": "org.bouncycastle:bcpkix-jdk18on",
+      "version": "1.86"
+    },
+    {
+      "key": "org.bouncycastle:bcprov-jdk18on",
+      "version": "1.86"
+    },
+    {
+      "key": "org.bouncycastle:bcutil-jdk18on",
+      "version": "1.86"
+    },
+    {
+      "key": "org.checkerframework:checker-compat-qual",
+      "version": "2.5.3"
+    },
+    {
+      "key": "org.checkerframework:checker-qual",
+      "version": "3.10.0"
+    },
+    {
+      "key": "org.commonmark:commonmark",
+      "version": "0.24.0"
+    },
+    {
+      "key": "org.commonmark:commonmark-ext-autolink",
+      "version": "0.24.0"
+    },
+    {
+      "key": "org.commonmark:commonmark-ext-gfm-strikethrough",
+      "version": "0.24.0"
+    },
+    {
+      "key": "org.commonmark:commonmark-ext-gfm-tables",
+      "version": "0.24.0"
+    },
+    {
+      "key": "org.commonmark:commonmark-ext-yaml-front-matter",
+      "version": "0.24.0"
+    },
+    {
+      "key": "org.crac:crac",
+      "version": "1.5.0"
+    },
+    {
+      "key": "org.eclipse.jetty.ee11:jetty-ee11-servlet",
+      "version": "12.1.14"
+    },
+    {
+      "key": "org.eclipse.jetty.ee8:jetty-ee8-nested",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty.ee8:jetty-ee8-security",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty.ee8:jetty-ee8-servlet",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty.toolchain:jetty-servlet-api",
+      "version": "4.0.9"
+    },
+    {
+      "key": "org.eclipse.jetty:jetty-http",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty:jetty-io",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty:jetty-jmx",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty:jetty-security",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty:jetty-server",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty:jetty-session",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty:jetty-util",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.eclipse.jetty:jetty-util-ajax",
+      "version": "12.1.13"
+    },
+    {
+      "key": "org.hamcrest:hamcrest",
+      "version": "3.0"
+    },
+    {
+      "key": "org.hamcrest:hamcrest-core",
+      "version": "1.3"
+    },
+    {
+      "key": "org.jruby.jcodings:jcodings",
+      "version": "1.0.64"
+    },
+    {
+      "key": "org.jruby.joni:joni",
+      "version": "2.2.7"
+    },
+    {
+      "key": "org.jruby:dirgra",
+      "version": "0.5"
+    },
+    {
+      "key": "org.jruby:jruby",
+      "version": "10.1.2.0"
+    },
+    {
+      "key": "org.jruby:jruby-base",
+      "version": "10.1.2.0"
+    },
+    {
+      "key": "org.jruby:jruby-prism",
+      "version": "2.0.4"
+    },
+    {
+      "key": "org.jruby:jruby-stdlib",
+      "version": "10.1.2.0"
+    },
+    {
+      "key": "org.jruby:jzlib",
+      "version": "1.1.5"
+    },
+    {
+      "key": "org.jsoup:jsoup",
+      "version": "1.23.2"
+    },
+    {
+      "key": "org.jspecify:jspecify",
+      "version": "1.0.0"
+    },
+    {
+      "key": "org.mockito:mockito-core",
+      "version": "5.24.0"
+    },
+    {
+      "key": "org.nibor.autolink:autolink",
+      "version": "0.11.0"
+    },
+    {
+      "key": "org.objenesis:objenesis",
+      "version": "3.4"
+    },
+    {
+      "key": "org.openid4java:openid4java",
+      "version": "1.0.0"
+    },
+    {
+      "key": "org.openjdk.jmh:jmh-core",
+      "version": "1.37"
+    },
+    {
+      "key": "org.openjdk.jmh:jmh-generator-annprocess",
+      "version": "1.37"
+    },
+    {
+      "key": "org.ow2.asm:asm",
+      "version": "9.10.1"
+    },
+    {
+      "key": "org.ow2.asm:asm-analysis",
+      "version": "9.10.1"
+    },
+    {
+      "key": "org.ow2.asm:asm-commons",
+      "version": "9.10.1"
+    },
+    {
+      "key": "org.ow2.asm:asm-tree",
+      "version": "9.10.1"
+    },
+    {
+      "key": "org.ow2.asm:asm-util",
+      "version": "9.10.1"
+    },
+    {
+      "key": "org.roaringbitmap:RoaringBitmap",
+      "version": "0.9.44"
+    },
+    {
+      "key": "org.roaringbitmap:shims",
+      "version": "0.9.44"
+    },
+    {
+      "key": "org.ruby-lang:prism-parser-api",
+      "version": "0.0.4"
+    },
+    {
+      "key": "org.ruby-lang:prism-parser-wasm",
+      "version": "0.0.4"
+    },
+    {
+      "key": "org.slf4j:jcl-over-slf4j",
+      "version": "2.0.20"
+    },
+    {
+      "key": "org.slf4j:slf4j-api",
+      "version": "2.0.20"
+    },
+    {
+      "key": "org.slf4j:slf4j-ext",
+      "version": "2.0.20"
+    },
+    {
+      "key": "org.slf4j:slf4j-reload4j",
+      "version": "2.0.20"
+    },
+    {
+      "key": "org.slf4j:slf4j-simple",
+      "version": "2.0.20"
+    },
+    {
+      "key": "org.tukaani:xz",
+      "version": "1.12"
+    },
+    {
+      "key": "xerces:xercesImpl",
+      "version": "2.12.2"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "bazel_version": "9.3.0",
+    "commit": "f76387eeddcea6176f099600e54ccf770e733140",
+    "configuration": "darwin_x86_64-fastbuild",
+    "dirty": false,
+    "jgit_target": "@jgit//org.eclipse.jgit:jgit",
+    "sbom_target": "//Documentation:release_sbom",
+    "target": "//:release"
+  },
+  "source_built": [
+    {
+      "label": "@@//java/com/google/gerrit/auth:auth",
+      "name": "com_google_gerrit_auth_libauth",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_auth_libauth.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/common:annotations",
+      "name": "com_google_gerrit_common_libannotations",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_common_libannotations.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/common:server",
+      "name": "com_google_gerrit_common_libserver",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_common_libserver.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/common:version",
+      "name": "com_google_gerrit_common_libversion",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_common_libversion.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/entities/converter:converters",
+      "name": "com_google_gerrit_entities_converter_libconverters",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_entities_converter_libconverters.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/entities/converter:proto_converter",
+      "name": "com_google_gerrit_entities_converter_libproto_converter",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_entities_converter_libproto_converter.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/entities:entities",
+      "name": "com_google_gerrit_entities_libentities",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_entities_libentities.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/exceptions:exceptions",
+      "name": "com_google_gerrit_exceptions_libexceptions",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_exceptions_libexceptions.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/extensions:api",
+      "name": "com_google_gerrit_extensions_libapi",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_extensions_libapi.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/git:git",
+      "name": "com_google_gerrit_git_libgit",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_git_libgit.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/gpg:gpg",
+      "name": "com_google_gerrit_gpg_libgpg",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_gpg_libgpg.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/httpd/auth/oauth:oauth",
+      "name": "com_google_gerrit_httpd_auth_oauth_liboauth",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_httpd_auth_oauth_liboauth.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/httpd/auth/openid:openid",
+      "name": "com_google_gerrit_httpd_auth_openid_libopenid",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_httpd_auth_openid_libopenid.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/httpd/auth/restapi:restapi",
+      "name": "com_google_gerrit_httpd_auth_restapi_librestapi",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_httpd_auth_restapi_librestapi.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/httpd/init:init",
+      "name": "com_google_gerrit_httpd_init_libinit",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_httpd_init_libinit.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/httpd:httpd",
+      "name": "com_google_gerrit_httpd_libhttpd",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_httpd_libhttpd.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/index:index",
+      "name": "com_google_gerrit_index_libindex",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_index_libindex.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/index:query_exception",
+      "name": "com_google_gerrit_index_libquery_exception",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_index_libquery_exception.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/index/project:project",
+      "name": "com_google_gerrit_index_project_libproject",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_index_project_libproject.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/jgit:jgit",
+      "name": "com_google_gerrit_jgit_libjgit",
+      "origin": "jgit",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_jgit_libjgit.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/json:json",
+      "name": "com_google_gerrit_json_libjson",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_json_libjson.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/launcher:launcher",
+      "name": "com_google_gerrit_launcher_liblauncher",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_launcher_liblauncher.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/lifecycle:lifecycle",
+      "name": "com_google_gerrit_lifecycle_liblifecycle",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_lifecycle_liblifecycle.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/lucene:lucene",
+      "name": "com_google_gerrit_lucene_liblucene",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_lucene_liblucene.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/lucene:query_builder",
+      "name": "com_google_gerrit_lucene_libquery_builder",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_lucene_libquery_builder.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/mail:mail",
+      "name": "com_google_gerrit_mail_libmail",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_mail_libmail.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/metrics/dropwizard:dropwizard",
+      "name": "com_google_gerrit_metrics_dropwizard_libdropwizard",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_metrics_dropwizard_libdropwizard.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/metrics:metrics",
+      "name": "com_google_gerrit_metrics_libmetrics",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_metrics_libmetrics.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/pgm/init/api:api",
+      "name": "com_google_gerrit_pgm_init_api_libapi",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_pgm_init_api_libapi.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/pgm/init:init",
+      "name": "com_google_gerrit_pgm_init_libinit",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_pgm_init_libinit.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/pgm/util:util",
+      "name": "com_google_gerrit_pgm_util_libutil",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_pgm_util_libutil.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/prettify:server",
+      "name": "com_google_gerrit_prettify_libserver",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_prettify_libserver.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/proto:proto",
+      "name": "com_google_gerrit_proto_libproto",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_proto_libproto.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/api:api",
+      "name": "com_google_gerrit_server_api_libapi",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_api_libapi.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/audit:audit",
+      "name": "com_google_gerrit_server_audit_libaudit",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_audit_libaudit.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/cache/h2:h2",
+      "name": "com_google_gerrit_server_cache_h2_libh2",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_cache_h2_libh2.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/cache/mem:mem",
+      "name": "com_google_gerrit_server_cache_mem_libmem",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_cache_mem_libmem.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/cache/serialize/entities:entities",
+      "name": "com_google_gerrit_server_cache_serialize_entities_libentities",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_cache_serialize_entities_libentities.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/cache/serialize:serialize",
+      "name": "com_google_gerrit_server_cache_serialize_libserialize",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_cache_serialize_libserialize.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/cancellation:cancellation",
+      "name": "com_google_gerrit_server_cancellation_libcancellation",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_cancellation_libcancellation.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/data:data",
+      "name": "com_google_gerrit_server_data_libdata",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_data_libdata.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/flow:flow",
+      "name": "com_google_gerrit_server_flow_libflow",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_flow_libflow.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/git/receive:receive",
+      "name": "com_google_gerrit_server_git_receive_libreceive",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_git_receive_libreceive.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/git/receive:ref_cache",
+      "name": "com_google_gerrit_server_git_receive_libref_cache",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_git_receive_libref_cache.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/ioutil:ioutil",
+      "name": "com_google_gerrit_server_ioutil_libioutil",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_ioutil_libioutil.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server:constants",
+      "name": "com_google_gerrit_server_libconstants",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_libconstants.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server:module",
+      "name": "com_google_gerrit_server_libmodule",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_libmodule.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server:server",
+      "name": "com_google_gerrit_server_libserver",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_libserver.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/logging:logging",
+      "name": "com_google_gerrit_server_logging_liblogging",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_logging_liblogging.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/restapi:restapi",
+      "name": "com_google_gerrit_server_restapi_librestapi",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_restapi_librestapi.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/rules/prolog:prolog",
+      "name": "com_google_gerrit_server_rules_prolog_libprolog",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_rules_prolog_libprolog.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/schema:schema",
+      "name": "com_google_gerrit_server_schema_libschema",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_schema_libschema.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/util/git:git",
+      "name": "com_google_gerrit_server_util_git_libgit",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_util_git_libgit.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/util/time:time",
+      "name": "com_google_gerrit_server_util_time_libtime",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_util_time_libtime.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/server/version:version",
+      "name": "com_google_gerrit_server_version_libversion",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_server_version_libversion.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/sshd:sshd",
+      "name": "com_google_gerrit_sshd_libsshd",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_sshd_libsshd.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/util/cli:cli",
+      "name": "com_google_gerrit_util_cli_libcli",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_util_cli_libcli.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/util/concurrent:concurrent",
+      "name": "com_google_gerrit_util_concurrent_libconcurrent",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_util_concurrent_libconcurrent.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/util/crypto:crypto",
+      "name": "com_google_gerrit_util_crypto_libcrypto",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_util_crypto_libcrypto.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/util/http:http",
+      "name": "com_google_gerrit_util_http_libhttp",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_util_http_libhttp.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/util/logging:logging",
+      "name": "com_google_gerrit_util_logging_liblogging",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_util_logging_liblogging.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/util/ssl:ssl",
+      "name": "com_google_gerrit_util_ssl_libssl",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/com_google_gerrit_util_ssl_libssl.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/gerrit:prolog-predicates",
+      "name": "gerrit_libprolog-predicates",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/gerrit_libprolog-predicates.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//Documentation:index",
+      "name": "index",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/index.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@jgit+//org.eclipse.jgit:jgit-stamped",
+      "name": "jgit",
+      "origin": "jgit",
+      "ref": "war:WEB-INF/lib/jgit.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@gitiles+//java/com/google/gitiles/blame/cache:cache",
+      "name": "libcache",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/libcache.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//proto:cache_proto",
+      "name": "libcache_proto-speed",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/libcache_proto-speed.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//proto:entities_proto",
+      "name": "libentities_proto-speed",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/libentities_proto-speed.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//prolog:gerrit-prolog-common",
+      "name": "libgerrit-prolog-common",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/libgerrit-prolog-common.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@jgit+//org.eclipse.jgit:insecure_cipher_factory",
+      "name": "libinsecure_cipher_factory",
+      "origin": "jgit",
+      "ref": "war:WEB-INF/lib/libinsecure_cipher_factory.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@jgit+//org.eclipse.jgit.archive:jgit-archive",
+      "name": "libjgit-archive",
+      "origin": "jgit",
+      "ref": "war:WEB-INF/lib/libjgit-archive.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@jgit+//org.eclipse.jgit.http.server.ee8:jgit-servlet-ee8",
+      "name": "libjgit-servlet-ee8",
+      "origin": "jgit",
+      "ref": "war:WEB-INF/lib/libjgit-servlet-ee8.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//antlr3:query_parser",
+      "name": "libquery_parser",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/libquery_parser.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@jgit+//org.eclipse.jgit.ssh.apache:ssh-apache",
+      "name": "libssh-apache",
+      "origin": "jgit",
+      "ref": "war:WEB-INF/lib/libssh-apache.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//resources:log4j-config__jar",
+      "name": "log4j-config",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/log4j-config.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/org/apache/commons/net:net",
+      "name": "org_apache_commons_net_libnet",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/lib/org_apache_commons_net_libnet.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/pgm/http/jetty:jetty",
+      "name": "com_google_gerrit_pgm_http_jetty_libjetty",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/pgm-lib/com_google_gerrit_pgm_http_jetty_libjetty.jar",
+      "scope": "shipped",
+      "version": ""
+    },
+    {
+      "label": "@@//java/com/google/gerrit/pgm:pgm",
+      "name": "com_google_gerrit_pgm_libpgm",
+      "origin": "first-party",
+      "ref": "war:WEB-INF/pgm-lib/com_google_gerrit_pgm_libpgm.jar",
+      "scope": "shipped",
+      "version": ""
+    }
+  ],
+  "summary": {
+    "build_only": 62,
+    "edges": 212,
+    "jgit_core": 3,
+    "lockfile": 184,
+    "maven": 153,
+    "shipped": 91,
+    "source_built": 78
+  },
+  "warnings": [
+    {
+      "code": "duplicate_sbom_identity",
+      "details": [
+        "pkg:maven/com.github.jnr/jffi@1.4.3"
+      ],
+      "message": "The input SBOM merges artifact identities. This inventory preserves raw Maven coordinates."
+    }
+  ]
+}

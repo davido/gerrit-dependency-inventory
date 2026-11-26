@@ -1,0 +1,7 @@
+{
+  "repository": "davido/gerrit-dependency-inventory",
+  "branch": "main",
+  "workspace": "../gerrit5",
+  "sbom_target": "//Documentation:release_sbom",
+  "jgit_target": "@jgit//org.eclipse.jgit:jgit"
+}

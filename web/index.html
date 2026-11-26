@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gerrit's Maven dependency closure, packaging scopes and changes, collected from Bazel.">
+  <meta name="color-scheme" content="light">
+  <title>Gerrit dependency inventory</title>
+  <link rel="stylesheet" href="style.css">
+  <script id="inventory" type="application/json">@@DATA@@</script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="#"><span class="mark">g</span> Gerrit <span class="brand-separator">/</span> <span class="brand-section">dependency inventory</span></a><a class="github" href="https://github.com/@@REPOSITORY@@">Source & downloads <span aria-hidden="true">↗</span></a></header>
+<main>
+  <section class="intro">
+    <p class="eyebrow">BAZEL DEPENDENCY GRAPH</p>
+    <h1>Gerrit dependency inventory</h1>
+    <p class="lede">Maven artifacts, packaging scopes, and dependency edges for the release WAR.</p>
+    <div id="provenance" class="provenance"></div>
+  </section>
+  <section class="metrics" aria-label="Inventory totals" id="metrics"></section>
+  <div class="overview">
+    <section class="panel distribution"><div class="section-title"><h2>Packaging scope</h2><span id="scope-total" class="muted"></span></div><div id="scope-bar" class="scope-bar" aria-hidden="true"></div><div class="legend"><span><i class="dot shipped"></i>Shipped in the WAR</span><span><i class="dot build-only"></i>Build graph only</span></div><p>Build-only artifacts include processors, documentation tools, and other dependencies absent from the WAR.</p></section>
+    <section class="panel jgit"><div class="section-title"><h2>JGit core</h2><button class="text-button" id="show-jgit">Inspect closure →</button></div><div id="jgit-list"></div><p>Core library only. SSH, HTTP, LFS, CLI, and tests can add dependencies.</p></section>
+  </div>
+  <div id="warnings" class="warnings"></div>
+  <section class="panel explorer">
+    <div class="tabs" role="tablist" aria-label="Inventory views"><button id="tab-maven" role="tab" aria-selected="true" aria-controls="view-maven" data-tab="maven">Maven artifacts</button><button id="tab-source" role="tab" aria-selected="false" aria-controls="view-source" data-tab="source">Source-built JARs</button><button id="tab-changes" role="tab" aria-selected="false" aria-controls="view-changes" data-tab="changes">Changes</button></div>
+    <div id="view-maven" role="tabpanel" aria-labelledby="tab-maven">
+      <div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="Search group, artifact, version…" aria-label="Search Maven artifacts"></label><select id="scope" aria-label="Packaging scope"><option value="all">All scopes</option><option value="shipped">Shipped</option><option value="build-only">Build-only</option><option value="jgit">JGit core</option></select><select id="group" aria-label="Maven group"><option value="">All Maven groups</option></select><button id="reset" class="plain-button">Reset</button></div>
+      <div class="table-wrap"><table><thead><tr><th><button data-sort="coordinate">Artifact <span aria-hidden="true">↕</span></button></th><th><button data-sort="version">Version</button></th><th><button data-sort="scope">Scope</button></th><th class="numeric"><button data-sort="dependencies">Depends on</button></th><th class="numeric"><button data-sort="dependents">Used by</button></th></tr></thead><tbody id="maven-body"></tbody></table></div>
+      <div class="pagination"><span id="row-count" role="status" aria-live="polite"></span><div><button id="prev" class="plain-button">← Previous</button><span id="page-number"></span><button id="next" class="plain-button">Next →</button></div></div>
+    </div>
+    <div id="view-source" role="tabpanel" aria-labelledby="tab-source" hidden><p class="view-note">JARs built from source. One JAR is not necessarily one project. Origin labels follow the input SBOM's naming heuristic.</p><div class="table-wrap"><table><thead><tr><th>JAR</th><th>Origin</th><th>Producing target</th></tr></thead><tbody id="source-body"></tbody></table></div></div>
+    <div id="view-changes" role="tabpanel" aria-labelledby="tab-changes" hidden></div>
+  </section>
+  <section class="panel details" id="details" hidden aria-labelledby="detail-title"><div class="section-title"><div><p class="eyebrow">ARTIFACT DETAILS</p><h2 id="detail-title"></h2></div><button id="close-details" class="plain-button">Close ×</button></div><div id="detail-meta"></div><div class="relations"><div><h3>Depends on</h3><div id="detail-deps"></div></div><div><h3>Used by Maven artifacts</h3><div id="detail-users"></div></div></div></section>
+  <section class="bottom-grid">
+    <div class="panel"><h2>Download the data</h2><div class="download-links"><a href="data/maven-closure.txt" download>All Maven coordinates ↓</a><a href="data/maven-shipped.txt" download>Shipped coordinates ↓</a><a href="data/maven-build-only.txt" download>Build-only coordinates ↓</a><a href="data/maven-dependencies.tsv" download>Artifacts + hashes (TSV) ↓</a><a href="data/maven-edges.tsv" download>Dependency edges (TSV) ↓</a><a href="data/inventory.json" download>Full inventory (JSON) ↓</a><a href="data/release-sbom.cyclonedx.json" download>Input SBOM (CycloneDX) ↓</a></div></div>
+    <div class="panel scope-note"><h2>What this covers</h2><p>The selected Gerrit release target in the recorded Bazel configuration. Maven-to-Maven edges retain classifier identities. Source-built JARs are listed separately.</p><p>Tests outside this target, optional modules, npm packages, native libraries, and system toolchains are outside this inventory. Artifact counts are not counts of libraries to rewrite.</p><p id="lockfile-note"></p></div>
+  </section>
+  <footer><span>Collected from Bazel and rules_jvm_external. No JAR-name matching.</span><a href="https://github.com/@@REPOSITORY@@">@@REPOSITORY@@</a></footer>
+</main>
+<noscript>This report needs JavaScript for filtering. The coordinate lists and TSV downloads above remain available.</noscript>
+</body>
+</html>

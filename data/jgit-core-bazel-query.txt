@@ -1,0 +1,36 @@
+jvm_import(
+  name = "com_googlecode_javaewah_JavaEWAH",
+  visibility = ["//visibility:public"],
+  tags = ["maven_coordinates=com.googlecode.javaewah:JavaEWAH:1.2.3", "maven_repository=https://repo1.maven.org/maven2", "maven_sha256=d65226949713c4c61a784f41c51167e7b0316f93764398ebba9e4336b3d954c2", "maven_url=https://repo1.maven.org/maven2/com/googlecode/javaewah/JavaEWAH/1.2.3/JavaEWAH-1.2.3.jar"],
+  package_metadata = ["@external_deps//:com_googlecode_javaewah_JavaEWAH_package_metadata"],
+  jar = "@external_deps//:com/googlecode/javaewah/JavaEWAH/1.2.3/JavaEWAH-1.2.3.jar",
+  srcjar = "@external_deps//:com/googlecode/javaewah/JavaEWAH/1.2.3/JavaEWAH-1.2.3-sources.jar",
+  deps = [],
+  maven_coordinates = "com.googlecode.javaewah:JavaEWAH:1.2.3",
+  maven_url = "https://repo1.maven.org/maven2/com/googlecode/javaewah/JavaEWAH/1.2.3/JavaEWAH-1.2.3.jar",
+)
+
+jvm_import(
+  name = "commons_codec_commons_codec",
+  visibility = ["//visibility:public"],
+  tags = ["maven_coordinates=commons-codec:commons-codec:1.20.0", "maven_repository=https://repo1.maven.org/maven2", "maven_sha256=6af66595f9f6a7bb58ce66518d6888d40b547c366d2262f06676eee19528ff66", "maven_url=https://repo1.maven.org/maven2/commons-codec/commons-codec/1.20.0/commons-codec-1.20.0.jar"],
+  package_metadata = ["@external_deps//:commons_codec_commons_codec_package_metadata"],
+  jar = "@external_deps//:commons-codec/commons-codec/1.20.0/commons-codec-1.20.0.jar",
+  srcjar = "@external_deps//:commons-codec/commons-codec/1.20.0/commons-codec-1.20.0-sources.jar",
+  deps = [],
+  maven_coordinates = "commons-codec:commons-codec:1.20.0",
+  maven_url = "https://repo1.maven.org/maven2/commons-codec/commons-codec/1.20.0/commons-codec-1.20.0.jar",
+)
+
+jvm_import(
+  name = "org_slf4j_slf4j_api",
+  visibility = ["//visibility:public"],
+  tags = ["maven_coordinates=org.slf4j:slf4j-api:2.0.20", "maven_repository=https://repo1.maven.org/maven2", "maven_sha256=7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439", "maven_url=https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar"],
+  package_metadata = ["@external_deps//:org_slf4j_slf4j_api_package_metadata"],
+  jar = "@external_deps//:org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar",
+  srcjar = "@external_deps//:org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20-sources.jar",
+  deps = [],
+  maven_coordinates = "org.slf4j:slf4j-api:2.0.20",
+  maven_url = "https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar",
+)
+
